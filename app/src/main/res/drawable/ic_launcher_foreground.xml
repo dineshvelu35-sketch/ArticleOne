@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Open book: left leaf -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,33 L27,39 L27,75 L54,81 Z" />
+
+    <!-- Open book: right leaf -->
+    <path
+        android:fillColor="#F4F4F4"
+        android:pathData="M54,33 L81,39 L81,75 L54,81 Z" />
+
+    <!-- Spine -->
+    <path
+        android:fillColor="#0B2545"
+        android:pathData="M52.6,31 L55.4,31 L55.4,82 L52.6,82 Z" />
+
+    <!-- Page lines, left -->
+    <path
+        android:fillColor="#0B2545"
+        android:fillAlpha="0.55"
+        android:pathData="M33,50 L48,47.5 L48,50 L33,52.5 Z
+                           M33,58 L48,56 L48,58.3 L33,60.3 Z
+                           M33,66 L48,64.3 L48,66.6 L33,68.3 Z" />
+
+    <!-- Page lines, right -->
+    <path
+        android:fillColor="#0B2545"
+        android:fillAlpha="0.4"
+        android:pathData="M60,47.5 L75,50 L75,52.5 L60,50 Z
+                           M60,56 L75,58 L75,60.3 L60,58.3 Z
+                           M60,64.3 L75,66 L75,68.3 L60,66.6 Z" />
+
+    <!-- Bookmark ribbon -->
+    <path
+        android:fillColor="#FF9933"
+        android:pathData="M51,15 L57,15 L57,37 L54,32 L51,37 Z" />
+
+</vector>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ArticleOne</string>
+    <string name="app_tagline">One Day. One Article.</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_articles">Articles</string>
+    <string name="nav_bookmarks">Saved</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="home_todays_article">TODAY\'S ARTICLE</string>
+    <string name="home_start_learning">Start Learning</string>
+    <string name="home_continue">Continue</string>
+    <string name="home_review_again">Review Again</string>
+    <string name="home_learning_streak">Learning streak</string>
+    <string name="home_articles_learned">Articles learned</string>
+    <string name="home_daily_quiz">Daily Quiz</string>
+    <string name="home_daily_quiz_subtitle">Test your knowledge</string>
+    <string name="home_daily_quiz_done_subtitle">Completed for today</string>
+    <string name="home_new_badge">NEW</string>
+    <string name="home_review_badge">REVIEW</string>
+    <string name="home_all_learned_title">You\'ve learned every article!</string>
+    <string name="home_all_learned_body">We\'ll keep bringing back articles for review so your streak continues.</string>
+    <string name="home_days_suffix">Days</string>
+    <string name="home_completion_label">Completed</string>
+    <string name="home_quiz_score_label">Quiz score</string>
+
+    <string name="tab_official_text">Official Text</string>
+    <string name="tab_explanation">In Simple Words</string>
+    <string name="tab_example">Real-Life Example</string>
+
+    <string name="action_mark_learned">Mark as Learned</string>
+    <string name="action_learned_done">Learned</string>
+    <string name="action_bookmark_add">Save</string>
+    <string name="action_bookmark_remove">Saved</string>
+    <string name="action_share">Share</string>
+    <string name="action_take_quiz">Take the Quiz</string>
+    <string name="action_font_size">Text size</string>
+
+    <string name="share_template"><![CDATA[Article %1$s: %2$s\n\n%3$s\n\nLearned with ArticleOne — One Day. One Article.]]></string>
+    <string name="translation_unavailable_notice">Official %1$s text isn\'t independently verified yet for this article, so we\'re showing the official English text instead.</string>
+    <string name="source_label">Source</string>
+
+    <string name="quiz_title">Daily Quiz</string>
+    <string name="quiz_question_label">Question</string>
+    <string name="quiz_submit">Submit</string>
+    <string name="quiz_next">Next</string>
+    <string name="quiz_finish">Finish</string>
+    <string name="quiz_correct_feedback">Correct!</string>
+    <string name="quiz_incorrect_feedback">Not quite</string>
+    <string name="quiz_score_summary">You got this one right, keep your streak going!</string>
+    <string name="quiz_incorrect_summary">That\'s alright — the explanation below will help it stick.</string>
+    <string name="quiz_already_done">You\'ve already completed today\'s quiz. Come back tomorrow for a new one.</string>
+    <string name="quiz_explanation_label">Why</string>
+
+    <string name="library_title">Article Library</string>
+    <string name="library_search_hint">Search by number, title or keyword</string>
+    <string name="library_filter_all">All</string>
+    <string name="library_empty_results">No articles match your search.</string>
+
+    <string name="bookmarks_title">Saved Articles</string>
+    <string name="bookmarks_empty_title">Nothing saved yet</string>
+    <string name="bookmarks_empty_body">Tap the save icon on any article to find it here later.</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_theme">Appearance</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_system">System default</string>
+    <string name="settings_font_size">Reading text size</string>
+    <string name="settings_font_size_small">Small</string>
+    <string name="settings_font_size_medium">Medium</string>
+    <string name="settings_font_size_large">Large</string>
+    <string name="settings_reminder">Daily reminder</string>
+    <string name="settings_reminder_enable">Remind me every day</string>
+    <string name="settings_reminder_time">Reminder time</string>
+    <string name="settings_reminder_permission_denied">Notifications are off in your phone\'s settings, so reminders won\'t appear. You can still learn in the app anytime.</string>
+    <string name="settings_about">About</string>
+    <string name="settings_about_body">ArticleOne helps you learn one article of the Indian Constitution every day, in simple language, fully offline.</string>
+    <string name="settings_disclaimer_title">Disclaimer</string>
+    <string name="settings_source_edition_label">Content source</string>
+    <string name="settings_version">Version</string>
+
+    <string name="onboarding_title_1">Welcome to ArticleOne</string>
+    <string name="onboarding_body_1">One new article of the Indian Constitution, every day — in plain, simple language.</string>
+    <string name="onboarding_title_2">Learn your way</string>
+    <string name="onboarding_body_2">Read the official text, a simple explanation and a real-life example. Then try the daily quiz.</string>
+    <string name="onboarding_title_3">Always offline</string>
+    <string name="onboarding_body_3">Everything works without internet — your streak, bookmarks and progress stay on your device.</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+
+    <string name="notification_channel_name">Daily Article Reminder</string>
+    <string name="notification_channel_description">Reminds you to learn today\'s Constitution article</string>
+    <string name="notification_title">Article %1$s is ready</string>
+    <string name="notification_body">%1$s — today\'s one-article lesson is waiting for you.</string>
+
+    <string name="common_ok">OK</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_done">Done</string>
+    <string name="common_back">Back</string>
+    <string name="common_save">Save</string>
+    <string name="common_close">Close</string>
+    <string name="common_part_label">Part</string>
+    <string name="common_category_label">Category</string>
+</resources>

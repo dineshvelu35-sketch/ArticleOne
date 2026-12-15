@@ -1,0 +1,86 @@
+# ArticleOne
+
+**One Day. One Article.** Learn the Indian Constitution, one article a day, in
+plain language — fully offline.
+
+## What it is
+
+A native Android app (Kotlin + Jetpack Compose + Material 3) that surfaces one
+new constitutional article per calendar day, with:
+
+- Official text, a simple-language explanation, and a real-life example for
+  each article, in **English, Hindi and Tamil**.
+- A daily multiple-choice quiz with an explanation of the right answer.
+- A searchable, filterable article library; bookmarks; a learning streak and
+  completion percentage.
+- A customisable offline daily reminder notification.
+- Light / Dark / System themes, adjustable reading text size, and full
+  in-app language switching.
+- Zero network use: no backend, no login, no analytics, no `INTERNET`
+  permission in the manifest. Everything — content, progress, settings — is
+  bundled or stored on-device.
+
+## Content & sourcing
+
+Official article text is sourced from the Government of India's own
+publications — India Code (indiacode.nic.in) for English, and the
+Legislative Department's official Hindi and Tamil translations
+(legislative.gov.in) where a verified, high-confidence transcription was
+obtainable. Where an official Hindi or Tamil transcription could not be
+independently verified, the app shows the official **English** text instead,
+with a clear in-app notice — it never machine-translates legal text and
+labels it "official." Explanations, examples and quiz questions are original
+educational content written for this app, not official text, and are
+authored directly in all three languages.
+
+The article library is a curated set of the Constitution's most-studied
+provisions — the Preamble, the complete Fundamental Rights (Part III),
+complete Directive Principles (Part IV), all eleven Fundamental Duties
+(Article 51A, one per clause), and landmark articles from the rest of the
+Constitution (the Union Executive, Parliament, Judiciary, States, Panchayats,
+Finance, Elections, Emergency Provisions, Amendment, and more) — rather than
+a mechanically "complete" list padded with empty entries. See
+`docs/content_report_part_*.md` for exactly which articles were sourced and
+from where, and which translations are and aren't independently verified yet.
+
+A full disclaimer is shown in-app (Settings → About): this is an educational
+app, not an official government publication or a substitute for legal advice.
+
+## Project layout
+
+```
+app/src/main/kotlin/com/articleone/app/
+  data/            content loading, SharedPreferences-backed state, daily-article scheduling
+  notifications/   offline WorkManager-based daily reminder
+  navigation/      Compose Navigation graph + bottom nav
+  ui/              one screen package per feature (home, library, bookmarks, settings, articledetail, quiz, onboarding)
+  util/            locale switching, permission state helpers
+app/src/main/assets/content/   bundled articles.json + meta.json (no network calls, ever)
+app/src/test/                  JVM + Robolectric unit tests
+app/src/androidTest/           instrumented smoke test
+keystore/debug.keystore        fixed debug signing key, committed so every CI build can upgrade in place
+.github/workflows/android.yml  CI: lint, unit tests, emulator smoke test, debug APK + release AAB, GitHub Release
+```
+
+## Building
+
+This repo has no Android SDK / emulator available in some environments
+(e.g. a locked-down CI sandbox) — it is built and tested on GitHub Actions,
+which has the SDK preinstalled. To build locally with Android Studio or the
+command line, you need the Android SDK installed and `ANDROID_HOME` set;
+then:
+
+```
+./gradlew assembleDebug      # installable debug APK, signed with keystore/debug.keystore
+./gradlew bundleRelease      # unsigned release AAB — see docs/RELEASE.md before publishing
+./gradlew testDebugUnitTest  # unit tests (DailyArticleScheduler, UserPrefsRepository, bundled-content validation)
+./gradlew connectedDebugAndroidTest  # instrumented smoke test, needs a device/emulator
+```
+
+## CI / latest build
+
+Every push to `main` runs `.github/workflows/android.yml`, which lints,
+unit-tests, builds the debug APK and release AAB, attempts an emulator
+smoke test, and publishes a GitHub Release with the APK/AAB attached — see
+the repo's Releases page for the latest downloadable build and actual test
+results.

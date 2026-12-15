@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ArticleOne</string>
+    <string name="app_tagline">एक दिन। एक अनुच्छेद।</string>
+
+    <string name="nav_home">होम</string>
+    <string name="nav_articles">अनुच्छेद</string>
+    <string name="nav_bookmarks">सहेजे गए</string>
+    <string name="nav_settings">सेटिंग्स</string>
+
+    <string name="home_todays_article">आज का अनुच्छेद</string>
+    <string name="home_start_learning">सीखना शुरू करें</string>
+    <string name="home_continue">जारी रखें</string>
+    <string name="home_review_again">फिर से दोहराएँ</string>
+    <string name="home_learning_streak">लगातार सीखने के दिन</string>
+    <string name="home_articles_learned">सीखे गए अनुच्छेद</string>
+    <string name="home_daily_quiz">दैनिक प्रश्नोत्तरी</string>
+    <string name="home_daily_quiz_subtitle">अपने ज्ञान की जाँच करें</string>
+    <string name="home_daily_quiz_done_subtitle">आज के लिए पूर्ण</string>
+    <string name="home_new_badge">नया</string>
+    <string name="home_review_badge">पुनरावलोकन</string>
+    <string name="home_all_learned_title">आपने सभी अनुच्छेद सीख लिए हैं!</string>
+    <string name="home_all_learned_body">आपकी लगातार सीखने की लय बनी रहे, इसके लिए हम अनुच्छेदों को फिर से दोहराने के लिए दिखाते रहेंगे।</string>
+    <string name="home_days_suffix">दिन</string>
+    <string name="home_completion_label">पूर्ण</string>
+    <string name="home_quiz_score_label">प्रश्नोत्तरी स्कोर</string>
+
+    <string name="tab_official_text">आधिकारिक पाठ</string>
+    <string name="tab_explanation">सरल शब्दों में</string>
+    <string name="tab_example">वास्तविक जीवन का उदाहरण</string>
+
+    <string name="action_mark_learned">सीखा हुआ चिह्नित करें</string>
+    <string name="action_learned_done">सीख लिया</string>
+    <string name="action_bookmark_add">सहेजें</string>
+    <string name="action_bookmark_remove">सहेजा गया</string>
+    <string name="action_share">साझा करें</string>
+    <string name="action_take_quiz">प्रश्नोत्तरी लें</string>
+    <string name="action_font_size">टेक्स्ट आकार</string>
+
+    <string name="share_template"><![CDATA[अनुच्छेद %1$s: %2$s\n\n%3$s\n\nArticleOne के साथ सीखा — एक दिन। एक अनुच्छेद।]]></string>
+    <string name="translation_unavailable_notice">इस अनुच्छेद के लिए आधिकारिक %1$s पाठ की अभी स्वतंत्र रूप से पुष्टि नहीं हो पाई है, इसलिए हम इसके बजाय आधिकारिक अंग्रेज़ी पाठ दिखा रहे हैं।</string>
+    <string name="source_label">स्रोत</string>
+
+    <string name="quiz_title">दैनिक प्रश्नोत्तरी</string>
+    <string name="quiz_question_label">प्रश्न</string>
+    <string name="quiz_submit">जमा करें</string>
+    <string name="quiz_next">अगला</string>
+    <string name="quiz_finish">समाप्त करें</string>
+    <string name="quiz_correct_feedback">सही जवाब!</string>
+    <string name="quiz_incorrect_feedback">सही नहीं है</string>
+    <string name="quiz_score_summary">यह सही है, अपनी लय बनाए रखें!</string>
+    <string name="quiz_incorrect_summary">कोई बात नहीं — नीचे दी गई व्याख्या से याद रखना आसान होगा।</string>
+    <string name="quiz_already_done">आपने आज की प्रश्नोत्तरी पहले ही पूरी कर ली है। कल फिर से एक नई प्रश्नोत्तरी के लिए आएं।</string>
+    <string name="quiz_explanation_label">क्यों</string>
+
+    <string name="library_title">अनुच्छेद लाइब्रेरी</string>
+    <string name="library_search_hint">संख्या, शीर्षक या कीवर्ड से खोजें</string>
+    <string name="library_filter_all">सभी</string>
+    <string name="library_empty_results">आपकी खोज से कोई अनुच्छेद मेल नहीं खाता।</string>
+
+    <string name="bookmarks_title">सहेजे गए अनुच्छेद</string>
+    <string name="bookmarks_empty_title">अभी तक कुछ भी सहेजा नहीं गया</string>
+    <string name="bookmarks_empty_body">किसी भी अनुच्छेद पर सेव आइकन टैप करें ताकि आप उसे बाद में यहाँ पा सकें।</string>
+
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_theme">रूप-रंग</string>
+    <string name="settings_theme_light">हल्का (Light)</string>
+    <string name="settings_theme_dark">गहरा (Dark)</string>
+    <string name="settings_theme_system">सिस्टम डिफ़ॉल्ट</string>
+    <string name="settings_font_size">पठन टेक्स्ट आकार</string>
+    <string name="settings_font_size_small">छोटा</string>
+    <string name="settings_font_size_medium">मध्यम</string>
+    <string name="settings_font_size_large">बड़ा</string>
+    <string name="settings_reminder">दैनिक रिमाइंडर</string>
+    <string name="settings_reminder_enable">हर दिन याद दिलाएं</string>
+    <string name="settings_reminder_time">रिमाइंडर का समय</string>
+    <string name="settings_reminder_permission_denied">आपके फ़ोन की सेटिंग्स में सूचनाएं बंद हैं, इसलिए रिमाइंडर नहीं दिखेंगे। आप फिर भी ऐप में कभी भी सीख सकते हैं।</string>
+    <string name="settings_about">ऐप के बारे में</string>
+    <string name="settings_about_body">ArticleOne आपको हर दिन, सरल भाषा में, पूरी तरह ऑफ़लाइन भारत के संविधान का एक अनुच्छेद सीखने में मदद करता है।</string>
+    <string name="settings_disclaimer_title">अस्वीकरण</string>
+    <string name="settings_source_edition_label">सामग्री स्रोत</string>
+    <string name="settings_version">संस्करण</string>
+
+    <string name="onboarding_title_1">ArticleOne में आपका स्वागत है</string>
+    <string name="onboarding_body_1">भारत के संविधान का एक नया अनुच्छेद, हर दिन — सरल भाषा में।</string>
+    <string name="onboarding_title_2">अपने तरीके से सीखें</string>
+    <string name="onboarding_body_2">आधिकारिक पाठ, एक सरल व्याख्या और एक वास्तविक जीवन का उदाहरण पढ़ें। फिर दैनिक प्रश्नोत्तरी आज़माएं।</string>
+    <string name="onboarding_title_3">हमेशा ऑफ़लाइन</string>
+    <string name="onboarding_body_3">सब कुछ बिना इंटरनेट के काम करता है — आपकी लय, सहेजे गए अनुच्छेद और प्रगति आपके डिवाइस पर ही रहती है।</string>
+    <string name="onboarding_get_started">शुरू करें</string>
+    <string name="onboarding_skip">छोड़ें</string>
+    <string name="onboarding_next">अगला</string>
+
+    <string name="notification_channel_name">दैनिक अनुच्छेद रिमाइंडर</string>
+    <string name="notification_channel_description">आपको आज का संविधान अनुच्छेद सीखने की याद दिलाता है</string>
+    <string name="notification_title">अनुच्छेद %1$s तैयार है</string>
+    <string name="notification_body">%1$s — आज का एक-अनुच्छेद पाठ आपका इंतज़ार कर रहा है।</string>
+
+    <string name="common_ok">ठीक है</string>
+    <string name="common_cancel">रद्द करें</string>
+    <string name="common_done">हो गया</string>
+    <string name="common_back">वापस</string>
+    <string name="common_save">सहेजें</string>
+    <string name="common_close">बंद करें</string>
+    <string name="common_part_label">भाग</string>
+    <string name="common_category_label">श्रेणी</string>
+</resources>

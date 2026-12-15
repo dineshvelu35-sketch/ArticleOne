@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy_950">#061A33</color>
+    <color name="navy_900">#0B2545</color>
+    <color name="navy_800">#123A6B</color>
+    <color name="navy_700">#1A4D8F</color>
+    <color name="saffron_500">#FF9933</color>
+    <color name="saffron_700">#E07B00</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_dark">#0E1420</color>
+</resources>
