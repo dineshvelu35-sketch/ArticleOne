@@ -43,6 +43,13 @@ android {
             // Release build is intentionally left unsigned; sign it yourself before
             // publishing (see docs/RELEASE.md).
         }
+        // Small, shrunk, installable APK for direct download. Same applicationId and
+        // the committed debug key, so it upgrades in place over earlier installs.
+        create("sideload") {
+            initWith(getByName("release"))
+            signingConfig = signingConfigs.getByName("debug")
+            matchingFallbacks += "release"
+        }
     }
 
     compileOptions {

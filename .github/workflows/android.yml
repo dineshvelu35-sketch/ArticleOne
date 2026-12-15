@@ -36,7 +36,7 @@ jobs:
         run: ./gradlew testDebugUnitTest --stacktrace
 
       - name: Assemble debug APK
-        run: ./gradlew assembleDebug --stacktrace
+        run: ./gradlew assembleDebug assembleSideload --stacktrace
 
       - name: Bundle release AAB (unsigned)
         run: ./gradlew bundleRelease --stacktrace
@@ -67,7 +67,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: app-debug-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: |
+            app/build/outputs/apk/debug/app-debug.apk
+            app/build/outputs/apk/sideload/app-sideload.apk
           retention-days: 30
 
       - name: Upload release AAB
@@ -144,7 +146,7 @@ jobs:
       - name: Rename artifacts with version + run number
         run: |
           mkdir -p release-assets
-          cp dist/app-debug.apk "release-assets/ArticleOne-${{ needs.build.outputs.version_name }}-debug.apk"
+          cp dist/app-sideload.apk "release-assets/ArticleOne-${{ needs.build.outputs.version_name }}.apk"
           cp dist/app-release.aab "release-assets/ArticleOne-${{ needs.build.outputs.version_name }}-release-unsigned.aab"
           ls -la release-assets
 
