@@ -146,8 +146,8 @@ jobs:
       - name: Rename artifacts with version + run number
         run: |
           mkdir -p release-assets
-          cp dist/app-sideload.apk "release-assets/ArticleOne-${{ needs.build.outputs.version_name }}.apk"
-          cp dist/app-release.aab "release-assets/ArticleOne-${{ needs.build.outputs.version_name }}-release-unsigned.aab"
+          cp "$(find dist -name app-sideload.apk | head -1)" "release-assets/ArticleOne-${{ needs.build.outputs.version_name }}.apk"
+          cp "$(find dist -name app-release.aab | head -1)" "release-assets/ArticleOne-${{ needs.build.outputs.version_name }}-release-unsigned.aab"
           ls -la release-assets
 
       - name: Create / update GitHub Release
