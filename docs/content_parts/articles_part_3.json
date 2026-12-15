@@ -1,0 +1,1916 @@
+[
+  {
+    "id": "art_1",
+    "number": "1",
+    "part": "Part I",
+    "partTitle": "The Union and its Territory",
+    "category": "Other",
+    "title": "Name and territory of the Union",
+    "officialText": {
+      "en": "1. Name and territory of the Union.—(1) India, that is Bharat, shall be a Union of States.\n(2) The States and the territories thereof shall be as specified in the First Schedule.\n(3) The territory of India shall comprise—\n(a) the territories of the States;\n(b) the Union territories specified in the First Schedule; and\n(c) such other territories as may be acquired.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "This is the very first article of the Constitution. It declares that India (also called Bharat) is a Union of States, not a federation formed by an agreement among the states, which means no state can unilaterally secede. It also says India's territory includes all the states, the Union Territories listed in the First Schedule, and any territory India may acquire in future.",
+      "hi": "यह संविधान का सबसे पहला अनुच्छेद है। इसमें कहा गया है कि भारत (जिसे भारत भी कहा जाता है) राज्यों का एक संघ है, न कि राज्यों के समझौते से बना परिसंघ, जिसका अर्थ है कि कोई भी राज्य अपनी इच्छा से संघ से अलग नहीं हो सकता। इसमें यह भी बताया गया है कि भारत के क्षेत्र में सभी राज्य, पहली अनुसूची में सूचीबद्ध संघ राज्यक्षेत्र, और भविष्य में अर्जित कोई भी अन्य क्षेत्र शामिल हैं।",
+      "ta": "இது அரசியலமைப்பின் முதல் பிரிவு ஆகும். இந்தியா (பாரதம் என்றும் அழைக்கப்படும்) மாநிலங்களின் ஒன்றியம் என்று இது அறிவிக்கிறது, மாநிலங்களின் ஒப்பந்தத்தால் உருவான கூட்டமைப்பு அல்ல; அதாவது எந்த மாநிலமும் தானாக ஒன்றியத்திலிருந்து பிரிய முடியாது. இந்தியாவின் பிரதேசத்தில் அனைத்து மாநிலங்களும், முதல் அட்டவணையில் குறிப்பிடப்பட்ட யூனியன் பிரதேசங்களும், எதிர்காலத்தில் பெறப்படும் பிற பிரதேசங்களும் அடங்கும் என்றும் இது கூறுகிறது."
+    },
+    "example": {
+      "en": "When Sikkim merged with India in 1975 and became a new State, and when Jammu & Kashmir was reorganised into Union Territories in 2019, these changes were carried out by amending the First Schedule under Article 1, not by any state 'opting out' of the Union.",
+      "hi": "1975 में सिक्किम के भारत में विलय होकर एक नया राज्य बनने, और 2019 में जम्मू-कश्मीर के पुनर्गठन से संघ राज्यक्षेत्र बनने जैसे परिवर्तन अनुच्छेद 1 के तहत पहली अनुसूची में संशोधन करके किए गए, न कि किसी राज्य द्वारा संघ से 'बाहर निकलने' के विकल्प से।",
+      "ta": "1975-ல் சிக்கிம் இந்தியாவுடன் இணைந்து புதிய மாநிலமானது, மற்றும் 2019-ல் ஜம்மு-காஷ்மீர் யூனியன் பிரதேசங்களாக மறுசீரமைக்கப்பட்டது ஆகிய மாற்றங்கள் அனுச்சேதம் 1-இன் கீழ் முதல் அட்டவணையில் திருத்தம் செய்வதன் மூலம் நடைபெற்றன, எந்த மாநிலமும் ஒன்றியத்திலிருந்து 'வெளியேறும்' வழியில் அல்ல."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 1 describes India as a 'Union of States' rather than a federation of states. What is the key practical implication of this choice of words?",
+        "hi": "अनुच्छेद 1 भारत को राज्यों का 'परिसंघ' न कहकर 'संघ' (यूनियन) क्यों कहता है - इसका मुख्य व्यावहारिक अर्थ क्या है?",
+        "ta": "அனுச்சேதம் 1, இந்தியாவை மாநிலங்களின் 'கூட்டமைப்பு' என்று அழைக்காமல் 'ஒன்றியம்' என்று அழைப்பதன் முக்கிய நடைமுறை அர்த்தம் என்ன?"
+      },
+      "options": {
+        "en": [
+          "States can freely secede from India by referendum",
+          "No state has the right to secede from the Union",
+          "States can form their own separate constitutions",
+          "The Union exists only as long as all states agree to remain"
+        ],
+        "hi": [
+          "राज्य जनमत संग्रह द्वारा स्वतंत्र रूप से भारत से अलग हो सकते हैं",
+          "किसी भी राज्य को संघ से अलग होने का अधिकार नहीं है",
+          "राज्य अपने अलग संविधान बना सकते हैं",
+          "जब तक सभी राज्य सहमत हों, तभी तक संघ बना रहता है"
+        ],
+        "ta": [
+          "மாநிலங்கள் வாக்கெடுப்பு மூலம் சுதந்திரமாக இந்தியாவிலிருந்து பிரியலாம்",
+          "எந்த மாநிலத்திற்கும் ஒன்றியத்திலிருந்து பிரியும் உரிமை இல்லை",
+          "மாநிலங்கள் தங்கள் சொந்த தனி அரசியலமைப்புகளை உருவாக்கலாம்",
+          "அனைத்து மாநிலங்களும் ஒப்புக்கொள்ளும் வரை மட்டுமே ஒன்றியம் உள்ளது"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "By calling India a 'Union' rather than a voluntary federation, the Constitution makers made clear that the states have no right to secede; the Union is indestructible even though individual state boundaries can be changed by Parliament.",
+        "hi": "भारत को 'परिसंघ' के बजाय 'संघ' कहकर संविधान निर्माताओं ने स्पष्ट किया कि राज्यों को अलग होने का कोई अधिकार नहीं है; संघ अविभाज्य है, भले ही संसद राज्यों की सीमाएँ बदल सकती है।",
+        "ta": "இந்தியாவை 'கூட்டமைப்பு' என்பதற்குப் பதிலாக 'ஒன்றியம்' என்று அழைப்பதன் மூலம், அரசியலமைப்பு உருவாக்குநர்கள் மாநிலங்களுக்கு பிரியும் உரிமை இல்லை என்பதை தெளிவுபடுத்தினர்; பாராளுமன்றம் மாநில எல்லைகளை மாற்றினாலும் ஒன்றியம் அழிக்க முடியாதது."
+      }
+    }
+  },
+  {
+    "id": "art_5",
+    "number": "5",
+    "part": "Part II",
+    "partTitle": "Citizenship",
+    "category": "Other",
+    "title": "Citizenship at the commencement of the Constitution",
+    "officialText": {
+      "en": "5. Citizenship at the commencement of the Constitution.—At the commencement of this Constitution, every person who has his domicile in the territory of India and—\n(a) who was born in the territory of India; or\n(b) either of whose parents was born in the territory of India; or\n(c) who has been ordinarily resident in the territory of India for not less than five years immediately preceding such commencement,\nshall be a citizen of India.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 5 defined who automatically became a citizen of India when the Constitution came into force on 26 January 1950. A person qualified if they were domiciled in India and either were born there, had a parent born there, or had lived there for at least five years immediately before that date.",
+      "hi": "अनुच्छेद 5 यह तय करता है कि 26 जनवरी 1950 को संविधान लागू होने के समय कौन व्यक्ति स्वतः भारत का नागरिक बन गया। कोई व्यक्ति योग्य होता था यदि उसका निवास (डोमिसाइल) भारत में था और या तो वह भारत में पैदा हुआ था, या उसके माता-पिता में से कोई भारत में पैदा हुआ था, या वह संविधान लागू होने से ठीक पहले कम से कम पाँच वर्षों से भारत में सामान्य रूप से निवास कर रहा था।",
+      "ta": "அனுச்சேதம் 5, 1950 ஜனவரி 26-ல் அரசியலமைப்பு நடைமுறைக்கு வந்தபோது யார் தானாக இந்தியக் குடிமகனாக ஆனார் என்பதை நிர்ணயிக்கிறது. ஒரு நபர் இந்தியாவில் வதிவிடம் (domicile) கொண்டிருந்து, அவர் இந்தியாவில் பிறந்திருந்தால், அல்லது அவரது பெற்றோரில் ஒருவர் இந்தியாவில் பிறந்திருந்தால், அல்லது அந்த நாளுக்கு முன் குறைந்தது ஐந்து ஆண்டுகளாக இந்தியாவில் நிரந்தரமாக வசித்திருந்தால் தகுதி பெற்றார்."
+    },
+    "example": {
+      "en": "A person whose family had lived in Delhi for generations, and who was born there before 1950, automatically became an Indian citizen under Article 5 the moment the Constitution commenced, without needing to apply for citizenship.",
+      "hi": "जिस परिवार की पीढ़ियाँ दिल्ली में रहती आई हों और जो व्यक्ति 1950 से पहले वहाँ पैदा हुआ हो, वह संविधान लागू होते ही अनुच्छेद 5 के तहत स्वतः भारत का नागरिक बन गया, बिना नागरिकता के लिए आवेदन किए।",
+      "ta": "தலைமுறைகளாக டெல்லியில் வாழ்ந்து வந்த ஒரு குடும்பத்தில் 1950-க்கு முன் பிறந்த நபர், அரசியலமைப்பு நடைமுறைக்கு வந்த உடனேயே அனுச்சேதம் 5-இன் கீழ் எந்த விண்ணப்பமும் இல்லாமல் தானாக இந்தியக் குடிமகனானார்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Under Article 5, a person could become a citizen of India at the commencement of the Constitution even if they themselves were NOT born in India. On what other ground could they qualify?",
+        "hi": "अनुच्छेद 5 के अनुसार, कोई व्यक्ति भले ही स्वयं भारत में पैदा न हुआ हो, फिर भी संविधान लागू होने के समय भारत का नागरिक बन सकता था - किस आधार पर?",
+        "ta": "அனுச்சேதம் 5-இன் படி, ஒரு நபர் இந்தியாவில் பிறக்காமலேயே அரசியலமைப்பு நடைமுறைக்கு வந்தபோது இந்தியக் குடிமகனாக முடியும் - வேறு எந்த அடிப்படையில்?"
+      },
+      "options": {
+        "en": [
+          "Only if they owned property in India",
+          "If either of their parents was born in the territory of India, or they had been ordinarily resident in India for at least five years",
+          "If they could prove they paid taxes in India",
+          "If they were employed by the Government of India"
+        ],
+        "hi": [
+          "केवल यदि उसके पास भारत में संपत्ति हो",
+          "यदि उसके माता-पिता में से कोई भारत में पैदा हुआ हो, या वह कम से कम पाँच वर्षों से भारत में सामान्य रूप से निवासी हो",
+          "यदि वह भारत में कर चुकाने का प्रमाण दे सके",
+          "यदि वह भारत सरकार में कार्यरत हो"
+        ],
+        "ta": [
+          "இந்தியாவில் சொத்து வைத்திருந்தால் மட்டும்",
+          "பெற்றோரில் ஒருவர் இந்தியாவில் பிறந்திருந்தால், அல்லது குறைந்தது ஐந்து ஆண்டுகள் இந்தியாவில் நிரந்தர வசிப்பவராக இருந்தால்",
+          "இந்தியாவில் வரி செலுத்தியதை நிரூபித்தால்",
+          "இந்திய அரசில் பணிபுரிந்தால்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 5 lists three alternative grounds — birth in India, a parent born in India, or five years' ordinary residence immediately before commencement — any one of which, combined with domicile in India, made a person a citizen on 26 January 1950.",
+        "hi": "अनुच्छेद 5 तीन वैकल्पिक आधार देता है - भारत में जन्म, माता-पिता में से किसी का भारत में जन्म, या संविधान लागू होने से ठीक पहले पाँच वर्षों का सामान्य निवास - इनमें से कोई भी एक, भारत में डोमिसाइल के साथ मिलकर, 26 जनवरी 1950 को व्यक्ति को नागरिक बनाता था।",
+        "ta": "அனுச்சேதம் 5 மூன்று மாற்று அடிப்படைகளை தருகிறது - இந்தியாவில் பிறப்பு, பெற்றோரில் ஒருவர் இந்தியாவில் பிறப்பு, அல்லது நடைமுறைக்கு வருவதற்கு முன் ஐந்து ஆண்டுகள் நிரந்தர வசிப்பு - இவற்றில் ஏதேனும் ஒன்று, இந்தியாவில் வதிவிடத்துடன் சேர்ந்து, 1950 ஜனவரி 26-ல் நபரை குடிமகனாக்கியது."
+      }
+    }
+  },
+  {
+    "id": "art_11",
+    "number": "11",
+    "part": "Part II",
+    "partTitle": "Citizenship",
+    "category": "Other",
+    "title": "Parliament to regulate the right of citizenship by law",
+    "officialText": {
+      "en": "11. Parliament to regulate the right of citizenship by law.—Nothing in the foregoing provisions of this Part shall derogate from the power of Parliament to make any provision with respect to the acquisition and termination of citizenship and all other matters relating to citizenship.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 11 makes clear that the detailed citizenship rules in Articles 5 to 10 are not the last word — Parliament has full power to make laws on acquiring and losing Indian citizenship, and on any other citizenship matter. This is why India's main citizenship law is a statute (the Citizenship Act, 1955) passed under this article, not the Constitution itself.",
+      "hi": "अनुच्छेद 11 स्पष्ट करता है कि अनुच्छेद 5 से 10 में दी गई नागरिकता संबंधी बातें अंतिम नहीं हैं - संसद को नागरिकता प्राप्त करने, समाप्त करने और उससे जुड़े अन्य सभी मामलों पर कानून बनाने की पूरी शक्ति है। इसीलिए भारत का मुख्य नागरिकता कानून (नागरिकता अधिनियम, 1955) संविधान में सीधे न होकर एक सामान्य कानून के रूप में बनाया गया है।",
+      "ta": "அனுச்சேதம் 11, அனுச்சேதங்கள் 5 முதல் 10 வரை கொடுக்கப்பட்ட குடியுரிமை விதிகள் இறுதியானவை அல்ல என்பதை தெளிவுபடுத்துகிறது - குடியுரிமை பெறுதல், இழத்தல் மற்றும் தொடர்பான அனைத்து விஷயங்களிலும் சட்டம் இயற்ற பாராளுமன்றத்திற்கு முழு அதிகாரம் உண்டு. இதனால்தான் இந்தியாவின் முக்கிய குடியுரிமை சட்டம் (குடியுரிமை சட்டம், 1955) அரசியலமைப்பிலேயே இல்லாமல் ஒரு சாதாரண சட்டமாக இயற்றப்பட்டுள்ளது."
+    },
+    "example": {
+      "en": "The Citizenship Act, 1955, and its later amendments (such as the Citizenship (Amendment) Act, 2019), which set out detailed rules for acquiring citizenship by birth, descent, registration or naturalisation, were enacted by Parliament using the power granted under Article 11.",
+      "hi": "नागरिकता अधिनियम, 1955 और उसके बाद के संशोधन (जैसे नागरिकता (संशोधन) अधिनियम, 2019), जो जन्म, वंश, पंजीकरण या देशीयकरण द्वारा नागरिकता प्राप्त करने के विस्तृत नियम तय करते हैं, संसद द्वारा अनुच्छेद 11 में दी गई शक्ति का उपयोग करके बनाए गए।",
+      "ta": "பிறப்பு, வம்சாவளி, பதிவு அல்லது குடியுரிமைப்பெறுதல் மூலம் குடியுரிமை பெறுவதற்கான விரிவான விதிகளை வகுக்கும் குடியுரிமை சட்டம், 1955 மற்றும் அதன் பிந்தைய திருத்தங்கள் (எ.கா., குடியுரிமை (திருத்தம்) சட்டம், 2019), அனுச்சேதம் 11-இன் கீழ் பாராளுமன்றத்தால் இயற்றப்பட்டவை."
+    },
+    "quiz": {
+      "question": {
+        "en": "Why does India not need to amend the Constitution every time it wants to change the detailed rules of citizenship?",
+        "hi": "भारत को नागरिकता के विस्तृत नियम बदलने के लिए हर बार संविधान में संशोधन क्यों नहीं करना पड़ता?",
+        "ta": "குடியுரிமையின் விரிவான விதிகளை மாற்ற இந்தியா ஒவ்வொரு முறையும் அரசியலமைப்பை திருத்த வேண்டிய அவசியம் ஏன் இல்லை?"
+      },
+      "options": {
+        "en": [
+          "Because citizenship cannot legally be changed in India",
+          "Because Article 11 gives Parliament full power to make ordinary laws on acquisition and termination of citizenship",
+          "Because the Supreme Court decides citizenship rules directly",
+          "Because state legislatures make citizenship laws"
+        ],
+        "hi": [
+          "क्योंकि भारत में नागरिकता कानूनी रूप से बदली नहीं जा सकती",
+          "क्योंकि अनुच्छेद 11 संसद को नागरिकता प्राप्ति और समाप्ति पर सामान्य कानून बनाने की पूरी शक्ति देता है",
+          "क्योंकि सर्वोच्च न्यायालय सीधे नागरिकता नियम तय करता है",
+          "क्योंकि राज्य विधानमंडल नागरिकता कानून बनाते हैं"
+        ],
+        "ta": [
+          "இந்தியாவில் குடியுரிமையை சட்டப்படி மாற்ற முடியாது என்பதால்",
+          "அனுச்சேதம் 11, குடியுரிமை பெறுதல் மற்றும் முடிவுறுத்தல் குறித்து சாதாரண சட்டம் இயற்ற பாராளுமன்றத்திற்கு முழு அதிகாரம் தருவதால்",
+          "உச்ச நீதிமன்றம் நேரடியாக குடியுரிமை விதிகளை முடிவு செய்வதால்",
+          "மாநில சட்டமன்றங்கள் குடியுரிமை சட்டங்களை இயற்றுவதால்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 11 expressly preserves Parliament's power to legislate on citizenship, which is why matters like the Citizenship Act, 1955 can be amended by ordinary legislation rather than constitutional amendment.",
+        "hi": "अनुच्छेद 11 स्पष्ट रूप से संसद की नागरिकता पर कानून बनाने की शक्ति सुरक्षित रखता है, इसीलिए नागरिकता अधिनियम, 1955 जैसे कानूनों में संवैधानिक संशोधन के बजाय सामान्य कानून के जरिए बदलाव किया जा सकता है।",
+        "ta": "அனுச்சேதம் 11 பாராளுமன்றத்தின் குடியுரிமை மீதான சட்டம் இயற்றும் அதிகாரத்தை தெளிவாக பாதுகாக்கிறது, இதனால்தான் குடியுரிமை சட்டம், 1955 போன்ற சட்டங்களை அரசியலமைப்பு திருத்தத்திற்கு பதிலாக சாதாரண சட்டத்தின் மூலம் மாற்ற முடிகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_52",
+    "number": "52",
+    "part": "Part V",
+    "partTitle": "The Union",
+    "category": "Union Executive",
+    "title": "The President of India",
+    "officialText": {
+      "en": "52. The President of India.—There shall be a President of India.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 52 simply establishes the office of President of India as the constitutional Head of State. All other articles (53 onwards) build on this single office — the President's actual powers, how he or she is elected, and the role are detailed in the articles that follow.",
+      "hi": "अनुच्छेद 52 केवल भारत के राष्ट्रपति के पद की स्थापना करता है, जो देश का संवैधानिक राष्ट्राध्यक्ष है। इसके बाद के अनुच्छेद (53 से आगे) इसी एक पद पर आधारित हैं - राष्ट्रपति की वास्तविक शक्तियाँ, चुनाव की प्रक्रिया और भूमिका आगे के अनुच्छेदों में बताई गई है।",
+      "ta": "அனுச்சேதம் 52, இந்தியக் குடியரசுத் தலைவர் பதவியை - நாட்டின் அரசியலமைப்பு தலைவர் பதவியை - நிறுவுகிறது. இதற்குப் பின் வரும் அனுச்சேதங்கள் (53 முதலியவை) இந்த ஒற்றை பதவியை அடிப்படையாகக் கொண்டவை - குடியரசுத் தலைவரின் உண்மையான அதிகாரங்கள், தேர்வு முறை ஆகியவை அடுத்த அனுச்சேதங்களில் விவரிக்கப்பட்டுள்ளன."
+    },
+    "example": {
+      "en": "India has had 15 Presidents so far, from Dr. Rajendra Prasad (1950) to the current incumbent — each one holding the single office that Article 52 creates.",
+      "hi": "भारत में अब तक 15 राष्ट्रपति हो चुके हैं, डॉ. राजेंद्र प्रसाद (1950) से लेकर वर्तमान राष्ट्रपति तक - ये सभी उसी एक पद पर रहे जिसे अनुच्छेद 52 बनाता है।",
+      "ta": "டாக்டர் ராஜேந்திர பிரசாத் (1950) முதல் தற்போதைய குடியரசுத் தலைவர் வரை இந்தியாவில் இதுவரை 15 குடியரசுத் தலைவர்கள் பதவி வகித்துள்ளனர் - இவர்கள் அனைவரும் அனுச்சேதம் 52 உருவாக்கும் ஒரே பதவியில் இருந்தவர்கள்."
+    },
+    "quiz": {
+      "question": {
+        "en": "What does Article 52 itself establish?",
+        "hi": "अनुच्छेद 52 स्वयं क्या स्थापित करता है?",
+        "ta": "அனுச்சேதம் 52 நேரடியாக எதை நிறுவுகிறது?"
+      },
+      "options": {
+        "en": [
+          "The powers of the President",
+          "The eligibility criteria for President",
+          "The existence of the office of President of India",
+          "The term of the President's office"
+        ],
+        "hi": [
+          "राष्ट्रपति की शक्तियाँ",
+          "राष्ट्रपति बनने की योग्यता",
+          "भारत के राष्ट्रपति के पद का अस्तित्व",
+          "राष्ट्रपति के कार्यकाल की अवधि"
+        ],
+        "ta": [
+          "குடியரசுத் தலைவரின் அதிகாரங்கள்",
+          "குடியரசுத் தலைவராக தேர்ந்தெடுக்கப்பட தகுதிகள்",
+          "இந்தியக் குடியரசுத் தலைவர் பதவியின் இருப்பு",
+          "குடியரசுத் தலைவரின் பதவிக்காலம்"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Article 52 is a one-line article that simply creates the office; the President's powers, qualifications and term are dealt with in later articles such as 53, 58 and 56.",
+        "hi": "अनुच्छेद 52 एक पंक्ति का अनुच्छेद है जो केवल पद बनाता है; राष्ट्रपति की शक्तियाँ, योग्यता और कार्यकाल बाद के अनुच्छेदों जैसे 53, 58 और 56 में बताए गए हैं।",
+        "ta": "அனுச்சேதம் 52 ஒரே வரியில் பதவியை மட்டும் உருவாக்குகிறது; அதிகாரங்கள், தகுதிகள் மற்றும் பதவிக்காலம் 53, 58, 56 போன்ற அடுத்த அனுச்சேதங்களில் கையாளப்படுகின்றன."
+      }
+    }
+  },
+  {
+    "id": "art_53",
+    "number": "53",
+    "part": "Part V",
+    "partTitle": "The Union",
+    "category": "Union Executive",
+    "title": "Executive power of the Union",
+    "officialText": {
+      "en": "53. Executive power of the Union.—(1) The executive power of the Union shall be vested in the President and shall be exercised by him either directly or through officers subordinate to him in accordance with this Constitution.\n(2) Without prejudice to the generality of the foregoing provision, the supreme command of the Defence Forces of the Union shall be vested in the President and the exercise thereof shall be regulated by law.\n(3) Nothing in this article shall—\n(a) be deemed to transfer to the President any functions conferred by any existing law on the Government of any State or other authority; or\n(b) prevent Parliament from conferring by law functions on authorities other than the President.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 53 vests all executive power of the Union (the central government) in the President, who exercises it either personally or, in practice, through officers and ministers acting in his/her name. It also makes the President the Supreme Commander of India's Defence Forces, while clarifying this doesn't disturb powers already given to states or allow bypassing Parliament's power to assign functions elsewhere.",
+      "hi": "अनुच्छेद 53 संघ (केंद्र सरकार) की संपूर्ण कार्यपालिका शक्ति राष्ट्रपति में निहित करता है, जो इसका प्रयोग स्वयं या, व्यवहार में, अधिकारियों और मंत्रियों के माध्यम से राष्ट्रपति के नाम पर करते हैं। यह राष्ट्रपति को भारत की रक्षा सेनाओं का सर्वोच्च सेनापति भी बनाता है, साथ ही यह स्पष्ट करता है कि इससे राज्यों को पहले से दी गई शक्तियाँ प्रभावित नहीं होतीं।",
+      "ta": "அனுச்சேதம் 53, யூனியனின் (மத்திய அரசின்) முழு நிர்வாக அதிகாரத்தையும் குடியரசுத் தலைவரிடம் ஒப்படைக்கிறது; இதை அவர் நேரடியாகவோ அல்லது நடைமுறையில் அதிகாரிகள் மற்றும் அமைச்சர்கள் மூலமாகவோ குடியரசுத் தலைவரின் பெயரில் செயல்படுத்துகிறார். இது குடியரசுத் தலைவரை இந்தியாவின் பாதுகாப்புப் படைகளின் தலைமைத் தளபதியாகவும் ஆக்குகிறது, மேலும் இது மாநிலங்களுக்கு ஏற்கனவே வழங்கப்பட்ட அதிகாரங்களை பாதிக்காது என்றும் தெளிவுபடுத்துகிறது."
+    },
+    "example": {
+      "en": "Every executive action of the Government of India — from a ministry issuing an order to the armed forces conducting operations — is formally taken 'in the name of the President', even though real decision-making rests with the Council of Ministers under Article 74.",
+      "hi": "भारत सरकार की हर कार्यपालक कार्रवाई - किसी मंत्रालय के आदेश से लेकर सशस्त्र बलों के अभियानों तक - औपचारिक रूप से 'राष्ट्रपति के नाम पर' की जाती है, भले ही वास्तविक निर्णय अनुच्छेद 74 के तहत मंत्रिपरिषद द्वारा लिए जाते हों।",
+      "ta": "ஒரு அமைச்சகம் பிறப்பிக்கும் உத்தரவு முதல் ஆயுதப் படைகளின் நடவடிக்கைகள் வரை, இந்திய அரசின் ஒவ்வொரு நிர்வாக நடவடிக்கையும் முறையாக 'குடியரசுத் தலைவரின் பெயரில்' எடுக்கப்படுகிறது, உண்மையான முடிவுகள் அனுச்சேதம் 74-இன் கீழ் அமைச்சரவையால் எடுக்கப்பட்டாலும்."
+    },
+    "quiz": {
+      "question": {
+        "en": "In whom does Article 53 vest the executive power of the Union?",
+        "hi": "अनुच्छेद 53 संघ की कार्यपालिका शक्ति किसमें निहित करता है?",
+        "ta": "அனுச்சேதம் 53 யூனியனின் நிர்வாக அதிகாரத்தை யாரிடம் ஒப்படைக்கிறது?"
+      },
+      "options": {
+        "en": [
+          "The Prime Minister",
+          "The President",
+          "The Chief Justice of India",
+          "The Parliament"
+        ],
+        "hi": [
+          "प्रधानमंत्री में",
+          "राष्ट्रपति में",
+          "भारत के मुख्य न्यायाधीश में",
+          "संसद में"
+        ],
+        "ta": [
+          "பிரதமர்",
+          "குடியரசுத் தலைவர்",
+          "இந்திய தலைமை நீதிபதி",
+          "பாராளுமன்றம்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 53(1) vests the executive power of the Union in the President, exercised directly or through subordinate officers in accordance with the Constitution.",
+        "hi": "अनुच्छेद 53(1) संघ की कार्यपालिका शक्ति राष्ट्रपति में निहित करता है, जिसका प्रयोग वे संविधान के अनुसार स्वयं या अधीनस्थ अधिकारियों के माध्यम से करते हैं।",
+        "ta": "அனுச்சேதம் 53(1) யூனியனின் நிர்வாக அதிகாரத்தை குடியரசுத் தலைவரிடம் ஒப்படைக்கிறது, இதை அவர் அரசியலமைப்பிற்கு இணங்க நேரடியாகவோ அல்லது கீழ்நிலை அதிகாரிகள் மூலமாகவோ செயல்படுத்துகிறார்."
+      }
+    }
+  },
+  {
+    "id": "art_61",
+    "number": "61",
+    "part": "Part V",
+    "partTitle": "The Union",
+    "category": "Union Executive",
+    "title": "Procedure for impeachment of the President",
+    "officialText": {
+      "en": "61. Procedure for impeachment of the President.—(1) When a President is to be impeached for violation of the Constitution, the charge shall be preferred by either House of Parliament.\n(2) No such charge shall be preferred unless—\n(a) the proposal to prefer such charge is contained in a resolution which has been moved after at least fourteen days' notice in writing signed by not less than one-fourth of the total number of members of the House has been given of their intention to move the resolution, and\n(b) such resolution has been passed by a majority of not less than two-thirds of the total membership of the House.\n(3) When a charge has been so preferred by either House of Parliament, the other House shall investigate the charge or cause the charge to be investigated and the President shall have the right to appear and to be represented at such investigation.\n(4) If as a result of the investigation a resolution is passed by a majority of not less than two-thirds of the total membership of the House by which the charge was investigated or caused to be investigated, declaring that the charge preferred against the President has been sustained, such resolution shall have the effect of removing the President from his office as from the date on which the resolution is so passed.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 61 lays down the only way a sitting President can be removed — impeachment for 'violation of the Constitution'. The charge can be initiated in either House of Parliament by a resolution with 14 days' notice, signed by at least a quarter of that House's members, and passed by a two-thirds majority; the other House then investigates, and removal happens only if that House too passes the charge by a two-thirds majority.",
+      "hi": "अनुच्छेद 61 राष्ट्रपति को पद से हटाने का एकमात्र तरीका बताता है - 'संविधान के उल्लंघन' के लिए महाभियोग। आरोप संसद के किसी भी सदन में 14 दिन की सूचना वाले प्रस्ताव से शुरू किया जा सकता है, जिस पर उस सदन के कम से कम एक-चौथाई सदस्यों के हस्ताक्षर हों और जिसे दो-तिहाई बहुमत से पारित किया गया हो; फिर दूसरा सदन जाँच करता है, और राष्ट्रपति को हटाया तभी जाता है जब वह सदन भी आरोप को दो-तिहाई बहुमत से पारित करे।",
+      "ta": "அனுச்சேதம் 61, பதவியிலுள்ள குடியரசுத் தலைவரை நீக்குவதற்கான ஒரே வழியை விதிக்கிறது - 'அரசியலமைப்பை மீறியதற்காக' பதவி நீக்கம். பாராளுமன்றத்தின் எந்த ஒரு அவையிலும், 14 நாள் முன்னறிவிப்புடன், அந்த அவையின் குறைந்தது கால் பகுதி உறுப்பினர்கள் கையெழுத்திட்ட தீர்மானமாக குற்றச்சாட்டு தொடங்கப்பட்டு, மூன்றில் இரண்டு பெரும்பான்மையுடன் நிறைவேற்றப்பட வேண்டும்; பின்னர் மறு அவை விசாரணை செய்கிறது, அந்த அவையும் மூன்றில் இரண்டு பெரும்பான்மையுடன் குற்றச்சாட்டை உறுதிப்படுத்தினால் மட்டுமே நீக்கம் நடைபெறும்."
+    },
+    "example": {
+      "en": "No Indian President has ever actually been impeached under Article 61, though the procedure exists as a safeguard — it has been discussed during political controversies, but no case has gone to an actual vote in Parliament.",
+      "hi": "अनुच्छेद 61 के तहत आज तक किसी भारतीय राष्ट्रपति पर वास्तव में महाभियोग नहीं चलाया गया है, हालाँकि यह प्रक्रिया एक सुरक्षा उपाय के रूप में मौजूद है - राजनीतिक विवादों के दौरान इसकी चर्चा हुई है, पर संसद में कभी वास्तविक मतदान तक मामला नहीं पहुँचा।",
+      "ta": "அனுச்சேதம் 61-இன் கீழ் இதுவரை எந்த இந்திய குடியரசுத் தலைவரும் உண்மையில் பதவி நீக்கம் செய்யப்படவில்லை, ஆனாலும் இந்த நடைமுறை ஒரு பாதுகாப்பு வழிமுறையாக உள்ளது - அரசியல் சர்ச்சைகளின் போது இது விவாதிக்கப்பட்டாலும், பாராளுமன்றத்தில் உண்மையான வாக்கெடுப்புக்கு எந்த வழக்கும் சென்றதில்லை."
+    },
+    "quiz": {
+      "question": {
+        "en": "What majority is required in each House of Parliament to remove a President under Article 61?",
+        "hi": "अनुच्छेद 61 के तहत राष्ट्रपति को हटाने के लिए संसद के प्रत्येक सदन में कितना बहुमत आवश्यक है?",
+        "ta": "அனுச்சேதம் 61-இன் கீழ் குடியரசுத் தலைவரை நீக்க பாராளுமன்றத்தின் ஒவ்வொரு அவையிலும் எவ்வளவு பெரும்பான்மை தேவை?"
+      },
+      "options": {
+        "en": [
+          "Simple majority of members present",
+          "Majority of total membership only",
+          "Two-thirds majority of total membership",
+          "Unanimous vote"
+        ],
+        "hi": [
+          "उपस्थित सदस्यों का साधारण बहुमत",
+          "केवल कुल सदस्यता का बहुमत",
+          "कुल सदस्यता का दो-तिहाई बहुमत",
+          "सर्वसम्मत मतदान"
+        ],
+        "ta": [
+          "வந்திருக்கும் உறுப்பினர்களின் எளிய பெரும்பான்மை",
+          "மொத்த உறுப்பினர் எண்ணிக்கையின் பெரும்பான்மை மட்டும்",
+          "மொத்த உறுப்பினர் எண்ணிக்கையில் மூன்றில் இரண்டு பெரும்பான்மை",
+          "ஒருமித்த வாக்கெடுப்பு"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Article 61 requires the impeachment resolution to be passed by a majority of not less than two-thirds of the total membership of the House, both to prefer the charge and, in the other House, to sustain it.",
+        "hi": "अनुच्छेद 61 के अनुसार महाभियोग प्रस्ताव को सदन की कुल सदस्यता के कम से कम दो-तिहाई बहुमत से पारित होना चाहिए - आरोप लगाने वाले सदन में भी और जाँच करने वाले दूसरे सदन में भी।",
+        "ta": "அனுச்சேதம் 61-இன் படி, பதவி நீக்கத் தீர்மானம் அவையின் மொத்த உறுப்பினர் எண்ணிக்கையில் குறைந்தது மூன்றில் இரண்டு பெரும்பான்மையுடன் நிறைவேற்றப்பட வேண்டும் - குற்றச்சாட்டை முன்வைக்கும் அவையிலும், விசாரிக்கும் மறு அவையிலும்."
+      }
+    }
+  },
+  {
+    "id": "art_72",
+    "number": "72",
+    "part": "Part V",
+    "partTitle": "The Union",
+    "category": "Union Executive",
+    "title": "Power of President to grant pardons",
+    "officialText": {
+      "en": "72. Power of President to grant pardons, etc., and to suspend, remit or commute sentences in certain cases.—(1) The President shall have the power to grant pardons, reprieves, respites or remissions of punishment or to suspend, remit or commute the sentence of any person convicted of any offence—\n(a) in all cases where the punishment or sentence is by a Court Martial;\n(b) in all cases where the punishment or sentence is for an offence against any law relating to a matter to which the executive power of the Union extends;\n(c) in all cases where the sentence is a sentence of death.\n(2) Nothing in sub-clause (a) of clause (1) shall affect the power to suspend, remit or commute a sentence of death exercisable by the Governor of a State under any law for the time being in force.\n(3) Nothing in sub-clause (c) of clause (1) shall affect the power to suspend, remit or commute a sentence of death exercisable by the Governor of a State under any law for the time being in force.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 72 gives the President power to grant pardons, reprieves, respites or remissions of punishment, or to suspend, remit or commute sentences, in three situations: court-martial sentences, sentences for offences against Union laws, and all death sentences (regardless of which law they're under). This death-sentence power overlaps with, but doesn't replace, a similar pardoning power that Governors have under Article 161.",
+      "hi": "अनुच्छेद 72 राष्ट्रपति को क्षमादान, लघुकरण, विराम या दंड को निलंबित, क्षमा या परिवर्तित करने की शक्ति देता है, तीन स्थितियों में: कोर्ट मार्शल द्वारा दी गई सज़ा, संघ के कानूनों के विरुद्ध अपराधों की सज़ा, और सभी मृत्युदंड (चाहे वे किसी भी कानून के तहत हों)। यह शक्ति राज्यपाल की अनुच्छेद 161 के तहत समान क्षमादान शक्ति से मिलती-जुलती है, पर उसकी जगह नहीं लेती।",
+      "ta": "அனுச்சேதம் 72, குடியரசுத் தலைவருக்கு மூன்று நிலைகளில் மன்னிப்பு, தண்டனையை குறைத்தல், இடைநிறுத்துதல் அல்லது மாற்றுதல் அதிகாரத்தை வழங்குகிறது: இராணுவ நீதிமன்ற தண்டனைகள், யூனியன் சட்டங்களுக்கு எதிரான குற்றங்களுக்கான தண்டனைகள், மற்றும் அனைத்து மரண தண்டனைகளும். இந்த மரண தண்டனை அதிகாரம் ஆளுநர்களுக்கு அனுச்சேதம் 161-இன் கீழ் உள்ள இதே போன்ற அதிகாரத்துடன் மேலெழுகிறது, ஆனால் அதை மாற்றாது."
+    },
+    "example": {
+      "en": "When the President considers a mercy petition from a death-row convict — as happened in several high-profile cases over the years — he or she is exercising the power under Article 72(1)(c), typically acting on the advice of the Union Home Ministry.",
+      "hi": "जब राष्ट्रपति किसी मृत्युदंड प्राप्त दोषी की दया याचिका पर विचार करते हैं - जैसा कि वर्षों में कई चर्चित मामलों में हुआ - तो वे अनुच्छेद 72(1)(c) के तहत शक्ति का प्रयोग कर रहे होते हैं, आमतौर पर केंद्रीय गृह मंत्रालय की सलाह पर।",
+      "ta": "குடியரசுத் தலைவர் மரண தண்டனை பெற்ற ஒரு குற்றவாளியின் கருணை மனுவை பரிசீலிக்கும்போது - பல முக்கிய வழக்குகளில் நடந்தது போல - அவர் அனுச்சேதம் 72(1)(c)-இன் கீழ் அதிகாரத்தை பயன்படுத்துகிறார், பொதுவாக மத்திய உள்துறை அமைச்சகத்தின் ஆலோசனையின் பேரில்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Under Article 72, in which of these cases can ONLY the President (not a State Governor) exercise the pardoning power?",
+        "hi": "अनुच्छेद 72 के तहत, निम्न में से किस मामले में केवल राष्ट्रपति (राज्यपाल नहीं) क्षमादान शक्ति का प्रयोग कर सकते हैं?",
+        "ta": "அனுச்சேதம் 72-இன் கீழ், கீழ்க்கண்டவற்றில் எந்த நிலையில் குடியரசுத் தலைவர் மட்டுமே (ஆளுநர் அல்ல) மன்னிப்பு அதிகாரத்தை பயன்படுத்த முடியும்?"
+      },
+      "options": {
+        "en": [
+          "Sentences passed by a Court Martial",
+          "Minor traffic offences",
+          "Civil disputes",
+          "Sentences under State tax laws"
+        ],
+        "hi": [
+          "कोर्ट मार्शल द्वारा दी गई सज़ा",
+          "मामूली यातायात अपराध",
+          "दीवानी विवाद",
+          "राज्य कर कानूनों के तहत सज़ा"
+        ],
+        "ta": [
+          "இராணுவ நீதிமன்றம் வழங்கிய தண்டனை",
+          "சிறிய போக்குவரத்து குற்றங்கள்",
+          "சிவில் தகராறுகள்",
+          "மாநில வரி சட்டங்களின் கீழ் தண்டனை"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 72(1)(a) gives the President exclusive pardoning power over sentences by Court Martial; Governors have no equivalent power for court-martial sentences, unlike for death sentences where both the President and Governor have some role.",
+        "hi": "अनुच्छेद 72(1)(a) राष्ट्रपति को कोर्ट मार्शल की सज़ाओं पर विशेष क्षमादान शक्ति देता है; राज्यपाल के पास कोर्ट मार्शल सज़ाओं के लिए ऐसी कोई शक्ति नहीं है, जबकि मृत्युदंड के मामलों में राष्ट्रपति और राज्यपाल दोनों की कुछ भूमिका होती है।",
+        "ta": "அனுச்சேதம் 72(1)(a) இராணுவ நீதிமன்ற தண்டனைகள் மீது குடியரசுத் தலைவருக்கு மட்டுமே உரிய மன்னிப்பு அதிகாரத்தை தருகிறது; மரண தண்டனைகளில் குடியரசுத் தலைவருக்கும் ஆளுநருக்கும் சில பங்கு இருப்பதைப் போல் அல்லாமல், இராணுவ நீதிமன்ற தண்டனைகளுக்கு ஆளுநருக்கு இணையான அதிகாரம் இல்லை."
+      }
+    }
+  },
+  {
+    "id": "art_74",
+    "number": "74",
+    "part": "Part V",
+    "partTitle": "The Union",
+    "category": "Union Executive",
+    "title": "Council of Ministers to aid and advise President",
+    "officialText": {
+      "en": "74. Council of Ministers to aid and advise President.—(1) There shall be a Council of Ministers with the Prime Minister at the head to aid and advise the President who shall, in the exercise of his functions, act in accordance with such advice:\nProvided that the President may require the Council of Ministers to reconsider such advice, either generally or otherwise, and the President shall act in accordance with the advice tendered after such reconsideration.\n(2) The question whether any, and if so what, advice was tendered by Ministers to the President shall not be inquired into in any court.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 74 is the heart of India's parliamentary system at the Union level: it requires a Council of Ministers headed by the Prime Minister to aid and advise the President, and the President must act according to that advice (though the President can ask the Council to reconsider once). No court can inquire into what advice was actually given.",
+      "hi": "अनुच्छेद 74 केंद्र स्तर पर भारत की संसदीय प्रणाली का मूल आधार है: यह प्रधानमंत्री की अध्यक्षता वाली मंत्रिपरिषद को राष्ट्रपति को सहायता और सलाह देने के लिए अनिवार्य बनाता है, और राष्ट्रपति को उस सलाह के अनुसार कार्य करना होता है (हालाँकि राष्ट्रपति एक बार पुनर्विचार के लिए कह सकते हैं)। कोई भी अदालत यह जाँच नहीं कर सकती कि वास्तव में कौन सी सलाह दी गई थी।",
+      "ta": "அனுச்சேதம் 74, யூனியன் மட்டத்தில் இந்தியாவின் பாராளுமன்ற ஆட்சிமுறையின் மையமாகும்: இது பிரதமர் தலைமையிலான அமைச்சரவை குடியரசுத் தலைவருக்கு உதவி மற்றும் ஆலோசனை வழங்க வேண்டும் என்று கட்டாயப்படுத்துகிறது, குடியரசுத் தலைவர் அந்த ஆலோசனையின்படி செயல்பட வேண்டும் (ஒரு முறை மறுபரிசீலனை கேட்கலாம் என்றாலும்). அமைச்சர்கள் உண்மையில் என்ன ஆலோசனை வழங்கினர் என்பதை எந்த நீதிமன்றமும் விசாரிக்க முடியாது."
+    },
+    "example": {
+      "en": "Even though the President formally 'appoints' the Prime Minister and signs bills into law, the real decision about whom to appoint as Prime Minister after an election, or which policy to pursue, is made by the Council of Ministers and conveyed as 'advice' under Article 74 — the President normally cannot refuse to act on it.",
+      "hi": "भले ही राष्ट्रपति औपचारिक रूप से प्रधानमंत्री की 'नियुक्ति' करते हैं या विधेयकों पर हस्ताक्षर करते हैं, वास्तविक निर्णय - जैसे चुनाव के बाद किसे प्रधानमंत्री नियुक्त करना है - मंत्रिपरिषद द्वारा लिया जाता है और अनुच्छेद 74 के तहत 'सलाह' के रूप में भेजा जाता है - राष्ट्रपति सामान्यतः इसे मानने से इनकार नहीं कर सकते।",
+      "ta": "குடியரசுத் தலைவர் முறையாக பிரதமரை 'நியமிப்பது' அல்லது மசோதாக்களில் கையெழுத்திடுவது போன்றவை தோன்றினாலும், தேர்தலுக்குப் பிறகு யாரை பிரதமராக நியமிப்பது போன்ற உண்மையான முடிவுகள் அமைச்சரவையால் எடுக்கப்பட்டு அனுச்சேதம் 74-இன் கீழ் 'ஆலோசனையாக' அனுப்பப்படுகின்றன - குடியரசுத் தலைவர் பொதுவாக அதை நிராகரிக்க முடியாது."
+    },
+    "quiz": {
+      "question": {
+        "en": "After the 1976 (42nd) Amendment, is the advice of the Council of Ministers binding on the President under Article 74?",
+        "hi": "42वें संशोधन (1976) के बाद, क्या मंत्रिपरिषद की सलाह अनुच्छेद 74 के तहत राष्ट्रपति पर बाध्यकारी है?",
+        "ta": "42-வது திருத்தத்திற்குப் பிறகு (1976), அமைச்சரவையின் ஆலோசனை அனுச்சேதம் 74-இன் கீழ் குடியரசுத் தலைவருக்கு கட்டாயமானதா?"
+      },
+      "options": {
+        "en": [
+          "No, the President can always reject it",
+          "Yes, the President must act in accordance with the advice, though reconsideration can be sought once",
+          "It depends on whether the President agrees politically",
+          "Only during an Emergency"
+        ],
+        "hi": [
+          "नहीं, राष्ट्रपति इसे हमेशा अस्वीकार कर सकते हैं",
+          "हाँ, राष्ट्रपति को सलाह के अनुसार कार्य करना होगा, हालाँकि एक बार पुनर्विचार माँगा जा सकता है",
+          "यह इस पर निर्भर करता है कि राष्ट्रपति राजनीतिक रूप से सहमत हैं या नहीं",
+          "केवल आपातकाल के दौरान"
+        ],
+        "ta": [
+          "இல்லை, குடியரசுத் தலைவர் எப்போதும் நிராகரிக்கலாம்",
+          "ஆம், ஆலோசனையின்படி குடியரசுத் தலைவர் செயல்பட வேண்டும், ஆனால் ஒருமுறை மறுபரிசீலனை கேட்கலாம்",
+          "குடியரசுத் தலைவர் அரசியல் ரீதியாக ஒப்புக்கொள்கிறாரா என்பதைப் பொறுத்தது",
+          "அவசரகாலத்தின் போது மட்டும்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "The 42nd Amendment made clear that the President 'shall act in accordance with' the Council of Ministers' advice; the President may send it back for reconsideration once, but must accept the advice tendered after reconsideration.",
+        "hi": "42वें संशोधन ने स्पष्ट किया कि राष्ट्रपति मंत्रिपरिषद की सलाह 'के अनुसार कार्य करेंगे'; राष्ट्रपति इसे एक बार पुनर्विचार के लिए वापस भेज सकते हैं, पर पुनर्विचार के बाद दी गई सलाह माननी होगी।",
+        "ta": "42-வது திருத்தம், குடியரசுத் தலைவர் அமைச்சரவையின் ஆலோசனையின்படி 'செயல்பட வேண்டும்' என்று தெளிவுபடுத்தியது; ஒருமுறை மறுபரிசீலனைக்கு திருப்பி அனுப்பலாம், ஆனால் மறுபரிசீலனைக்குப் பின் தரப்படும் ஆலோசனையை ஏற்க வேண்டும்."
+      }
+    }
+  },
+  {
+    "id": "art_75",
+    "number": "75",
+    "part": "Part V",
+    "partTitle": "The Union",
+    "category": "Union Executive",
+    "title": "Other provisions as to Ministers",
+    "officialText": {
+      "en": "75. Other provisions as to Ministers.—(1) The Prime Minister shall be appointed by the President and the other Ministers shall be appointed by the President on the advice of the Prime Minister.\n(1A) The total number of Ministers, including the Prime Minister, in the Council of Ministers shall not exceed fifteen per cent. of the total number of members of the House of the People.\n(1B) A member of either House of Parliament belonging to any political party who is disqualified for being a member of that House under paragraph 2 of the Tenth Schedule shall also be disqualified to be appointed as a Minister under clause (1) for duration of the period commencing from the date of his disqualification till the date on which the term of his office as such member would expire or where he contests any election to either House of Parliament before the expiry of such period, till the date on which he is declared elected, whichever is earlier.\n(2) The Ministers shall hold office during the pleasure of the President.\n(3) The Council of Ministers shall be collectively responsible to the House of the People.\n(4) Before a Minister enters upon his office, the President shall administer to him the oaths of office and of secrecy according to the forms set out for the purpose in the Third Schedule.\n(5) A Minister who for any period of six consecutive months is not a member of either House of Parliament shall at the expiration of that period cease to be a Minister.\n(6) The salaries and allowances of Ministers shall be such as Parliament may from time to time by law determine and, until Parliament so determines, shall be as specified in the Second Schedule.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 75 covers practical rules about the Union Council of Ministers: the President appoints the Prime Minister, and other ministers on the PM's advice; the total number of ministers cannot exceed 15% of the Lok Sabha's strength (added by the 91st Amendment, 2003, to check oversized cabinets); ministers hold office at the President's pleasure and are collectively responsible to the Lok Sabha; and any minister who is not an MP for six straight months must step down.",
+      "hi": "अनुच्छेद 75 संघ मंत्रिपरिषद से जुड़े व्यावहारिक नियम देता है: राष्ट्रपति प्रधानमंत्री की नियुक्ति करते हैं, और अन्य मंत्रियों की नियुक्ति प्रधानमंत्री की सलाह पर होती है; मंत्रियों की कुल संख्या लोकसभा की सदस्य संख्या के 15% से अधिक नहीं हो सकती (91वें संशोधन, 2003 द्वारा जोड़ा गया); मंत्री राष्ट्रपति की इच्छा तक पद पर रहते हैं और लोकसभा के प्रति सामूहिक रूप से उत्तरदायी होते हैं; और यदि कोई मंत्री लगातार छह महीने तक संसद का सदस्य नहीं रहता तो उसे पद छोड़ना होता है।",
+      "ta": "அனுச்சேதம் 75, யூனியன் அமைச்சரவை தொடர்பான நடைமுறை விதிகளை தருகிறது: குடியரசுத் தலைவர் பிரதமரை நியமிக்கிறார், மற்ற அமைச்சர்கள் பிரதமரின் ஆலோசனையின் பேரில் நியமிக்கப்படுகின்றனர்; அமைச்சர்களின் மொத்த எண்ணிக்கை லோக்சபாவின் உறுப்பினர் எண்ணிக்கையில் 15%-ஐ தாண்டக்கூடாது (91-வது திருத்தம், 2003); அமைச்சர்கள் குடியரசுத் தலைவரின் விருப்பம் வரை பதவியில் இருப்பர்; தொடர்ந்து ஆறு மாதங்களாக பாராளுமன்ற உறுப்பினராக இல்லாத எந்த அமைச்சரும் பதவி விட வேண்டும்."
+    },
+    "example": {
+      "en": "The 15% cap under Article 75(1A) means that with a Lok Sabha of 543 (now 545) members, the Union Council of Ministers (including the PM) cannot exceed roughly 81 members — a rule introduced specifically to prevent unusually large ministries.",
+      "hi": "अनुच्छेद 75(1A) के तहत 15% की सीमा का अर्थ है कि 543 (अब 545) सदस्यों वाली लोकसभा के साथ, संघ मंत्रिपरिषद (प्रधानमंत्री सहित) लगभग 81 सदस्यों से अधिक नहीं हो सकती - यह नियम विशेष रूप से असामान्य रूप से बड़ी मंत्रिपरिषद को रोकने के लिए लाया गया था।",
+      "ta": "அனுச்சேதம் 75(1A)-இன் கீழ் 15% வரம்பு என்றால், 543 (இப்போது 545) உறுப்பினர்களைக் கொண்ட லோக்சபாவுடன், யூனியன் அமைச்சரவை (பிரதமர் உட்பட) சுமார் 81 உறுப்பினர்களை தாண்டக்கூடாது - மிகப் பெரிய அமைச்சரவைகளை தடுக்கவே இந்த விதி கொண்டுவரப்பட்டது."
+    },
+    "quiz": {
+      "question": {
+        "en": "What happens if a person is appointed as a Minister but is not a member of either House of Parliament for six consecutive months?",
+        "hi": "यदि कोई व्यक्ति मंत्री नियुक्त होता है लेकिन लगातार छह महीने तक संसद के किसी भी सदन का सदस्य नहीं है, तो क्या होता है?",
+        "ta": "ஒருவர் அமைச்சராக நியமிக்கப்பட்டு, தொடர்ந்து ஆறு மாதங்களாக பாராளுமன்றத்தின் எந்த அவையிலும் உறுப்பினராக இல்லையென்றால் என்ன நடக்கும்?"
+      },
+      "options": {
+        "en": [
+          "Nothing, they can continue indefinitely",
+          "They must get elected within six months or cease to be a Minister",
+          "They automatically become a member of the Lok Sabha",
+          "They must resign immediately on appointment"
+        ],
+        "hi": [
+          "कुछ नहीं, वह अनिश्चित काल तक जारी रह सकता है",
+          "उसे छह महीने के भीतर चुनाव जीतना होगा अन्यथा मंत्री पद समाप्त हो जाएगा",
+          "वह स्वतः लोकसभा का सदस्य बन जाता है",
+          "उसे नियुक्ति पर तुरंत इस्तीफा देना होगा"
+        ],
+        "ta": [
+          "ஒன்றும் நடக்காது, அவர் காலவரையின்றி தொடரலாம்",
+          "ஆறு மாதங்களுக்குள் தேர்ந்தெடுக்கப்பட வேண்டும், இல்லையெனில் அமைச்சர் பதவி நீங்கும்",
+          "அவர் தானாகவே லோக்சபா உறுப்பினராகிவிடுவார்",
+          "நியமிக்கப்பட்ட உடனேயே ராஜினாமா செய்ய வேண்டும்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 75(5) gives a non-MP appointed as Minister a six-month window to get elected to either House; if that period lapses without election, they cease to be a Minister.",
+        "hi": "अनुच्छेद 75(5) एक गैर-सांसद मंत्री को संसद के किसी सदन का सदस्य बनने के लिए छह महीने का समय देता है; यदि इस अवधि में चुनाव नहीं होता, तो वह मंत्री नहीं रह जाता।",
+        "ta": "அனுச்சேதம் 75(5), பாராளுமன்ற உறுப்பினர் அல்லாத ஒரு அமைச்சருக்கு பாராளுமன்றத்தின் ஒரு அவையில் தேர்ந்தெடுக்கப்பட ஆறு மாத கால அவகாசம் தருகிறது; அந்த காலத்தில் தேர்ந்தெடுக்கப்படவில்லை என்றால், அவர் அமைச்சராக தொடர முடியாது."
+      }
+    }
+  },
+  {
+    "id": "art_76",
+    "number": "76",
+    "part": "Part V",
+    "partTitle": "The Union",
+    "category": "Union Executive",
+    "title": "Attorney-General for India",
+    "officialText": {
+      "en": "76. Attorney-General for India.—(1) The President shall appoint a person who is qualified to be appointed a Judge of the Supreme Court to be Attorney-General for India.\n(2) It shall be the duty of the Attorney-General to give advice to the Government of India upon such legal matters, and to perform such other duties of a legal character, as may from time to time be referred or assigned to him by the President, and to discharge the functions conferred on him by or under this Constitution or any other law for the time being in force.\n(3) In the performance of his duties the Attorney-General shall have right of audience in all courts in the territory of India.\n(4) The Attorney-General shall hold office during the pleasure of the President, and shall receive such remuneration as the President may determine.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 76 provides for the Attorney-General for India, the government's top law officer, appointed by the President from among people qualified to be a Supreme Court judge. The AG advises the Government of India on legal matters, performs duties assigned by the President, and has the right to appear and be heard in any court in India; he or she holds office at the President's pleasure.",
+      "hi": "अनुच्छेद 76 भारत के महान्यायवादी (अटॉर्नी-जनरल) के पद का प्रावधान करता है, जो सरकार के सबसे बड़े विधि अधिकारी होते हैं, और जिन्हें राष्ट्रपति उन लोगों में से नियुक्त करते हैं जो सर्वोच्च न्यायालय का न्यायाधीश बनने योग्य हों। महान्यायवादी भारत सरकार को कानूनी मामलों पर सलाह देते हैं, राष्ट्रपति द्वारा सौंपे गए कार्य करते हैं, और भारत की किसी भी अदालत में उपस्थित होने व सुने जाने का अधिकार रखते हैं; वे राष्ट्रपति की इच्छा तक पद पर रहते हैं।",
+      "ta": "அனுச்சேதம் 76, இந்திய அட்டர்னி ஜெனரல் பதவிக்கு ஏற்பாடு செய்கிறது, அரசின் மிக உயர்ந்த சட்ட அதிகாரி, உச்ச நீதிமன்ற நீதிபதியாக நியமிக்கத் தகுதியுள்ளவர்களிடமிருந்து குடியரசுத் தலைவரால் நியமிக்கப்படுகிறார். அட்டர்னி ஜெனரல் இந்திய அரசுக்கு சட்ட விஷயங்களில் ஆலோசனை வழங்குகிறார், குடியரசுத் தலைவரால் ஒப்படைக்கப்பட்ட கடமைகளை செய்கிறார், மற்றும் இந்தியாவின் எந்த நீதிமன்றத்திலும் ஆஜராகி பேசும் உரிமை பெற்றவர்; அவர் குடியரசுத் தலைவரின் விருப்பம் வரை பதவியில் இருப்பார்."
+    },
+    "example": {
+      "en": "The Attorney-General regularly represents the Union Government in major Supreme Court cases of constitutional importance, and also attends Parliament sessions (without voting rights) to advise on legal matters when required.",
+      "hi": "महान्यायवादी नियमित रूप से सर्वोच्च न्यायालय में संवैधानिक महत्व के बड़े मामलों में संघ सरकार का प्रतिनिधित्व करते हैं, और आवश्यकता पड़ने पर कानूनी सलाह देने के लिए संसद सत्रों में भी भाग लेते हैं (मतदान के अधिकार के बिना)।",
+      "ta": "அட்டர்னி ஜெனரல் வழக்கமாக உச்ச நீதிமன்றத்தில் அரசியலமைப்பு முக்கியத்துவம் வாய்ந்த பெரிய வழக்குகளில் யூனியன் அரசை பிரதிநிதித்துவப்படுத்துகிறார், மேலும் தேவைப்படும்போது சட்ட ஆலோசனை வழங்க பாராளுமன்ற கூட்டத் தொடர்களிலும் (வாக்களிக்கும் உரிமையின்றி) கலந்துகொள்கிறார்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Who is eligible to be appointed Attorney-General for India under Article 76?",
+        "hi": "अनुच्छेद 76 के तहत भारत का महान्यायवादी बनने के लिए कौन पात्र है?",
+        "ta": "அனுச்சேதம் 76-இன் கீழ் இந்தியாவின் அட்டர்னி ஜெனரலாக நியமிக்கப்பட யார் தகுதியுடையவர்?"
+      },
+      "options": {
+        "en": [
+          "Any practising lawyer with 2 years' experience",
+          "Only a sitting Supreme Court judge",
+          "A person qualified to be appointed a Judge of the Supreme Court",
+          "Only a retired Chief Justice"
+        ],
+        "hi": [
+          "2 वर्ष के अनुभव वाला कोई भी वकील",
+          "केवल कार्यरत सर्वोच्च न्यायालय न्यायाधीश",
+          "वह व्यक्ति जो सर्वोच्च न्यायालय का न्यायाधीश नियुक्त होने योग्य हो",
+          "केवल सेवानिवृत्त मुख्य न्यायाधीश"
+        ],
+        "ta": [
+          "2 ஆண்டு அனுபவமுள்ள எந்த வழக்கறிஞரும்",
+          "பதவியிலுள்ள உச்ச நீதிமன்ற நீதிபதி மட்டும்",
+          "உச்ச நீதிமன்ற நீதிபதியாக நியமிக்கத் தகுதியுள்ள நபர்",
+          "ஓய்வு பெற்ற தலைமை நீதிபதி மட்டும்"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Article 76(1) requires the Attorney-General to be a person qualified to be appointed a Judge of the Supreme Court — e.g., someone who has been a High Court judge for 5 years or a High Court advocate for 10 years, or a distinguished jurist.",
+        "hi": "अनुच्छेद 76(1) के अनुसार महान्यायवादी वही व्यक्ति बन सकता है जो सर्वोच्च न्यायालय का न्यायाधीश नियुक्त होने योग्य हो - जैसे 5 वर्ष उच्च न्यायालय का न्यायाधीश या 10 वर्ष उच्च न्यायालय का अधिवक्ता या विख्यात विधिवेत्ता।",
+        "ta": "அனுச்சேதம் 76(1)-இன் படி, உச்ச நீதிமன்ற நீதிபதியாக நியமிக்கத் தகுதியுள்ள நபரே அட்டர்னி ஜெனரலாக முடியும் - எ.கா., 5 ஆண்டுகள் உயர் நீதிமன்ற நீதிபதியாக அல்லது 10 ஆண்டுகள் உயர் நீதிமன்ற வழக்கறிஞராக பணியாற்றியவர், அல்லது புகழ்பெற்ற சட்ட அறிஞர்."
+      }
+    }
+  },
+  {
+    "id": "art_79",
+    "number": "79",
+    "part": "Part V",
+    "partTitle": "The Union",
+    "category": "Parliament",
+    "title": "Constitution of Parliament",
+    "officialText": {
+      "en": "79. Constitution of Parliament.—There shall be a Parliament for the Union which shall consist of the President and two Houses to be known respectively as the Council of States and the House of the People.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 79 establishes India's Parliament, which consists of the President plus two Houses — the Rajya Sabha (Council of States) and the Lok Sabha (House of the People). This means the President is formally part of Parliament, which is why every bill passed by both Houses needs presidential assent (Article 111) to become law.",
+      "hi": "अनुच्छेद 79 भारत की संसद की स्थापना करता है, जिसमें राष्ट्रपति और दो सदन शामिल हैं - राज्यसभा (काउंसिल ऑफ स्टेट्स) और लोकसभा (हाउस ऑफ द पीपल)। इसका अर्थ है कि राष्ट्रपति औपचारिक रूप से संसद का हिस्सा हैं, इसीलिए दोनों सदनों से पारित हर विधेयक को कानून बनने के लिए राष्ट्रपति की सहमति (अनुच्छेद 111) चाहिए।",
+      "ta": "அனுச்சேதம் 79, இந்தியாவின் பாராளுமன்றத்தை நிறுவுகிறது, இதில் குடியரசுத் தலைவர் மற்றும் இரண்டு அவைகள் அடங்கும் - மாநிலங்களவை (ராஜ்யசபா) மற்றும் மக்களவை (லோக்சபா). இதன் பொருள், குடியரசுத் தலைவர் முறையாக பாராளுமன்றத்தின் ஒரு பகுதி ஆவார், இதனால்தான் இரு அவைகளாலும் நிறைவேற்றப்படும் ஒவ்வொரு மசோதாவும் சட்டமாக மாற குடியரசுத் தலைவரின் ஒப்புதல் (அனுச்சேதம் 111) தேவைப்படுகிறது."
+    },
+    "example": {
+      "en": "When Parliament 'convenes', only the Rajya Sabha and Lok Sabha physically meet, but since the President is constitutionally part of Parliament under Article 79, the President's annual address to both Houses (Article 87) formally opens each year's first session.",
+      "hi": "जब संसद का सत्र बुलाया जाता है, तो केवल राज्यसभा और लोकसभा वास्तव में मिलते हैं, लेकिन चूँकि राष्ट्रपति अनुच्छेद 79 के तहत संवैधानिक रूप से संसद का हिस्सा हैं, हर वर्ष के पहले सत्र को राष्ट्रपति का दोनों सदनों को संबोधन (अनुच्छेद 87) औपचारिक रूप से खोलता है।",
+      "ta": "பாராளுமன்றம் கூடும்போது, மாநிலங்களவை மற்றும் மக்களவை மட்டுமே உடல் ரீதியாக கூடுகின்றன, ஆனால் அனுச்சேதம் 79-இன் கீழ் குடியரசுத் தலைவர் அரசியலமைப்பு ரீதியாக பாராளுமன்றத்தின் பகுதியாக இருப்பதால், ஒவ்வொரு ஆண்டின் முதல் கூட்டத்தொடரை குடியரசுத் தலைவரின் உரை (அனுச்சேதம் 87) முறையாக தொடங்கி வைக்கிறது."
+    },
+    "quiz": {
+      "question": {
+        "en": "According to Article 79, what three elements make up Parliament?",
+        "hi": "अनुच्छेद 79 के अनुसार, संसद किन तीन तत्वों से मिलकर बनती है?",
+        "ta": "அனுச்சேதம் 79-இன் படி, பாராளுமன்றம் எந்த மூன்று பகுதிகளால் ஆனது?"
+      },
+      "options": {
+        "en": [
+          "Lok Sabha, Rajya Sabha and the Prime Minister",
+          "The President, the Council of States and the House of the People",
+          "The Supreme Court, Lok Sabha and Rajya Sabha",
+          "The Cabinet and the two Houses"
+        ],
+        "hi": [
+          "लोकसभा, राज्यसभा और प्रधानमंत्री",
+          "राष्ट्रपति, काउंसिल ऑफ स्टेट्स (राज्यसभा) और हाउस ऑफ द पीपल (लोकसभा)",
+          "सर्वोच्च न्यायालय, लोकसभा और राज्यसभा",
+          "मंत्रिमंडल और दोनों सदन"
+        ],
+        "ta": [
+          "லோக்சபா, ராஜ்யசபா மற்றும் பிரதமர்",
+          "குடியரசுத் தலைவர், மாநிலங்களவை மற்றும் மக்களவை",
+          "உச்ச நீதிமன்றம், லோக்சபா மற்றும் ராஜ்யசபா",
+          "அமைச்சரவை மற்றும் இரு அவைகள்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 79 says Parliament 'shall consist of the President and two Houses to be known... as the Council of States and the House of the People' — so the President is formally a constituent part of Parliament.",
+        "hi": "अनुच्छेद 79 कहता है कि संसद 'राष्ट्रपति और दो सदनों' से मिलकर बनेगी, जिन्हें काउंसिल ऑफ स्टेट्स और हाउस ऑफ द पीपल कहा जाएगा - इसलिए राष्ट्रपति औपचारिक रूप से संसद का अभिन्न हिस्सा हैं।",
+        "ta": "அனுச்சேதம் 79, பாராளுமன்றம் 'குடியரசுத் தலைவர் மற்றும் இரண்டு அவைகளை' கொண்டிருக்கும் என்று கூறுகிறது, அவை மாநிலங்களவை மற்றும் மக்களவை என அழைக்கப்படும் - எனவே குடியரசுத் தலைவர் முறையாக பாராளுமன்றத்தின் ஒரு அங்கமாவார்."
+      }
+    }
+  },
+  {
+    "id": "art_80",
+    "number": "80",
+    "part": "Part V",
+    "partTitle": "The Union",
+    "category": "Parliament",
+    "title": "Composition of the Council of States (Rajya Sabha)",
+    "officialText": {
+      "en": "80. Composition of the Council of States.—(1) The Council of States shall consist of—\n(a) twelve members to be nominated by the President in accordance with the provisions of clause (3); and\n(b) not more than two hundred and thirty-eight representatives of the States and of the Union territories.\n(2) The allocation of seats in the Council of States to be filled by representatives of the States and of the Union territories shall be in accordance with the provisions in that behalf contained in the Fourth Schedule.\n(3) The members to be nominated by the President under sub-clause (a) of clause (1) shall consist of persons having special knowledge or practical experience in respect of such matters as the following, namely:—Literature, science, art and social service.\n(4) The representatives of each State in the Council of States shall be elected by the elected members of the Legislative Assembly of the State in accordance with the system of proportional representation by means of the single transferable vote.\n(5) The representatives of the Union territories in the Council of States shall be chosen in such manner as Parliament may by law prescribe.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 80 fixes the make-up of the Rajya Sabha: up to 238 members representing States and Union Territories (elected by state legislative assemblies through proportional representation with single transferable vote), plus 12 members nominated by the President for their special knowledge in fields like literature, science, art and social service — bringing the maximum strength to 250.",
+      "hi": "अनुच्छेद 80 राज्यसभा की संरचना तय करता है: राज्यों और संघ राज्यक्षेत्रों का प्रतिनिधित्व करने वाले अधिकतम 238 सदस्य (जिन्हें राज्य विधानसभाओं द्वारा एकल संक्रमणीय मत प्रणाली से आनुपातिक प्रतिनिधित्व के जरिए चुना जाता है), साथ ही साहित्य, विज्ञान, कला और समाज सेवा जैसे क्षेत्रों में विशेष ज्ञान रखने वाले 12 सदस्य राष्ट्रपति द्वारा मनोनीत - इस तरह अधिकतम संख्या 250 होती है।",
+      "ta": "அனுச்சேதம் 80, ராஜ்யசபாவின் அமைப்பை நிர்ணயிக்கிறது: மாநிலங்கள் மற்றும் யூனியன் பிரதேசங்களை பிரதிநிதித்துவப்படுத்தும் அதிகபட்சம் 238 உறுப்பினர்கள் (மாநில சட்டமன்றங்களால் ஒற்றை மாற்றத்தக்க வாக்கு முறையின் மூலம் விகிதாசார பிரதிநிதித்துவத்தில் தேர்ந்தெடுக்கப்படுவர்), மேலும் இலக்கியம், அறிவியல், கலை மற்றும் சமூக சேவை போன்ற துறைகளில் சிறப்பு அறிவு கொண்ட 12 உறுப்பினர்கள் குடியரசுத் தலைவரால் நியமிக்கப்படுவர் - இதனால் அதிகபட்ச எண்ணிக்கை 250 ஆகிறது."
+    },
+    "example": {
+      "en": "Nominated members such as well-known writers, scientists, artists or social workers who have served in the Rajya Sabha over the years used their Article 80(3) nomination to bring specialised, non-political expertise into Parliament's debates.",
+      "hi": "वर्षों से राज्यसभा में सेवा दे चुके प्रसिद्ध लेखक, वैज्ञानिक, कलाकार या समाजसेवी जैसे मनोनीत सदस्यों ने अनुच्छेद 80(3) के तहत अपने मनोनयन का उपयोग संसद की बहसों में विशेषज्ञ, गैर-राजनीतिक दृष्टिकोण लाने के लिए किया।",
+      "ta": "பல ஆண்டுகளாக ராஜ்யசபாவில் பணியாற்றிய புகழ்பெற்ற எழுத்தாளர்கள், விஞ்ஞானிகள், கலைஞர்கள் அல்லது சமூக சேவகர்கள் போன்ற நியமன உறுப்பினர்கள், அனுச்சேதம் 80(3)-இன் கீழ் தங்கள் நியமனத்தை பாராளுமன்ற விவாதங்களில் சிறப்பு, அரசியல் சாராத நிபுணத்துவத்தை கொண்டுவர பயன்படுத்தினர்."
+    },
+    "quiz": {
+      "question": {
+        "en": "How are the 12 nominated members of the Rajya Sabha chosen, under Article 80?",
+        "hi": "अनुच्छेद 80 के तहत राज्यसभा के 12 मनोनीत सदस्यों को कैसे चुना जाता है?",
+        "ta": "அனுச்சேதம் 80-இன் கீழ், ராஜ்யசபாவின் 12 நியமன உறுப்பினர்கள் எவ்வாறு தேர்ந்தெடுக்கப்படுகின்றனர்?"
+      },
+      "options": {
+        "en": [
+          "Directly elected by the public",
+          "Elected by State Legislative Assemblies",
+          "Nominated by the President for special knowledge/experience in fields like literature, science, art and social service",
+          "Selected by the Supreme Court"
+        ],
+        "hi": [
+          "जनता द्वारा सीधे चुनाव से",
+          "राज्य विधानसभाओं द्वारा चुनाव से",
+          "साहित्य, विज्ञान, कला और समाज सेवा जैसे क्षेत्रों में विशेष ज्ञान/अनुभव के लिए राष्ट्रपति द्वारा मनोनयन से",
+          "सर्वोच्च न्यायालय द्वारा चयन से"
+        ],
+        "ta": [
+          "பொதுமக்களால் நேரடியாக தேர்ந்தெடுக்கப்படுவர்",
+          "மாநில சட்டமன்றங்களால் தேர்ந்தெடுக்கப்படுவர்",
+          "இலக்கியம், அறிவியல், கலை, சமூக சேவையில் சிறப்பு அறிவு/அனுபவத்திற்காக குடியரசுத் தலைவரால் நியமிக்கப்படுவர்",
+          "உச்ச நீதிமன்றத்தால் தேர்ந்தெடுக்கப்படுவர்"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Article 80(1)(a) and 80(3) provide that 12 Rajya Sabha members are nominated by the President from persons with special knowledge or practical experience in literature, science, art and social service.",
+        "hi": "अनुच्छेद 80(1)(a) और 80(3) के अनुसार राज्यसभा के 12 सदस्य राष्ट्रपति द्वारा उन व्यक्तियों में से मनोनीत किए जाते हैं जिन्हें साहित्य, विज्ञान, कला और समाज सेवा में विशेष ज्ञान या व्यावहारिक अनुभव हो।",
+        "ta": "அனுச்சேதம் 80(1)(a) மற்றும் 80(3) படி, இலக்கியம், அறிவியல், கலை மற்றும் சமூக சேவையில் சிறப்பு அறிவு அல்லது நடைமுறை அனுபவம் கொண்டவர்களிடமிருந்து 12 ராஜ்யசபா உறுப்பினர்களை குடியரசுத் தலைவர் நியமிக்கிறார்."
+      }
+    }
+  },
+  {
+    "id": "art_81",
+    "number": "81",
+    "part": "Part V",
+    "partTitle": "The Union",
+    "category": "Parliament",
+    "title": "Composition of the House of the People (Lok Sabha)",
+    "officialText": {
+      "en": "81. Composition of the House of the People.—(1) Subject to the provisions of article 331, the House of the People shall consist of—\n(a) not more than five hundred and thirty members chosen by direct election from territorial constituencies in the States, and\n(b) not more than twenty members to represent the Union territories, chosen in such manner as Parliament may by law provide.\n(2) For the purposes of sub-clause (a) of clause (1),—\n(a) there shall be allotted to each State a number of seats in the House of the People in such manner that the ratio between that number and the population of the State is, so far as practicable, the same for all States; and\n(b) each State shall be divided into territorial constituencies in such manner that the ratio between the population of each constituency and the number of seats allotted to it is, so far as practicable, the same throughout the State:\nProvided that the provisions of sub-clause (a) of this clause shall not be applicable for the purpose of allotment of seats in the House of the People to any State so long as the population of that State does not exceed six millions.\n(3) In this article, the expression “population” means the population as ascertained at the last preceding census of which the relevant figures have been published:\nProvided that the reference in this clause to the last preceding census of which the relevant figures have been published shall, until the relevant figures for the first census taken after the year 2026 have been published, be construed as a reference to the 2001 census.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 81 fixes the Lok Sabha's composition: not more than 530 members directly elected from the States plus not more than 20 from Union Territories, with seats allocated so that, as far as practicable, each State's seats are proportional to its population. A freeze (via later amendments) keeps the total seat numbers based on the 2001 census until the first census after 2026, to avoid penalising states that controlled population growth.",
+      "hi": "अनुच्छेद 81 लोकसभा की संरचना तय करता है: राज्यों से प्रत्यक्ष रूप से चुने गए अधिकतम 530 सदस्य और संघ राज्यक्षेत्रों से अधिकतम 20 सदस्य, जिनकी सीटें इस तरह बाँटी जाती हैं कि जहाँ तक संभव हो, प्रत्येक राज्य की सीटें उसकी जनसंख्या के अनुपात में हों। बाद के संशोधनों के जरिए एक 'फ्रीज' लागू है, जिसके तहत कुल सीटों की संख्या 2001 की जनगणना पर आधारित रहेगी जब तक 2026 के बाद पहली जनगणना न हो जाए, ताकि जनसंख्या नियंत्रित करने वाले राज्यों को नुकसान न हो।",
+      "ta": "அனுச்சேதம் 81, மக்களவையின் அமைப்பை நிர்ணயிக்கிறது: மாநிலங்களிலிருந்து நேரடியாக தேர்ந்தெடுக்கப்படும் அதிகபட்சம் 530 உறுப்பினர்களும், யூனியன் பிரதேசங்களிலிருந்து அதிகபட்சம் 20 உறுப்பினர்களும், இயன்றவரை ஒவ்வொரு மாநிலத்தின் இருக்கைகளும் அதன் மக்கள்தொகைக்கு விகிதாசாரமாக இருக்கும்படி ஒதுக்கப்படுகின்றன. பிந்தைய திருத்தங்கள் மூலம், 2026-க்குப் பிறகான முதல் கணக்கெடுப்பு வரை மொத்த இருக்கை எண்ணிக்கை 2001 கணக்கெடுப்பை அடிப்படையாகக் கொண்டு முடக்கப்பட்டுள்ளது, மக்கள்தொகையை கட்டுப்படுத்திய மாநிலங்கள் பாதிக்கப்படாமல் இருக்க."
+    },
+    "example": {
+      "en": "Although India's population has grown enormously since 2001, the Lok Sabha's total elected strength has remained capped near 530 for decades because of the delimitation freeze under Article 81(3) — which is why the long-discussed 'delimitation after 2026' is a major political topic.",
+      "hi": "2001 के बाद से भारत की जनसंख्या बहुत बढ़ी है, फिर भी लोकसभा की कुल निर्वाचित संख्या दशकों से लगभग 530 पर स्थिर रही है, क्योंकि अनुच्छेद 81(3) के तहत परिसीमन पर रोक (फ्रीज) लगी है - इसीलिए '2026 के बाद परिसीमन' लंबे समय से चर्चा का एक बड़ा राजनीतिक विषय है।",
+      "ta": "2001-க்குப் பிறகு இந்தியாவின் மக்கள்தொகை மிகவும் அதிகரித்திருந்தாலும், அனுச்சேதம் 81(3)-இன் கீழ் உள்ள வரையறை காரணமாக மக்களவையின் மொத்த தேர்ந்தெடுக்கப்பட்ட எண்ணிக்கை பல தசாப்தங்களாக சுமார் 530 ஆக நிலைத்திருக்கிறது - இதனால்தான் '2026-க்குப் பின் வரையறை' நீண்ட காலமாக விவாதிக்கப்படும் முக்கிய அரசியல் தலைப்பாக உள்ளது."
+    },
+    "quiz": {
+      "question": {
+        "en": "Why does Article 81 freeze the basis for allocating Lok Sabha seats among States (until the first census after 2026)?",
+        "hi": "अनुच्छेद 81 राज्यों के बीच लोकसभा सीटें बाँटने का आधार (2026 के बाद पहली जनगणना तक) क्यों स्थिर (फ्रीज) रखता है?",
+        "ta": "அனுச்சேதம் 81, மாநிலங்களிடையே மக்களவை இருக்கைகளை பகிர்வதற்கான அடிப்படையை (2026-க்குப் பின் முதல் கணக்கெடுப்பு வரை) ஏன் முடக்கி வைத்துள்ளது?"
+      },
+      "options": {
+        "en": [
+          "To reduce the total number of MPs",
+          "To prevent States that successfully controlled population growth from losing political representation",
+          "Because that census was the most accurate ever conducted",
+          "To give extra seats to Union Territories"
+        ],
+        "hi": [
+          "सांसदों की कुल संख्या घटाने के लिए",
+          "जिन राज्यों ने जनसंख्या सफलतापूर्वक नियंत्रित की, उन्हें राजनीतिक प्रतिनिधित्व में नुकसान से बचाने के लिए",
+          "क्योंकि वह जनगणना अब तक की सबसे सटीक थी",
+          "संघ राज्यक्षेत्रों को अतिरिक्त सीटें देने के लिए"
+        ],
+        "ta": [
+          "பாராளுமன்ற உறுப்பினர்களின் மொத்த எண்ணிக்கையை குறைக்க",
+          "மக்கள்தொகையை வெற்றிகரமாக கட்டுப்படுத்திய மாநிலங்கள் அரசியல் பிரதிநிதித்துவத்தில் பாதிக்கப்படாமல் இருக்க",
+          "அந்த கணக்கெடுப்பு மிகவும் துல்லியமாக நடத்தப்பட்டதால்",
+          "யூனியன் பிரதேசங்களுக்கு கூடுதல் இருக்கைகள் தர"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "The freeze (introduced by the 42nd and extended by the 84th Amendment) was meant to avoid penalising States that controlled their population growth with fewer seats, until a nationwide census after 2026 is used for fresh delimitation.",
+        "hi": "यह फ्रीज (42वें संशोधन से शुरू और 84वें संशोधन से बढ़ाया गया) उन राज्यों को कम सीटों से दंडित होने से बचाने के लिए था जिन्होंने अपनी जनसंख्या नियंत्रित की, जब तक 2026 के बाद की जनगणना से नया परिसीमन न हो।",
+        "ta": "இந்த முடக்கம் (42-வது திருத்தத்தால் தொடங்கி, 84-வது திருத்தத்தால் நீட்டிக்கப்பட்டது) மக்கள்தொகையை கட்டுப்படுத்திய மாநிலங்கள் குறைந்த இருக்கைகளால் பாதிக்கப்படாமல் இருக்க வேண்டும் என்பதற்காக, 2026-க்குப் பின் நாடு தழுவிய கணக்கெடுப்பு பயன்படுத்தப்படும் வரை வடிவமைக்கப்பட்டது."
+      }
+    }
+  },
+  {
+    "id": "art_110",
+    "number": "110",
+    "part": "Part V",
+    "partTitle": "The Union",
+    "category": "Parliament",
+    "title": "Definition of Money Bills",
+    "officialText": {
+      "en": "110. Definition of “Money Bills”.—(1) For the purposes of this Chapter, a Bill shall be deemed to be a Money Bill if it contains only provisions dealing with all or any of the following matters, namely:—\n(a) the imposition, abolition, remission, alteration or regulation of any tax;\n(b) the regulation of the borrowing of money or the giving of any guarantee by the Government of India, or the amendment of the law with respect to any financial obligations undertaken or to be undertaken by the Government of India;\n(c) the custody of the Consolidated Fund or the Contingency Fund of India, the payment of moneys into or the withdrawal of moneys from any such Fund;\n(d) the appropriation of moneys out of the Consolidated Fund of India;\n(e) the declaring of any expenditure to be expenditure charged on the Consolidated Fund of India or the increasing of the amount of any such expenditure;\n(f) the receipt of money on account of the Consolidated Fund of India or the public account of India or the custody or issue of such money or the audit of the accounts of the Union or of a State; or\n(g) any matter incidental to any of the matters specified in sub-clauses (a) to (f).\n(2) A Bill shall not be deemed to be a Money Bill by reason only that it provides for the imposition of fines or other pecuniary penalties, or for the demand or payment of fees for licences or fees for services rendered, or by reason that it provides for the imposition, abolition, remission, alteration or regulation of any tax by any local authority or body for local purposes.\n(3) If any question arises whether a Bill is a Money Bill or not, the decision of the Speaker of the House of the People thereon shall be final.\n(4) There shall be endorsed on every Money Bill when it is transmitted to the Council of States under article 109, and when it is presented to the President for assent under article 111, the certificate of the Speaker of the House of the People signed by him that it is a Money Bill.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 110 defines exactly what makes a bill a 'Money Bill' — essentially bills dealing exclusively with taxation, government borrowing, the Consolidated Fund, appropriation of funds, or closely related matters. This matters hugely because Money Bills can only originate in the Lok Sabha, the Rajya Sabha cannot amend or reject them (only recommend changes), and the Lok Sabha Speaker's certification of a bill as a 'Money Bill' is final.",
+      "hi": "अनुच्छेद 110 यह परिभाषित करता है कि कोई विधेयक 'धन विधेयक' कब कहलाता है - मुख्यतः वे विधेयक जो केवल कराधान, सरकारी उधारी, संचित निधि, निधियों के विनियोग या इनसे निकटता से जुड़े मामलों से संबंधित हों। यह इसलिए बहुत महत्वपूर्ण है क्योंकि धन विधेयक केवल लोकसभा में ही पेश किए जा सकते हैं, राज्यसभा उन्हें संशोधित या अस्वीकार नहीं कर सकती, और किसी विधेयक को 'धन विधेयक' प्रमाणित करने का लोकसभा अध्यक्ष का निर्णय अंतिम होता है।",
+      "ta": "அனுச்சேதம் 110, ஒரு மசோதா 'நிதி மசோதா' ஆக எப்போது மாறும் என்பதை துல்லியமாக வரையறுக்கிறது - முக்கியமாக வரிவிதிப்பு, அரசு கடன் வாங்குதல், ஒருங்கிணைந்த நிதி, நிதி ஒதுக்கீடு அல்லது நெருங்கிய தொடர்புடைய விஷயங்களை மட்டும் கையாளும் மசோதாக்கள். இது மிகவும் முக்கியமானது, ஏனெனில் நிதி மசோதாக்கள் மக்களவையில் மட்டுமே தொடங்க முடியும், ராஜ்யசபா அவற்றை திருத்த அல்லது நிராகரிக்க முடியாது, மேலும் ஒரு மசோதாவை 'நிதி மசோதா' என மக்களவை சபாநாயகர் சான்றளிப்பது இறுதியானது."
+    },
+    "example": {
+      "en": "The annual Finance Bill, which implements tax proposals announced in the Union Budget, is certified as a Money Bill under Article 110 each year, meaning it goes through the Rajya Sabha for recommendations only, but ultimately only the Lok Sabha's decision counts.",
+      "hi": "प्रतिवर्ष पेश होने वाला वित्त विधेयक, जो केंद्रीय बजट में घोषित कर प्रस्तावों को लागू करता है, अनुच्छेद 110 के तहत धन विधेयक प्रमाणित किया जाता है, जिसका अर्थ है कि यह राज्यसभा से केवल सुझाव के लिए गुजरता है, पर अंततः केवल लोकसभा का निर्णय मायने रखता है।",
+      "ta": "ஒன்றிய பட்ஜெட்டில் அறிவிக்கப்பட்ட வரி திட்டங்களை செயல்படுத்தும் ஆண்டு நிதி மசோதா ஒவ்வொரு ஆண்டும் அனுச்சேதம் 110-இன் கீழ் நிதி மசோதாவாக சான்றளிக்கப்படுகிறது, அதாவது அது பரிந்துரைகளுக்காக மட்டும் ராஜ்யசபா வழியாக செல்கிறது, ஆனால் இறுதியாக மக்களவையின் முடிவே கணக்கில் எடுத்துக் கொள்ளப்படும்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Who decides, finally, whether a particular bill is a 'Money Bill' under Article 110?",
+        "hi": "अनुच्छेद 110 के तहत किसी विधेयक को 'धन विधेयक' है या नहीं, इसका अंतिम निर्णय कौन करता है?",
+        "ta": "அனுச்சேதம் 110-இன் கீழ், ஒரு மசோதா 'நிதி மசோதா'வா இல்லையா என்பதை இறுதியாக யார் தீர்மானிக்கிறார்?"
+      },
+      "options": {
+        "en": [
+          "The President",
+          "The Rajya Sabha Chairman",
+          "The Speaker of the Lok Sabha, and that decision is final",
+          "The Supreme Court"
+        ],
+        "hi": [
+          "राष्ट्रपति",
+          "राज्यसभा के सभापति",
+          "लोकसभा अध्यक्ष, और उनका निर्णय अंतिम होता है",
+          "सर्वोच्च न्यायालय"
+        ],
+        "ta": [
+          "குடியரசுத் தலைவர்",
+          "ராஜ்யசபா தலைவர்",
+          "மக்களவை சபாநாயகர், அவரது முடிவே இறுதியானது",
+          "உச்ச நீதிமன்றம்"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Article 110(3) states that if any question arises whether a bill is a Money Bill, the decision of the Speaker of the House of the People (Lok Sabha) is final.",
+        "hi": "अनुच्छेद 110(3) कहता है कि यदि यह प्रश्न उठे कि कोई विधेयक धन विधेयक है या नहीं, तो लोकसभा अध्यक्ष का निर्णय अंतिम होगा।",
+        "ta": "அனுச்சேதம் 110(3), ஒரு மசோதா நிதி மசோதாவா என்ற கேள்வி எழுந்தால், மக்களவை சபாநாயகரின் முடிவே இறுதியானது என்று கூறுகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_111",
+    "number": "111",
+    "part": "Part V",
+    "partTitle": "The Union",
+    "category": "Parliament",
+    "title": "Assent to Bills",
+    "officialText": {
+      "en": "111. Assent to Bills.—When a Bill has been passed by the Houses of Parliament, it shall be presented to the President, and the President shall declare either that he assents to the Bill, or that he withholds assent therefrom:\nProvided that the President may, as soon as possible after the presentation to him of a Bill for assent, return the Bill if it is not a Money Bill to the Houses with a message requesting that they will reconsider the Bill or any specified provisions thereof and, in particular, will consider the desirability of introducing any such amendments as he may recommend in his message and, when a Bill is so returned, the Houses shall reconsider the Bill accordingly, and if the Bill is passed again by the Houses with or without amendment and presented to the President for assent, the President shall not withhold assent therefrom.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 111 requires every bill passed by Parliament to be presented to the President, who may give assent (making it law), withhold assent, or — for non-Money Bills only — return it once with a message asking Parliament to reconsider it. If Parliament passes the bill again, with or without changes, the President must then give assent.",
+      "hi": "अनुच्छेद 111 यह आवश्यक बनाता है कि संसद द्वारा पारित प्रत्येक विधेयक राष्ट्रपति के समक्ष प्रस्तुत किया जाए, जो या तो सहमति दे सकते हैं (जिससे वह कानून बनता है), सहमति रोक सकते हैं, या - केवल गैर-धन विधेयकों के लिए - एक बार इसे पुनर्विचार के अनुरोध के साथ वापस भेज सकते हैं। यदि संसद विधेयक को फिर से पारित करती है, बदलाव सहित या बिना बदलाव के, तो राष्ट्रपति को तब सहमति देनी होगी।",
+      "ta": "அனுச்சேதம் 111, பாராளுமன்றத்தால் நிறைவேற்றப்படும் ஒவ்வொரு மசோதாவும் குடியரசுத் தலைவரிடம் சமர்ப்பிக்கப்பட வேண்டும் என்று கட்டாயப்படுத்துகிறது; அவர் ஒப்புதல் தரலாம் (அது சட்டமாகிறது), ஒப்புதலை நிறுத்தி வைக்கலாம், அல்லது - நிதி மசோதாக்கள் அல்லாதவற்றிற்கு மட்டும் - மறுபரிசீலனை கோரி ஒருமுறை திருப்பி அனுப்பலாம். பாராளுமன்றம் அந்த மசோதாவை மீண்டும் நிறைவேற்றினால், மாற்றங்களுடனோ இல்லாமலோ, குடியரசுத் தலைவர் அப்போது ஒப்புதல் தர வேண்டும்."
+    },
+    "example": {
+      "en": "Presidents have occasionally used the 'return for reconsideration' power under the proviso to Article 111 — sending certain bills back to Parliament with suggestions — but once re-passed, assent becomes mandatory, showing assent is not an absolute veto.",
+      "hi": "राष्ट्रपतियों ने कभी-कभी अनुच्छेद 111 के परंतुक के तहत 'पुनर्विचार के लिए वापसी' की शक्ति का उपयोग किया है - जैसे कुछ विधेयकों को सुझावों सहित संसद को वापस भेजना - लेकिन दोबारा पारित होने पर सहमति अनिवार्य हो जाती है, जो दिखाता है कि सहमति कोई पूर्ण वीटो नहीं है।",
+      "ta": "குடியரசுத் தலைவர்கள் சில நேரங்களில் அனுச்சேதம் 111-இன் நிபந்தனையின் கீழ் 'மறுபரிசீலனைக்காக திருப்பி அனுப்பும்' அதிகாரத்தை பயன்படுத்தியுள்ளனர் - சில மசோதாக்களை பரிந்துரைகளுடன் பாராளுமன்றத்திற்கு திருப்பி அனுப்புதல் - ஆனால் மீண்டும் நிறைவேற்றப்பட்டதும் ஒப்புதல் கட்டாயமாகிறது, இது ஒப்புதல் முழுமையான வீட்டோ அல்ல என்பதை காட்டுகிறது."
+    },
+    "quiz": {
+      "question": {
+        "en": "Can the President indefinitely withhold assent to a Money Bill by returning it to Parliament under Article 111?",
+        "hi": "क्या राष्ट्रपति अनुच्छेद 111 के तहत किसी धन विधेयक को संसद को वापस भेजकर उस पर सहमति अनिश्चित काल तक रोक सकते हैं?",
+        "ta": "அனுச்சேதம் 111-இன் கீழ், குடியரசுத் தலைவர் ஒரு நிதி மசோதாவை பாராளுமன்றத்திற்கு திருப்பி அனுப்பி ஒப்புதலை காலவரையின்றி நிறுத்தி வைக்க முடியுமா?"
+      },
+      "options": {
+        "en": [
+          "Yes, for any bill including Money Bills",
+          "No — the proviso allowing return for reconsideration applies only to bills that are NOT Money Bills",
+          "Yes, but only with the Rajya Sabha's approval",
+          "No, the President cannot withhold assent to any bill"
+        ],
+        "hi": [
+          "हाँ, धन विधेयकों सहित किसी भी विधेयक के लिए",
+          "नहीं - पुनर्विचार के लिए वापसी की अनुमति देने वाला परंतुक केवल उन विधेयकों पर लागू होता है जो धन विधेयक नहीं हैं",
+          "हाँ, लेकिन केवल राज्यसभा की स्वीकृति से",
+          "नहीं, राष्ट्रपति किसी भी विधेयक पर सहमति नहीं रोक सकते"
+        ],
+        "ta": [
+          "ஆம், நிதி மசோதாக்கள் உட்பட எந்த மசோதாவுக்கும்",
+          "இல்லை - மறுபரிசீலனைக்காக திருப்பி அனுப்பும் நிபந்தனை நிதி மசோதா அல்லாத மசோதாக்களுக்கு மட்டுமே பொருந்தும்",
+          "ஆம், ஆனால் ராஜ்யசபாவின் ஒப்புதலுடன் மட்டும்",
+          "இல்லை, குடியரசுத் தலைவர் எந்த மசோதாவுக்கும் ஒப்புதல் நிறுத்த முடியாது"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "The proviso to Article 111 explicitly excludes Money Bills from the President's power to return a bill for reconsideration; a Money Bill, once passed, can only be assented to or withheld, not sent back.",
+        "hi": "अनुच्छेद 111 का परंतुक स्पष्ट रूप से धन विधेयकों को राष्ट्रपति की पुनर्विचार हेतु वापस भेजने की शक्ति से बाहर रखता है; धन विधेयक पर, एक बार पारित होने पर, केवल सहमति दी जा सकती है या रोकी जा सकती है, वापस नहीं भेजा जा सकता।",
+        "ta": "அனுச்சேதம் 111-இன் நிபந்தனை, மறுபரிசீலனைக்காக மசோதாவை திருப்பி அனுப்பும் குடியரசுத் தலைவரின் அதிகாரத்தில் இருந்து நிதி மசோதாக்களை தெளிவாக விலக்குகிறது; ஒரு நிதி மசோதா நிறைவேற்றப்பட்டதும், ஒப்புதல் தரவோ நிறுத்தவோ மட்டுமே முடியும், திருப்பி அனுப்ப முடியாது."
+      }
+    }
+  },
+  {
+    "id": "art_112",
+    "number": "112",
+    "part": "Part V",
+    "partTitle": "The Union",
+    "category": "Parliament",
+    "title": "Annual Financial Statement (the Budget)",
+    "officialText": {
+      "en": "112. Annual financial statement.—(1) The President shall in respect of every financial year cause to be laid before both the Houses of Parliament a statement of the estimated receipts and expenditure of the Government of India for that year, in this Part referred to as the “annual financial statement”.\n(2) The estimates of expenditure embodied in the annual financial statement shall show separately—\n(a) the sums required to meet expenditure described by this Constitution as expenditure charged upon the Consolidated Fund of India; and\n(b) the sums required to meet other expenditure proposed to be made from the Consolidated Fund of India,\nand shall distinguish expenditure on revenue account from other expenditure.\n(3) The following expenditure shall be expenditure charged on the Consolidated Fund of India—\n(a) the emoluments and allowances of the President and other expenditure relating to his office;\n(b) the salaries and allowances of the Chairman and the Deputy Chairman of the Council of States and the Speaker and the Deputy Speaker of the House of the People;\n(c) debt charges for which the Government of India is liable including interest, sinking fund charges and redemption charges, and other expenditure relating to the raising of loans and the service and redemption of debt;\n(d) (i) the salaries, allowances and pensions payable to or in respect of Judges of the Supreme Court;\n(ii) the pensions payable to or in respect of Judges of the Federal Court;\n(iii) the pensions payable to or in respect of Judges of any High Court which exercises jurisdiction in relation to any area included in the territory of India or which exercises functions before the commencement of this Constitution in relation to any Governor's Province;\n(e) the salary, allowances and pension payable to or in respect of the Comptroller and Auditor-General of India;\n(f) any sums required to satisfy any judgment, decree or award of any court or arbitral tribunal;\n(g) any other expenditure declared by this Constitution or by Parliament by law to be so charged.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 112 requires the President to have the 'Annual Financial Statement' — commonly known as the Union Budget — laid before both Houses of Parliament every year, showing estimated receipts and expenditure. It must separately show expenditure 'charged' on the Consolidated Fund of India (like the President's and judges' salaries, which Parliament cannot vote down) versus expenditure that needs Parliament's vote.",
+      "hi": "अनुच्छेद 112 राष्ट्रपति को प्रतिवर्ष दोनों सदनों के समक्ष 'वार्षिक वित्तीय विवरण' - जिसे आमतौर पर केंद्रीय बजट कहा जाता है - प्रस्तुत करवाने के लिए बाध्य करता है, जिसमें अनुमानित प्राप्तियाँ और व्यय दिखाए जाते हैं। इसमें संचित निधि पर 'भारित' व्यय (जैसे राष्ट्रपति और न्यायाधीशों का वेतन, जिस पर संसद मतदान नहीं कर सकती) को अन्य व्यय से अलग दिखाना होता है।",
+      "ta": "அனுச்சேதம் 112, குடியரசுத் தலைவர் ஒவ்வொரு ஆண்டும் 'ஆண்டு நிதி அறிக்கையை' - பொதுவாக ஒன்றிய பட்ஜெட் என அழைக்கப்படுவதை - இரு அவைகளுக்கு முன்னும் வைக்க வேண்டும் என்று கட்டாயப்படுத்துகிறது, இதில் மதிப்பிடப்பட்ட வருவாய் மற்றும் செலவுகள் காட்டப்பட வேண்டும். ஒருங்கிணைந்த நிதியின் மீது 'சுமத்தப்பட்ட' செலவை (குடியரசுத் தலைவர் மற்றும் நீதிபதிகளின் சம்பளம் போன்றவை) பாராளுமன்றம் வாக்களிக்க வேண்டிய செலவிலிருந்து தனியாக காட்ட வேண்டும்."
+    },
+    "example": {
+      "en": "The Finance Minister's annual Budget speech in Parliament, usually on 1 February, is the practical act of laying the Annual Financial Statement required under Article 112 before the Lok Sabha and Rajya Sabha.",
+      "hi": "वित्त मंत्री का संसद में प्रतिवर्ष दिया जाने वाला बजट भाषण, जो आमतौर पर 1 फरवरी को होता है, वास्तव में अनुच्छेद 112 के तहत आवश्यक वार्षिक वित्तीय विवरण को लोकसभा और राज्यसभा के समक्ष प्रस्तुत करने की ही कार्रवाई है।",
+      "ta": "பொதுவாக பிப்ரவரி 1-ம் தேதி நிதி அமைச்சர் பாராளுமன்றத்தில் நிகழ்த்தும் வருடாந்திர பட்ஜெட் உரை, அனுச்சேதம் 112-இன் கீழ் தேவைப்படும் ஆண்டு நிதி அறிக்கையை லோக்சபா மற்றும் ராஜ்யசபாவுக்கு முன் வைக்கும் நடைமுறை செயலாகும்."
+    },
+    "quiz": {
+      "question": {
+        "en": "What is special about expenditure 'charged on the Consolidated Fund of India' under Article 112?",
+        "hi": "अनुच्छेद 112 के तहत 'भारत की संचित निधि पर भारित' व्यय में क्या खास बात है?",
+        "ta": "அனுச்சேதம் 112-இன் கீழ், 'இந்தியாவின் ஒருங்கிணைந்த நிதியின் மீது சுமத்தப்பட்ட' செலவில் என்ன சிறப்பு உள்ளது?"
+      },
+      "options": {
+        "en": [
+          "It requires double the usual approval",
+          "Parliament can discuss it but cannot vote to reduce or reject it",
+          "It is kept entirely secret from Parliament",
+          "It can only be spent on defence"
+        ],
+        "hi": [
+          "इसके लिए दोहरी स्वीकृति चाहिए",
+          "संसद इस पर चर्चा कर सकती है पर इसे घटाने या अस्वीकार करने के लिए मतदान नहीं कर सकती",
+          "यह संसद से पूरी तरह गुप्त रखा जाता है",
+          "इसे केवल रक्षा पर खर्च किया जा सकता है"
+        ],
+        "ta": [
+          "அதற்கு இரு மடங்கு ஒப்புதல் தேவை",
+          "பாராளுமன்றம் அதை விவாதிக்கலாம் ஆனால் குறைக்கவோ நிராகரிக்கவோ வாக்களிக்க முடியாது",
+          "அது பாராளுமன்றத்திடமிருந்து முற்றிலும் ரகசியமாக வைக்கப்படுகிறது",
+          "அதை பாதுகாப்புக்காக மட்டுமே செலவிட முடியும்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Charged expenditure — such as the President's emoluments, judges' salaries, and debt charges — can be discussed in Parliament, but is not submitted to a vote, unlike other expenditure which Parliament must approve.",
+        "hi": "भारित व्यय - जैसे राष्ट्रपति के वेतन-भत्ते, न्यायाधीशों का वेतन और ऋण भार - संसद में चर्चा हो सकती है, पर इसे मतदान हेतु प्रस्तुत नहीं किया जाता, जबकि अन्य व्यय को संसद की स्वीकृति चाहिए।",
+        "ta": "சுமத்தப்பட்ட செலவு - குடியரசுத் தலைவரின் ஊதியம், நீதிபதிகளின் சம்பளம், கடன் சுமைகள் போன்றவை - பாராளுமன்றத்தில் விவாதிக்கப்படலாம், ஆனால் வாக்கெடுப்புக்கு வைக்கப்படாது, மற்ற செலவுகளுக்கு பாராளுமன்ற ஒப்புதல் அவசியம் என்பதற்கு மாறாக."
+      }
+    }
+  },
+  {
+    "id": "art_123",
+    "number": "123",
+    "part": "Part V",
+    "partTitle": "The Union",
+    "category": "Union Executive",
+    "title": "Power of President to promulgate Ordinances",
+    "officialText": {
+      "en": "123. Power of President to promulgate Ordinances during recess of Parliament.—(1) If at any time, except when both Houses of Parliament are in session, the President is satisfied that circumstances exist which render it necessary for him to take immediate action, he may promulgate such Ordinances as the circumstances appear to him to require.\n(2) An Ordinance promulgated under this article shall have the same force and effect as an Act of Parliament, but every such Ordinance—\n(a) shall be laid before both Houses of Parliament and shall cease to operate at the expiration of six weeks from the reassembly of Parliament, or, if before the expiration of that period resolutions disapproving it are passed by both Houses, upon the passing of the second of those resolutions; and\n(b) may be withdrawn at any time by the President.\nExplanation.—Where the Houses of Parliament are summoned to reassemble on different dates, the period of six weeks shall be reckoned from the later of those dates for the purposes of this clause.\n(3) If and so far as an Ordinance under this article makes any provision which Parliament would not under this Constitution be competent to enact, it shall be void.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 123 lets the President issue Ordinances — temporary laws with the same force as an Act of Parliament — when Parliament is not in session and urgent action is needed. Every Ordinance must be placed before Parliament when it reassembles and automatically lapses six weeks after reassembly unless both Houses approve it as an Act, or the President withdraws it earlier.",
+      "hi": "अनुच्छेद 123 राष्ट्रपति को अध्यादेश जारी करने की शक्ति देता है - ऐसे अस्थायी कानून जिनका प्रभाव संसद के अधिनियम जैसा ही होता है - जब संसद सत्र में न हो और तत्काल कार्रवाई आवश्यक हो। हर अध्यादेश को संसद के पुनः एकत्र होने पर उसके समक्ष रखा जाना चाहिए और यह पुनः एकत्र होने के छह सप्ताह बाद स्वतः समाप्त हो जाता है, जब तक कि दोनों सदन इसे अधिनियम के रूप में स्वीकृत न करें, या राष्ट्रपति इसे पहले वापस न ले लें।",
+      "ta": "அனுச்சேதம் 123, பாராளுமன்றம் கூடாத நேரத்தில் அவசர நடவடிக்கை தேவைப்படும்போது, பாராளுமன்ற சட்டத்திற்கு இணையான விளைவுடைய தற்காலிக சட்டங்களான அவசரச் சட்டங்களை பிறப்பிக்க குடியரசுத் தலைவருக்கு அதிகாரம் தருகிறது. ஒவ்வொரு அவசரச் சட்டமும் பாராளுமன்றம் மீண்டும் கூடியவுடன் அதன் முன் வைக்கப்பட வேண்டும், இரு அவைகளும் அதை சட்டமாக ஒப்புக்கொள்ளாத வரை அல்லது குடியரசுத் தலைவர் முன்னதாகவே திரும்பப் பெறாத வரை, மீண்டும் கூடியதில் இருந்து ஆறு வாரங்களில் தானாக காலாவதியாகும்."
+    },
+    "example": {
+      "en": "Governments have used Article 123 to issue Ordinances on pressing matters between parliamentary sessions — such as economic or regulatory changes needed urgently — which must then be replaced by a regular Act within six weeks of Parliament reassembling, or they lapse.",
+      "hi": "सरकारों ने संसद सत्रों के बीच तत्काल मुद्दों पर अनुच्छेद 123 के तहत अध्यादेश जारी किए हैं - जैसे आर्थिक या नियामक बदलाव जो तुरंत आवश्यक हों - जिन्हें संसद के पुनः एकत्र होने के छह सप्ताह के भीतर सामान्य अधिनियम से बदला जाना चाहिए, अन्यथा वे समाप्त हो जाते हैं।",
+      "ta": "பாராளுமன்ற கூட்டத் தொடர்களுக்கு இடையே அவசரமாக தேவைப்படும் பொருளாதார அல்லது ஒழுங்குமுறை மாற்றங்கள் போன்ற அவசர விஷயங்களில் அரசுகள் அனுச்சேதம் 123-இன் கீழ் அவசரச் சட்டங்களை பிறப்பித்துள்ளன - இவை பாராளுமன்றம் மீண்டும் கூடியதில் இருந்து ஆறு வாரங்களுக்குள் சாதாரண சட்டத்தால் மாற்றப்பட வேண்டும், இல்லையெனில் காலாவதியாகும்."
+    },
+    "quiz": {
+      "question": {
+        "en": "What happens to a Presidential Ordinance under Article 123 if Parliament does not pass a corresponding Act within the required time after reassembling?",
+        "hi": "यदि संसद पुनः एकत्र होने के बाद आवश्यक समय में संबंधित अधिनियम पारित नहीं करती, तो अनुच्छेद 123 के तहत राष्ट्रपति के अध्यादेश का क्या होता है?",
+        "ta": "பாராளுமன்றம் மீண்டும் கூடியபின் தேவையான காலத்திற்குள் தொடர்புடைய சட்டத்தை நிறைவேற்றாவிட்டால், அனுச்சேதம் 123-இன் கீழ் குடியரசுத் தலைவரின் அவசரச் சட்டத்திற்கு என்ன நடக்கும்?"
+      },
+      "options": {
+        "en": [
+          "It becomes a permanent law automatically",
+          "It ceases to operate (lapses) six weeks after Parliament reassembles",
+          "It is sent to the Supreme Court for review",
+          "The President can extend it indefinitely"
+        ],
+        "hi": [
+          "यह स्वतः स्थायी कानून बन जाता है",
+          "संसद के पुनः एकत्र होने के छह सप्ताह बाद यह समाप्त (निष्प्रभावी) हो जाता है",
+          "इसे समीक्षा के लिए सर्वोच्च न्यायालय भेजा जाता है",
+          "राष्ट्रपति इसे अनिश्चित काल तक बढ़ा सकते हैं"
+        ],
+        "ta": [
+          "அது தானாக நிரந்தர சட்டமாகிவிடும்",
+          "பாராளுமன்றம் மீண்டும் கூடியதில் இருந்து ஆறு வாரங்களுக்குப் பிறகு அது செயல்படாமல் போகும்",
+          "அது மறுஆய்வுக்காக உச்ச நீதிமன்றத்திற்கு அனுப்பப்படும்",
+          "குடியரசுத் தலைவர் அதை காலவரையின்றி நீட்டிக்கலாம்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 123(2)(a) provides that an Ordinance ceases to operate at the expiration of six weeks from the reassembly of Parliament, unless both Houses pass resolutions disapproving it earlier.",
+        "hi": "अनुच्छेद 123(2)(a) के अनुसार अध्यादेश संसद के पुनः एकत्र होने के छह सप्ताह बाद समाप्त हो जाता है, जब तक कि दोनों सदन इससे पहले इसे अस्वीकार करने वाले प्रस्ताव पारित न कर दें।",
+        "ta": "அனுச்சேதம் 123(2)(a) படி, இரு அவைகளும் முன்னதாகவே நிராகரிக்கும் தீர்மானங்களை நிறைவேற்றாத வரை, அவசரச் சட்டம் பாராளுமன்றம் மீண்டும் கூடியதில் இருந்து ஆறு வாரங்களில் செயல்படாமல் போகும்."
+      }
+    }
+  },
+  {
+    "id": "art_124",
+    "number": "124",
+    "part": "Part V",
+    "partTitle": "The Union",
+    "category": "Judiciary",
+    "title": "Establishment and constitution of the Supreme Court",
+    "officialText": {
+      "en": "124. Establishment and constitution of Supreme Court.—(1) There shall be a Supreme Court of India consisting of a Chief Justice of India and, until Parliament by law prescribes a larger number, of not more than seven other Judges.\n(2) Every Judge of the Supreme Court shall be appointed by the President by warrant under his hand and seal after consultation with such of the Judges of the Supreme Court and of the High Courts in the States as the President may deem necessary for the purpose and shall hold office until he attains the age of sixty-five years:\nProvided that in the case of appointment of a Judge other than the Chief Justice, the Chief Justice of India shall always be consulted:\nProvided further that—\n(a) a Judge may, by writing under his hand addressed to the President, resign his office;\n(b) a Judge may be removed from his office in the manner provided in clause (4).\n(2A) The age of a Judge of the Supreme Court shall be determined by such authority and in such manner as Parliament may by law provide.\n(3) A person shall not be qualified for appointment as a Judge of the Supreme Court unless he is a citizen of India and—\n(a) has been for at least five years a Judge of a High Court or of two or more such Courts in succession; or\n(b) has been for at least ten years an advocate of a High Court or of two or more such Courts in succession; or\n(c) is, in the opinion of the President, a distinguished jurist.\nExplanation I.—In this clause “High Court” means a High Court which exercises, or which at any time before the commencement of this Constitution exercised, jurisdiction in any part of the territory of India.\nExplanation II.—In computing for the purpose of this clause the period during which a person has been an advocate, any period during which a person has held judicial office not inferior to that of a district judge after he became an advocate shall be included.\n(4) A Judge of the Supreme Court shall not be removed from his office except by an order of the President passed after an address by each House of Parliament supported by a majority of the total membership of that House and by a majority of not less than two-thirds of the members of that House present and voting has been presented to the President in the same session for such removal on the ground of proved misbehaviour or incapacity.\n(5) Parliament may by law regulate the procedure for the presentation of an address and for the investigation and proof of the misbehaviour or incapacity of a Judge under clause (4).\n(6) Every person appointed to be a Judge of the Supreme Court shall, before he enters upon his office, make and subscribe before the President, or some person appointed in that behalf by him, an oath or affirmation according to the form set out for the purpose in the Third Schedule.\n(7) No person who has held office as a Judge of the Supreme Court shall plead or act in any court or before any authority within the territory of India.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 124 establishes the Supreme Court of India, originally with a Chief Justice and up to 7 other judges (Parliament has since increased this number considerably, currently 33 total). Judges are appointed by the President after consultation (in practice, following the judiciary's own 'collegium' recommendation process developed by Supreme Court judgments), serve until age 65, and can only be removed through a difficult parliamentary impeachment-style process for 'proved misbehaviour or incapacity'.",
+      "hi": "अनुच्छेद 124 भारत के सर्वोच्च न्यायालय की स्थापना करता है, जिसमें मूल रूप से एक मुख्य न्यायाधीश और अधिकतम 7 अन्य न्यायाधीश थे (संसद ने बाद में इस संख्या को काफी बढ़ा दिया, वर्तमान में कुल 33)। न्यायाधीशों की नियुक्ति राष्ट्रपति द्वारा परामर्श के बाद की जाती है (व्यवहार में, न्यायपालिका की अपनी 'कॉलेजियम' सिफारिश प्रक्रिया के अनुसार), वे 65 वर्ष की आयु तक पद पर रहते हैं, और उन्हें केवल 'सिद्ध कदाचार या अक्षमता' के आधार पर एक कठिन संसदीय महाभियोग जैसी प्रक्रिया से ही हटाया जा सकता है।",
+      "ta": "அனுச்சேதம் 124, இந்திய உச்ச நீதிமன்றத்தை நிறுவுகிறது, முதலில் ஒரு தலைமை நீதிபதியும் அதிகபட்சம் 7 மற்ற நீதிபதிகளும் இருந்தனர் (பாராளுமன்றம் பின்னர் இந்த எண்ணிக்கையை கணிசமாக அதிகரித்தது, தற்போது மொத்தம் 33). நீதிபதிகள் ஆலோசனைக்குப் பிறகு குடியரசுத் தலைவரால் நியமிக்கப்படுகிறார்கள் (நடைமுறையில் 'கொலீஜியம்' பரிந்துரை செயல்முறையின்படி), 65 வயது வரை பதவியில் இருப்பர், 'நிரூபிக்கப்பட்ட முறைகேடு அல்லது இயலாமை' காரணமாக கடினமான பாராளுமன்ற பதவி நீக்க செயல்முறை மூலம் மட்டுமே நீக்கப்பட முடியும்."
+    },
+    "example": {
+      "en": "The elaborate process in Article 124(4) — a presidential order following an address by each House passed by both a majority of total membership and a two-thirds majority of those present and voting — has never actually resulted in a Supreme Court judge's removal in India's history, showing how high the bar is set to protect judicial independence.",
+      "hi": "अनुच्छेद 124(4) की विस्तृत प्रक्रिया - प्रत्येक सदन द्वारा कुल सदस्यता के बहुमत और उपस्थित-मतदान सदस्यों के दो-तिहाई बहुमत से पारित संबोधन के बाद राष्ट्रपति का आदेश - भारत के इतिहास में आज तक किसी सर्वोच्च न्यायालय न्यायाधीश को वास्तव में हटाने में परिणत नहीं हुई है, जो दिखाता है कि न्यायिक स्वतंत्रता की रक्षा के लिए यह मानदंड कितना ऊँचा रखा गया है।",
+      "ta": "அனுச்சேதம் 124(4)-இன் விரிவான செயல்முறை - ஒவ்வொரு அவையும் மொத்த உறுப்பினர் பெரும்பான்மையுடனும் வந்திருந்து வாக்களித்தோரில் மூன்றில் இரண்டு பெரும்பான்மையுடனும் நிறைவேற்றும் தீர்மானத்தைத் தொடர்ந்து குடியரசுத் தலைவரின் உத்தரவு - இந்திய வரலாற்றில் இதுவரை எந்த உச்ச நீதிமன்ற நீதிபதியையும் உண்மையில் நீக்கவில்லை, இது நீதித்துறை சுதந்திரத்தை பாதுகாக்க எவ்வளவு உயர்ந்த தரம் வைக்கப்பட்டுள்ளது என்பதை காட்டுகிறது."
+    },
+    "quiz": {
+      "question": {
+        "en": "At what age does a Supreme Court Judge retire under Article 124?",
+        "hi": "अनुच्छेद 124 के तहत सर्वोच्च न्यायालय का न्यायाधीश किस आयु में सेवानिवृत्त होता है?",
+        "ta": "அனுச்சேதம் 124-இன் கீழ், உச்ச நீதிமன்ற நீதிபதி எந்த வயதில் ஓய்வு பெறுகிறார்?"
+      },
+      "options": {
+        "en": [
+          "60 years",
+          "62 years",
+          "65 years",
+          "No fixed retirement age"
+        ],
+        "hi": [
+          "60 वर्ष",
+          "62 वर्ष",
+          "65 वर्ष",
+          "कोई निश्चित सेवानिवृत्ति आयु नहीं"
+        ],
+        "ta": [
+          "60 வயது",
+          "62 வயது",
+          "65 வயது",
+          "நிலையான ஓய்வு வயது இல்லை"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Article 124(2) provides that a Supreme Court Judge holds office until he attains the age of sixty-five years (unlike High Court judges, who retire at 62 under Article 217).",
+        "hi": "अनुच्छेद 124(2) के अनुसार सर्वोच्च न्यायालय का न्यायाधीश 65 वर्ष की आयु तक पद पर रहता है (जबकि उच्च न्यायालय के न्यायाधीश अनुच्छेद 217 के तहत 62 वर्ष में सेवानिवृत्त होते हैं)।",
+        "ta": "அனுச்சேதம் 124(2) படி, உச்ச நீதிமன்ற நீதிபதி 65 வயது அடையும் வரை பதவியில் இருப்பார் (அனுச்சேதம் 217-இன் கீழ் 62 வயதில் ஓய்வு பெறும் உயர் நீதிமன்ற நீதிபதிகளைப் போல் அல்லாமல்)."
+      }
+    }
+  },
+  {
+    "id": "art_131",
+    "number": "131",
+    "part": "Part V",
+    "partTitle": "The Union",
+    "category": "Judiciary",
+    "title": "Original jurisdiction of the Supreme Court",
+    "officialText": {
+      "en": "131. Original jurisdiction of the Supreme Court.—Subject to the provisions of this Constitution, the Supreme Court shall, to the exclusion of any other court, have original jurisdiction in any dispute—\n(a) between the Government of India and one or more States; or\n(b) between the Government of India and any State or States on one side and one or more other States on the other; or\n(c) between two or more States,\nif and in so far as the dispute involves any question (whether of law or fact) on which the existence or extent of a legal right depends:\nProvided that the said jurisdiction shall not extend to a dispute arising out of any treaty, agreement, covenant, engagement, sanad or other similar instrument which, having been entered into or executed before the commencement of this Constitution, continues in operation after such commencement, or which provides that the said jurisdiction shall not extend to such a dispute.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 131 gives the Supreme Court exclusive original jurisdiction over disputes between the Union and one or more States, or between States themselves, where a legal right is at stake — meaning such disputes must start directly in the Supreme Court, not in any lower court. This power excludes disputes arising from certain old treaties or agreements made before the Constitution.",
+      "hi": "अनुच्छेद 131 सर्वोच्च न्यायालय को संघ और एक या अधिक राज्यों के बीच, या राज्यों के आपसी विवादों में, जहाँ कोई कानूनी अधिकार दांव पर हो, अनन्य मूल अधिकारिता देता है - यानी ऐसे विवाद सीधे सर्वोच्च न्यायालय में शुरू होने चाहिए, किसी निचली अदालत में नहीं। यह शक्ति संविधान लागू होने से पहले की कुछ पुरानी संधियों या समझौतों से उत्पन्न विवादों पर लागू नहीं होती।",
+      "ta": "அனுச்சேதம் 131, யூனியனுக்கும் ஒன்று அல்லது அதற்கு மேற்பட்ட மாநிலங்களுக்கும் இடையே, அல்லது மாநிலங்களுக்கு இடையே, ஒரு சட்ட உரிமை தொடர்புடைய தகராறுகளில், உச்ச நீதிமன்றத்திற்கு மட்டுமே உரிய ஆரம்ப அதிகார வரம்பை தருகிறது - அதாவது இத்தகைய தகராறுகள் நேரடியாக உச்ச நீதிமன்றத்தில் தொடங்க வேண்டும். அரசியலமைப்பிற்கு முன் செய்யப்பட்ட சில பழைய ஒப்பந்தங்களில் இருந்து எழும் தகராறுகளுக்கு இந்த அதிகாரம் பொருந்தாது."
+    },
+    "example": {
+      "en": "Inter-State river water disputes or disagreements over state boundaries sometimes reach the Supreme Court directly as Article 131 suits — for instance, states have approached the Supreme Court under this article over issues like the sharing of financial dues or administrative boundaries.",
+      "hi": "अंतर-राज्यीय नदी जल विवाद या राज्यों की सीमाओं को लेकर असहमति कभी-कभी सीधे अनुच्छेद 131 के तहत मुकदमों के रूप में सर्वोच्च न्यायालय पहुँचती है - जैसे वित्तीय बकाया या प्रशासनिक सीमाओं जैसे मुद्दों पर राज्यों ने इस अनुच्छेद के तहत सर्वोच्च न्यायालय का रुख किया है।",
+      "ta": "மாநிலங்களுக்கிடையேயான நதி நீர் தகராறுகள் அல்லது மாநில எல்லைகள் குறித்த கருத்து வேறுபாடுகள் சில நேரங்களில் அனுச்சேதம் 131-இன் கீழ் நேரடியாக உச்ச நீதிமன்றத்தை வழக்குகளாக அடைகின்றன - எடுத்துக்காட்டாக, நிதி நிலுவைகள் அல்லது நிர்வாக எல்லைகள் போன்ற பிரச்சினைகளில் மாநிலங்கள் இந்த அனுச்சேதத்தின் கீழ் உச்ச நீதிமன்றத்தை அணுகியுள்ளன."
+    },
+    "quiz": {
+      "question": {
+        "en": "Under Article 131, which court has jurisdiction over a legal dispute directly between two State Governments?",
+        "hi": "अनुच्छेद 131 के तहत, दो राज्य सरकारों के बीच सीधे कानूनी विवाद पर किस अदालत का अधिकार क्षेत्र है?",
+        "ta": "அனுச்சேதம் 131-இன் கீழ், இரு மாநில அரசுகளுக்கு இடையேயான நேரடி சட்டத் தகராறில் எந்த நீதிமன்றத்திற்கு அதிகார வரம்பு உண்டு?"
+      },
+      "options": {
+        "en": [
+          "The relevant State High Court",
+          "A specially constituted tribunal",
+          "The Supreme Court, to the exclusion of any other court",
+          "Any civil court in either state"
+        ],
+        "hi": [
+          "संबंधित राज्य का उच्च न्यायालय",
+          "एक विशेष रूप से गठित न्यायाधिकरण",
+          "सर्वोच्च न्यायालय, किसी अन्य अदालत को छोड़कर",
+          "किसी भी राज्य की कोई भी दीवानी अदालत"
+        ],
+        "ta": [
+          "தொடர்புடைய மாநில உயர் நீதிமன்றம்",
+          "சிறப்பாக அமைக்கப்பட்ட தீர்ப்பாயம்",
+          "உச்ச நீதிமன்றம், வேறு எந்த நீதிமன்றமும் இல்லாமல்",
+          "இரு மாநிலங்களிலும் உள்ள எந்த சிவில் நீதிமன்றமும்"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Article 131 gives the Supreme Court exclusive original jurisdiction, to the exclusion of any other court, over such inter-governmental disputes involving a legal right.",
+        "hi": "अनुच्छेद 131 ऐसे अंतर-सरकारी विवादों पर, जहाँ कानूनी अधिकार शामिल हो, सर्वोच्च न्यायालय को किसी अन्य अदालत को छोड़कर अनन्य मूल अधिकारिता देता है।",
+        "ta": "அனுச்சேதம் 131, சட்ட உரிமை சம்பந்தப்பட்ட இத்தகைய அரசுகளுக்கிடையேயான தகராறுகளில் உச்ச நீதிமன்றத்திற்கு மட்டுமே உரிய ஆரம்ப அதிகார வரம்பை தருகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_136",
+    "number": "136",
+    "part": "Part V",
+    "partTitle": "The Union",
+    "category": "Judiciary",
+    "title": "Special leave to appeal by the Supreme Court",
+    "officialText": {
+      "en": "136. Special leave to appeal by the Supreme Court.—(1) Notwithstanding anything in this Chapter, the Supreme Court may, in its discretion, grant special leave to appeal from any judgment, decree, determination, sentence or order in any cause or matter passed or made by any court or tribunal in the territory of India.\n(2) Nothing in clause (1) shall apply to any judgment, determination, sentence or order passed or made by any court or tribunal constituted by or under any law relating to the Armed Forces.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 136 gives the Supreme Court a wide, discretionary power to grant 'special leave to appeal' from any judgment or order of any court or tribunal in India (except military courts), even if no other right of appeal exists. This is an extraordinary power, used sparingly, that lets the Supreme Court step in when it believes justice requires it.",
+      "hi": "अनुच्छेद 136 सर्वोच्च न्यायालय को भारत के किसी भी न्यायालय या अधिकरण (सैन्य न्यायालयों को छोड़कर) के किसी भी निर्णय या आदेश के विरुद्ध 'विशेष अनुमति से अपील' देने की व्यापक, विवेकाधीन शक्ति देता है, भले ही अपील का कोई अन्य अधिकार मौजूद न हो। यह एक असाधारण शक्ति है, जिसका उपयोग सीमित रूप से तब किया जाता है जब सर्वोच्च न्यायालय को लगता है कि न्याय के लिए इसकी आवश्यकता है।",
+      "ta": "அனுச்சேதம் 136, இந்தியாவில் உள்ள எந்த நீதிமன்றம் அல்லது தீர்ப்பாயத்தின் (இராணுவ நீதிமன்றங்களைத் தவிர) எந்த தீர்ப்பு அல்லது உத்தரவுக்கு எதிராகவும் 'சிறப்பு அனுமதியுடன் மேல்முறையீடு' செய்ய உச்ச நீதிமன்றத்திற்கு விரிவான, விருப்புரிமை அதிகாரத்தை தருகிறது, வேறு எந்த மேல்முறையீட்டு உரிமை இல்லாவிட்டாலும் கூட. இது ஒரு அசாதாரண அதிகாரம், நீதி கோருகிறது என்று உச்ச நீதிமன்றம் கருதும்போது மட்டுமே குறைவாக பயன்படுத்தப்படுகிறது."
+    },
+    "example": {
+      "en": "Many high-profile cases reach the Supreme Court as Special Leave Petitions (SLPs) under Article 136 after a party loses in a High Court — for example, when someone seeks the Supreme Court's intervention in a criminal case even though normal appeal routes are exhausted.",
+      "hi": "उच्च न्यायालय में हार के बाद कई चर्चित मामले अनुच्छेद 136 के तहत विशेष अनुमति याचिका (एसएलपी) के रूप में सर्वोच्च न्यायालय पहुँचते हैं - जैसे जब सामान्य अपील के रास्ते समाप्त हो जाने के बावजूद कोई किसी आपराधिक मामले में सर्वोच्च न्यायालय का हस्तक्षेप चाहता है।",
+      "ta": "உயர் நீதிமன்றத்தில் தோல்வியடைந்த பிறகு பல முக்கிய வழக்குகள் அனுச்சேதம் 136-இன் கீழ் சிறப்பு அனுமதி மனுவாக (SLP) உச்ச நீதிமன்றத்தை அடைகின்றன - எடுத்துக்காட்டாக, சாதாரண மேல்முறையீட்டு வழிகள் தீர்ந்துவிட்ட பின்னரும் ஒரு குற்றவியல் வழக்கில் உச்ச நீதிமன்றத்தின் தலையீட்டை ஒருவர் கோரும்போது."
+    },
+    "quiz": {
+      "question": {
+        "en": "Can the Supreme Court use its Article 136 power to hear an appeal from a court-martial (military tribunal)?",
+        "hi": "क्या सर्वोच्च न्यायालय अपनी अनुच्छेद 136 शक्ति का उपयोग कोर्ट मार्शल (सैन्य अधिकरण) से अपील सुनने के लिए कर सकता है?",
+        "ta": "இராணுவ நீதிமன்றத்தின் (கோர்ட் மார்ஷல்) தீர்ப்புக்கு எதிராக மேல்முறையீடு கேட்க உச்ச நீதிமன்றம் தனது அனுச்சேதம் 136 அதிகாரத்தை பயன்படுத்த முடியுமா?"
+      },
+      "options": {
+        "en": [
+          "Yes, without restriction",
+          "No — Article 136(2) specifically excludes judgments of courts/tribunals constituted under laws relating to the Armed Forces",
+          "Only during wartime",
+          "Only if the President permits it"
+        ],
+        "hi": [
+          "हाँ, बिना किसी रोक के",
+          "नहीं - अनुच्छेद 136(2) विशेष रूप से सशस्त्र बलों से संबंधित कानूनों के तहत गठित न्यायालयों/अधिकरणों के निर्णयों को बाहर रखता है",
+          "केवल युद्धकाल में",
+          "केवल यदि राष्ट्रपति अनुमति दें"
+        ],
+        "ta": [
+          "ஆம், எந்த கட்டுப்பாடும் இல்லாமல்",
+          "இல்லை - ஆயுதப் படைகள் தொடர்பான சட்டங்களின் கீழ் அமைக்கப்பட்ட நீதிமன்றங்கள்/தீர்ப்பாயங்களின் தீர்ப்புகளை அனுச்சேதம் 136(2) குறிப்பாக விலக்குகிறது",
+          "போர்க் காலத்தில் மட்டும்",
+          "குடியரசுத் தலைவர் அனுமதித்தால் மட்டும்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 136(2) carves out an exception: the Supreme Court's special leave power under clause (1) does not apply to judgments or orders of courts or tribunals constituted under laws relating to the Armed Forces.",
+        "hi": "अनुच्छेद 136(2) एक अपवाद बनाता है: खंड (1) के तहत सर्वोच्च न्यायालय की विशेष अनुमति शक्ति सशस्त्र बलों से संबंधित कानूनों के तहत गठित न्यायालयों या अधिकरणों के निर्णयों पर लागू नहीं होती।",
+        "ta": "அனுச்சேதம் 136(2) ஒரு விதிவிலக்கை வகுக்கிறது: ஆயுதப் படைகள் தொடர்பான சட்டங்களின் கீழ் அமைக்கப்பட்ட நீதிமன்றங்கள் அல்லது தீர்ப்பாயங்களின் தீர்ப்புகளுக்கு பிரிவு (1)-இன் கீழ் உச்ச நீதிமன்றத்தின் சிறப்பு அனுமதி அதிகாரம் பொருந்தாது."
+      }
+    }
+  },
+  {
+    "id": "art_141",
+    "number": "141",
+    "part": "Part V",
+    "partTitle": "The Union",
+    "category": "Judiciary",
+    "title": "Law declared by Supreme Court to be binding on all courts",
+    "officialText": {
+      "en": "141. Law declared by Supreme Court to be binding on all courts.—The law declared by the Supreme Court shall be binding on all courts within the territory of India.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 141 makes every legal principle laid down by the Supreme Court binding on all other courts throughout India. This is the constitutional basis for the doctrine of precedent in India — once the Supreme Court interprets the law on a point, every High Court and subordinate court must follow that interpretation.",
+      "hi": "अनुच्छेद 141 सर्वोच्च न्यायालय द्वारा स्थापित प्रत्येक कानूनी सिद्धांत को पूरे भारत की सभी अन्य अदालतों के लिए बाध्यकारी बनाता है। यह भारत में पूर्वनिर्णय (प्रिसिडेंट) के सिद्धांत का संवैधानिक आधार है - एक बार जब सर्वोच्च न्यायालय किसी मुद्दे पर कानून की व्याख्या कर देता है, तो हर उच्च न्यायालय और अधीनस्थ अदालत को उस व्याख्या का पालन करना होता है।",
+      "ta": "அனுச்சேதம் 141, உச்ச நீதிமன்றம் வகுக்கும் ஒவ்வொரு சட்டக் கொள்கையையும் இந்தியா முழுவதும் உள்ள மற்ற அனைத்து நீதிமன்றங்களுக்கும் கட்டாயமாக்குகிறது. இது இந்தியாவில் முன்னுதாரண கொள்கையின் அரசியலமைப்பு அடிப்படையாகும் - உச்ச நீதிமன்றம் ஒரு விஷயத்தில் சட்டத்தை விளக்கிவிட்டால், ஒவ்வொரு உயர் நீதிமன்றமும் கீழமை நீதிமன்றமும் அந்த விளக்கத்தை பின்பற்ற வேண்டும்."
+    },
+    "example": {
+      "en": "When the Supreme Court laid down the 'basic structure doctrine' in Kesavananda Bharati (1973), that ruling became binding on every court in the country under Article 141, shaping how all future constitutional cases are decided.",
+      "hi": "जब सर्वोच्च न्यायालय ने केशवानंद भारती मामले (1973) में 'मूल ढाँचे के सिद्धांत' की स्थापना की, तो वह निर्णय अनुच्छेद 141 के तहत देश की हर अदालत पर बाध्यकारी हो गया, जिसने भविष्य के सभी संवैधानिक मामलों के निर्णय की दिशा तय की।",
+      "ta": "கேசவானந்த பாரதி வழக்கில் (1973) உச்ச நீதிமன்றம் 'அடிப்படை அமைப்புக் கோட்பாட்டை' வகுத்தபோது, அந்த தீர்ப்பு அனுச்சேதம் 141-இன் கீழ் நாட்டின் ஒவ்வொரு நீதிமன்றத்திற்கும் கட்டாயமானது, இது எதிர்கால அரசியலமைப்பு வழக்குகள் அனைத்தையும் தீர்மானிக்கும் விதத்தை வடிவமைத்தது."
+    },
+    "quiz": {
+      "question": {
+        "en": "Under Article 141, are High Courts required to follow a legal principle laid down by the Supreme Court?",
+        "hi": "अनुच्छेद 141 के तहत, क्या उच्च न्यायालयों को सर्वोच्च न्यायालय द्वारा स्थापित कानूनी सिद्धांत का पालन करना आवश्यक है?",
+        "ta": "அனுச்சேதம் 141-இன் கீழ், உச்ச நீதிமன்றம் வகுத்த சட்டக் கொள்கையை உயர் நீதிமன்றங்கள் பின்பற்ற வேண்டுமா?"
+      },
+      "options": {
+        "en": [
+          "No, High Courts can freely disagree",
+          "Yes — Article 141 makes Supreme Court-declared law binding on all courts in India",
+          "Only if the High Court is in the same state as the case",
+          "Only for criminal cases"
+        ],
+        "hi": [
+          "नहीं, उच्च न्यायालय स्वतंत्र रूप से असहमत हो सकते हैं",
+          "हाँ - अनुच्छेद 141 सर्वोच्च न्यायालय द्वारा घोषित कानून को भारत की सभी अदालतों पर बाध्यकारी बनाता है",
+          "केवल यदि उच्च न्यायालय उसी राज्य में हो जहाँ मामला है",
+          "केवल आपराधिक मामलों के लिए"
+        ],
+        "ta": [
+          "இல்லை, உயர் நீதிமன்றங்கள் சுதந்திரமாக மாறுபடலாம்",
+          "ஆம் - அனுச்சேதம் 141, உச்ச நீதிமன்றம் அறிவித்த சட்டத்தை இந்தியாவின் அனைத்து நீதிமன்றங்களுக்கும் கட்டாயமாக்குகிறது",
+          "வழக்கு இருக்கும் அதே மாநிலத்தில் உயர் நீதிமன்றம் இருந்தால் மட்டும்",
+          "குற்றவியல் வழக்குகளுக்கு மட்டும்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 141 states plainly that the law declared by the Supreme Court shall be binding on all courts within the territory of India, including every High Court.",
+        "hi": "अनुच्छेद 141 स्पष्ट रूप से कहता है कि सर्वोच्च न्यायालय द्वारा घोषित कानून भारत के क्षेत्र में सभी अदालतों पर बाध्यकारी होगा, जिसमें हर उच्च न्यायालय शामिल है।",
+        "ta": "அனுச்சேதம் 141, உச்ச நீதிமன்றம் அறிவிக்கும் சட்டம் இந்தியப் பிரதேசத்தில் உள்ள அனைத்து நீதிமன்றங்களுக்கும் கட்டாயமாக இருக்கும் என்று தெளிவாக கூறுகிறது, ஒவ்வொரு உயர் நீதிமன்றமும் உட்பட."
+      }
+    }
+  },
+  {
+    "id": "art_143",
+    "number": "143",
+    "part": "Part V",
+    "partTitle": "The Union",
+    "category": "Judiciary",
+    "title": "Power of President to consult the Supreme Court",
+    "officialText": {
+      "en": "143. Power of President to consult Supreme Court.—(1) If at any time it appears to the President that a question of law or fact has arisen, or is likely to arise, which is of such a nature and of such public importance that it is expedient to obtain the opinion of the Supreme Court upon it, he may refer the question to that Court for consideration and the Court may, after such hearing as it thinks fit, report to the President its opinion thereon.\n(2) The President may, notwithstanding anything in the proviso to article 131, refer a dispute of the kind mentioned in the said proviso to the Supreme Court for opinion and the Supreme Court shall, after such hearing as it thinks fit, report to the President its opinion thereon.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 143 lets the President seek the Supreme Court's advisory opinion on an important question of law or fact, or on certain disputes — the Court may hold hearings and then report its opinion. Under clause (1) both the reference and the Court's response are discretionary, while under clause (2) (for disputes linked to the Article 131 proviso) the Court must report its opinion once asked.",
+      "hi": "अनुच्छेद 143 राष्ट्रपति को कानून या तथ्य के किसी महत्वपूर्ण प्रश्न पर, या कुछ विशेष विवादों पर, सर्वोच्च न्यायालय से सलाहकारी राय लेने की अनुमति देता है - न्यायालय सुनवाई कर सकता है और फिर अपनी राय प्रस्तुत कर सकता है। खंड (1) के तहत संदर्भ देना और न्यायालय का उत्तर देना, दोनों ही विवेकाधीन हैं, जबकि खंड (2) के तहत न्यायालय को पूछे जाने पर अपनी राय अवश्य देनी होती है।",
+      "ta": "அனுச்சேதம் 143, முக்கியமான சட்டம் அல்லது உண்மை தொடர்பான கேள்வி ஒன்றில், அல்லது சில குறிப்பிட்ட தகராறுகளில், உச்ச நீதிமன்றத்தின் ஆலோசனைக் கருத்தை பெற குடியரசுத் தலைவருக்கு அனுமதி தருகிறது - நீதிமன்றம் விசாரணை நடத்தி பின்னர் தனது கருத்தை தெரிவிக்கலாம். பிரிவு (1)-இன் கீழ் குறிப்பிடுவதும் நீதிமன்றத்தின் பதிலும் விருப்புரிமையுடையது, ஆனால் பிரிவு (2)-இன் கீழ் கேட்கப்பட்டவுடன் நீதிமன்றம் தனது கருத்தை கட்டாயம் தெரிவிக்க வேண்டும்."
+    },
+    "example": {
+      "en": "Presidents have referred major constitutional questions to the Supreme Court for an advisory opinion under Article 143 — such as the 1991 reference on the Cauvery water dispute tribunal's award and the 1993 Ayodhya-related reference — though the Court's advisory opinion is not technically binding like a regular judgment.",
+      "hi": "राष्ट्रपतियों ने अनुच्छेद 143 के तहत बड़े संवैधानिक प्रश्नों पर सर्वोच्च न्यायालय से सलाहकारी राय माँगी है - जैसे 1991 में कावेरी जल विवाद न्यायाधिकरण के निर्णय पर और 1993 में अयोध्या से जुड़े संदर्भ में - हालाँकि न्यायालय की सलाहकारी राय तकनीकी रूप से सामान्य निर्णय की तरह बाध्यकारी नहीं होती।",
+      "ta": "1991-ல் காவேரி நீர் தகராறு தீர்ப்பாயத்தின் தீர்ப்பு குறித்தும், 1993-ல் அயோத்தி தொடர்பான குறிப்பிற்காகவும் போன்ற முக்கிய அரசியலமைப்பு கேள்விகளை குடியரசுத் தலைவர்கள் அனுச்சேதம் 143-இன் கீழ் உச்ச நீதிமன்றத்திற்கு ஆலோசனைக் கருத்துக்காக அனுப்பியுள்ளனர் - ஆயினும் நீதிமன்றத்தின் ஆலோசனைக் கருத்து ஒரு சாதாரண தீர்ப்பைப் போல் கட்டாயமானது அல்ல."
+    },
+    "quiz": {
+      "question": {
+        "en": "Is the Supreme Court legally obligated to answer every question the President refers to it under Article 143(1)?",
+        "hi": "क्या सर्वोच्च न्यायालय अनुच्छेद 143(1) के तहत राष्ट्रपति द्वारा भेजे गए हर प्रश्न का उत्तर देने के लिए कानूनी रूप से बाध्य है?",
+        "ta": "அனுச்சேதம் 143(1)-இன் கீழ் குடியரசுத் தலைவர் அனுப்பும் ஒவ்வொரு கேள்விக்கும் பதிலளிக்க உச்ச நீதிமன்றம் சட்டப்படி கடமைப்பட்டுள்ளதா?"
+      },
+      "options": {
+        "en": [
+          "Yes, always",
+          "No — under clause (1), the Supreme Court may report its opinion (it is discretionary, not mandatory)",
+          "Only if Parliament insists",
+          "Only in Emergency situations"
+        ],
+        "hi": [
+          "हाँ, हमेशा",
+          "नहीं - खंड (1) के तहत सर्वोच्च न्यायालय अपनी राय दे 'सकता' है (यह विवेकाधीन है, अनिवार्य नहीं)",
+          "केवल यदि संसद जोर दे",
+          "केवल आपातकालीन स्थितियों में"
+        ],
+        "ta": [
+          "ஆம், எப்போதும்",
+          "இல்லை - பிரிவு (1)-இன் கீழ் உச்ச நீதிமன்றம் தனது கருத்தை தெரிவிக்க 'லாம்' (இது விருப்புரிமை, கட்டாயமில்லை)",
+          "பாராளுமன்றம் வலியுறுத்தினால் மட்டும்",
+          "அவசரகால சூழ்நிலைகளில் மட்டும்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Under Article 143(1), the Supreme Court 'may' report its opinion — it has discretion and has in rare cases declined to answer a presidential reference; only under clause (2) is reporting an opinion mandatory.",
+        "hi": "अनुच्छेद 143(1) के तहत सर्वोच्च न्यायालय अपनी राय 'दे सकता' है - इसके पास विवेकाधिकार है और दुर्लभ मामलों में इसने राष्ट्रपति के संदर्भ का उत्तर देने से इनकार भी किया है; केवल खंड (2) के तहत राय देना अनिवार्य है।",
+        "ta": "அனுச்சேதம் 143(1)-இன் கீழ், உச்ச நீதிமன்றம் தனது கருத்தை தெரிவிக்க 'லாம்' - அதற்கு விருப்புரிமை உண்டு, அரிதான சந்தர்ப்பங்களில் குடியரசுத் தலைவரின் குறிப்புக்கு பதிலளிக்க மறுத்துள்ளது; பிரிவு (2)-இன் கீழ் மட்டுமே கருத்து தெரிவிப்பது கட்டாயம்."
+      }
+    }
+  },
+  {
+    "id": "art_148",
+    "number": "148",
+    "part": "Part V",
+    "partTitle": "The Union",
+    "category": "Finance",
+    "title": "Comptroller and Auditor-General of India",
+    "officialText": {
+      "en": "148. Comptroller and Auditor-General of India.—(1) There shall be a Comptroller and Auditor-General of India who shall be appointed by the President by warrant under his hand and seal and shall only be removed from office in like manner and on the like grounds as a Judge of the Supreme Court.\n(2) Every person appointed to be the Comptroller and Auditor-General of India shall, before he enters upon his office, make and subscribe before the President, or some person appointed in that behalf by him, an oath or affirmation according to the form set out for the purpose in the Third Schedule.\n(3) The salary and other conditions of service of the Comptroller and Auditor-General shall be such as may be determined by Parliament by law and, until they are so determined, shall be as specified in the Second Schedule:\nProvided that neither the salary of the Comptroller and Auditor-General nor his rights in respect of leave of absence, pension or age of retirement shall be varied to his disadvantage after his appointment.\n(4) The Comptroller and Auditor-General shall not be eligible for further office either under the Government of India or under the Government of any State after he has ceased to hold his office.\n(5) Subject to the provisions of this Constitution and of any law made by Parliament, the conditions of service of persons serving in the Indian Audit and Accounts Department and the administrative powers of the Comptroller and Auditor-General shall be such as may be prescribed by rules made by the President after consultation with the Comptroller and Auditor-General.\n(6) The administrative expenses of the office of the Comptroller and Auditor-General, including all salaries, allowances and pensions payable to or in respect of persons serving in that office, shall be charged upon the Consolidated Fund of India.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 148 creates the office of Comptroller and Auditor-General of India (CAG), the constitutional authority that audits all government spending. The CAG is appointed by the President, can only be removed in the same manner as a Supreme Court judge (to ensure independence), cannot hold any further government office after retiring, and the office's expenses are charged on the Consolidated Fund of India so Parliament cannot starve it of funds.",
+      "hi": "अनुच्छेद 148 भारत के नियंत्रक एवं महालेखा परीक्षक (सीएजी) के पद की स्थापना करता है, जो वह संवैधानिक प्राधिकरण है जो सरकार के सभी खर्चों का लेखा परीक्षण करता है। सीएजी की नियुक्ति राष्ट्रपति द्वारा होती है, उन्हें केवल सर्वोच्च न्यायालय के न्यायाधीश जैसी प्रक्रिया से ही हटाया जा सकता है, सेवानिवृत्ति के बाद वे कोई अन्य सरकारी पद नहीं धारण कर सकते, और उनके कार्यालय का खर्च भारत की संचित निधि पर भारित होता है।",
+      "ta": "அனுச்சேதம் 148, இந்திய கணக்குக் கட்டுப்படுத்துநர் மற்றும் தணிக்கையாளர் ஜெனரல் (CAG) பதவியை உருவாக்குகிறது, இது அரசின் அனைத்து செலவுகளையும் தணிக்கை செய்யும் அரசியலமைப்பு அதிகாரமாகும். CAG குடியரசுத் தலைவரால் நியமிக்கப்படுகிறார், உச்ச நீதிமன்ற நீதிபதியைப் போன்ற முறையிலேயே நீக்கப்பட முடியும், ஓய்வுக்குப் பின் வேறு அரசு பதவி வகிக்க முடியாது, மேலும் அவரது அலுவலக செலவு ஒருங்கிணைந்த நிதியின் மீது சுமத்தப்படுகிறது."
+    },
+    "example": {
+      "en": "The CAG's audit reports on government departments, public sector undertakings, and welfare schemes — tabled in Parliament and widely reported in the news, such as audits of major infrastructure or telecom spectrum allocations — are a direct exercise of the institution Article 148 creates.",
+      "hi": "सरकारी विभागों, सार्वजनिक क्षेत्र के उपक्रमों और कल्याणकारी योजनाओं पर सीएजी की लेखा परीक्षा रिपोर्टें - जो संसद में प्रस्तुत होती हैं और समाचारों में व्यापक रूप से चर्चित होती हैं - अनुच्छेद 148 द्वारा बनाई गई संस्था का प्रत्यक्ष उपयोग हैं।",
+      "ta": "அரசு துறைகள், பொதுத்துறை நிறுவனங்கள் மற்றும் நலத்திட்டங்கள் மீதான CAG-இன் தணிக்கை அறிக்கைகள் - பாராளுமன்றத்தில் சமர்ப்பிக்கப்பட்டு செய்திகளில் பரவலாக விவாதிக்கப்படுபவை - அனுச்சேதம் 148 உருவாக்கும் நிறுவனத்தின் நேரடி செயல்பாடாகும்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Why can a CAG of India only be removed in the same manner and on the same grounds as a Supreme Court Judge?",
+        "hi": "भारत के सीएजी को केवल सर्वोच्च न्यायालय के न्यायाधीश जैसी प्रक्रिया और आधार पर ही क्यों हटाया जा सकता है?",
+        "ta": "இந்தியாவின் CAG-யை உச்ச நீதிமன்ற நீதிபதியைப் போன்ற முறையிலும் அடிப்படையிலும் மட்டுமே ஏன் நீக்க முடியும்?"
+      },
+      "options": {
+        "en": [
+          "Because CAG and judges have identical pay",
+          "To insulate the CAG from political pressure and protect the independence of government audits",
+          "Because the CAG is also a judge",
+          "It is just a historical coincidence with no purpose"
+        ],
+        "hi": [
+          "क्योंकि सीएजी और न्यायाधीशों का वेतन समान होता है",
+          "सीएजी को राजनीतिक दबाव से बचाने और सरकारी ऑडिट की स्वतंत्रता की रक्षा के लिए",
+          "क्योंकि सीएजी भी एक न्यायाधीश होता है",
+          "यह बिना किसी उद्देश्य का महज ऐतिहासिक संयोग है"
+        ],
+        "ta": [
+          "CAG-க்கும் நீதிபதிகளுக்கும் ஒரே சம்பளம் இருப்பதால்",
+          "CAG-யை அரசியல் அழுத்தத்திலிருந்து பாதுகாத்து, அரசு தணிக்கைகளின் சுதந்திரத்தை காக்க",
+          "CAG-யும் ஒரு நீதிபதி என்பதால்",
+          "இது நோக்கமற்ற ஒரு வரலாற்று தற்செயல் மட்டுமே"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 148(1) deliberately gives the CAG the same strong removal protection as a Supreme Court Judge, because an independent auditor who can freely scrutinise government spending needs protection from being removed for political reasons.",
+        "hi": "अनुच्छेद 148(1) जानबूझकर सीएजी को सर्वोच्च न्यायालय के न्यायाधीश जैसी मजबूत हटाने-रोधी सुरक्षा देता है, क्योंकि सरकारी खर्च की स्वतंत्र रूप से जाँच करने वाले लेखा परीक्षक को राजनीतिक कारणों से हटाए जाने से बचाव चाहिए।",
+        "ta": "அனுச்சேதம் 148(1), CAG-க்கு உச்ச நீதிமன்ற நீதிபதியைப் போன்ற வலுவான நீக்க-எதிர்ப்பு பாதுகாப்பை வேண்டுமென்றே தருகிறது, ஏனெனில் அரசு செலவை சுதந்திரமாக ஆய்வு செய்யும் தணிக்கையாளருக்கு அரசியல் காரணங்களுக்காக நீக்கப்படுவதிலிருந்து பாதுகாப்பு தேவை."
+      }
+    }
+  },
+  {
+    "id": "art_153",
+    "number": "153",
+    "part": "Part VI",
+    "partTitle": "The States",
+    "category": "States",
+    "title": "Governors of States",
+    "officialText": {
+      "en": "153. Governors of States.—There shall be a Governor for each State:\nProvided that nothing in this article shall prevent the appointment of the same person as Governor for two or more States.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 153 requires every State to have its own Governor, who acts as the constitutional head of the state (similar to the President at the Union level). A proviso allows the same person to be appointed Governor of two or more States simultaneously, which is sometimes done in practice for smaller states or administrative convenience.",
+      "hi": "अनुच्छेद 153 यह आवश्यक बनाता है कि हर राज्य का अपना राज्यपाल हो, जो राज्य का संवैधानिक प्रमुख होता है (केंद्र स्तर पर राष्ट्रपति के समान)। एक परंतुक यह अनुमति देता है कि एक ही व्यक्ति को एक साथ दो या अधिक राज्यों का राज्यपाल नियुक्त किया जा सके, जो व्यवहार में छोटे राज्यों या प्रशासनिक सुविधा के लिए कभी-कभी किया जाता है।",
+      "ta": "அனுச்சேதம் 153, ஒவ்வொரு மாநிலத்திற்கும் அதன் சொந்த ஆளுநர் இருக்க வேண்டும் என்று கட்டாயப்படுத்துகிறது, அவர் மாநிலத்தின் அரசியலமைப்பு தலைவராக செயல்படுகிறார். ஒரு நிபந்தனை, ஒரே நபரை ஒரே நேரத்தில் இரண்டு அல்லது அதற்கு மேற்பட்ட மாநிலங்களுக்கு ஆளுநராக நியமிக்க அனுமதிக்கிறது, இது நடைமுறையில் சிறிய மாநிலங்களுக்கு அல்லது நிர்வாக வசதிக்காக சில நேரங்களில் செய்யப்படுகிறது."
+    },
+    "example": {
+      "en": "It is common for one Governor to additionally hold 'additional charge' of a neighbouring smaller state for some period — Governors of larger states have, at various times, also been given additional charge of smaller north-eastern states, using the flexibility Article 153's proviso allows.",
+      "hi": "यह सामान्य बात है कि एक राज्यपाल को कुछ समय के लिए किसी पड़ोसी छोटे राज्य का 'अतिरिक्त प्रभार' भी दे दिया जाए - जैसे बड़े राज्यों के राज्यपालों को विभिन्न अवसरों पर छोटे पूर्वोत्तर राज्यों का अतिरिक्त प्रभार दिया गया है, जो अनुच्छेद 153 के परंतुक द्वारा दी गई लचीलेपन का उपयोग करता है।",
+      "ta": "ஒரு ஆளுநர் அண்டை சிறிய மாநிலத்தின் 'கூடுதல் பொறுப்பை' சில காலத்திற்கு ஏற்பது பொதுவானது - பெரிய மாநிலங்களின் ஆளுநர்களுக்கு பல்வேறு சந்தர்ப்பங்களில் சிறிய வடகிழக்கு மாநிலங்களின் கூடுதல் பொறுப்பும் தரப்பட்டுள்ளது, இது அனுச்சேதம் 153-இன் நிபந்தனை தரும் நெகிழ்வுத்தன்மையை பயன்படுத்துகிறது."
+    },
+    "quiz": {
+      "question": {
+        "en": "Under the proviso to Article 153, can the same person be Governor of more than one State at the same time?",
+        "hi": "अनुच्छेद 153 के परंतुक के तहत, क्या एक ही व्यक्ति एक साथ एक से अधिक राज्य का राज्यपाल हो सकता है?",
+        "ta": "அனுச்சேதம் 153-இன் நிபந்தனையின் கீழ், ஒரே நபர் ஒரே நேரத்தில் ஒன்றுக்கு மேற்பட்ட மாநிலங்களுக்கு ஆளுநராக இருக்க முடியுமா?"
+      },
+      "options": {
+        "en": [
+          "No, each State must have a completely different person",
+          "Yes, one person may be appointed Governor of two or more States",
+          "Only during a national Emergency",
+          "Only if both states request it"
+        ],
+        "hi": [
+          "नहीं, हर राज्य में पूरी तरह से अलग व्यक्ति होना चाहिए",
+          "हाँ, एक व्यक्ति को दो या अधिक राज्यों का राज्यपाल नियुक्त किया जा सकता है",
+          "केवल राष्ट्रीय आपातकाल के दौरान",
+          "केवल यदि दोनों राज्य अनुरोध करें"
+        ],
+        "ta": [
+          "இல்லை, ஒவ்வொரு மாநிலத்திற்கும் முற்றிலும் வேறான நபர் இருக்க வேண்டும்",
+          "ஆம், ஒரு நபரை இரண்டு அல்லது அதற்கு மேற்பட்ட மாநிலங்களுக்கு ஆளுநராக நியமிக்கலாம்",
+          "தேசிய அவசரகாலத்தின் போது மட்டும்",
+          "இரு மாநிலங்களும் கோரினால் மட்டும்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "The proviso to Article 153 explicitly permits the appointment of the same person as Governor for two or more States.",
+        "hi": "अनुच्छेद 153 का परंतुक स्पष्ट रूप से एक ही व्यक्ति को दो या अधिक राज्यों के राज्यपाल के रूप में नियुक्त करने की अनुमति देता है।",
+        "ta": "அனுச்சேதம் 153-இன் நிபந்தனை, ஒரே நபரை இரண்டு அல்லது அதற்கு மேற்பட்ட மாநிலங்களுக்கு ஆளுநராக நியமிப்பதை தெளிவாக அனுமதிக்கிறது."
+      }
+    }
+  },
+  {
+    "id": "art_163",
+    "number": "163",
+    "part": "Part VI",
+    "partTitle": "The States",
+    "category": "States",
+    "title": "Council of Ministers to aid and advise Governor",
+    "officialText": {
+      "en": "163. Council of Ministers to aid and advise Governor.—(1) There shall be a Council of Ministers with the Chief Minister at the head to aid and advise the Governor in the exercise of his functions, except in so far as he is by or under this Constitution required to exercise his functions or any of them in his discretion.\n(2) If any question arises whether any matter is or is not a matter as respects which the Governor is by or under this Constitution required to act in his discretion, the decision of the Governor in his discretion shall be final, and the validity of anything done by the Governor shall not be called in question on the ground that he ought or ought not to have acted in his discretion.\n(3) The question whether any, and if so what, advice was tendered by Ministers to the Governor shall not be inquired into in any court.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 163 mirrors Article 74 at the state level: a Council of Ministers headed by the Chief Minister must aid and advise the Governor, except for functions the Constitution specifically lets the Governor exercise 'in his discretion' (such as reserving certain bills for the President). If there's a dispute about whether something falls in the Governor's discretion, the Governor's own decision on that question is final and cannot be challenged in court.",
+      "hi": "अनुच्छेद 163 राज्य स्तर पर अनुच्छेद 74 जैसा ही है: मुख्यमंत्री की अध्यक्षता वाली मंत्रिपरिषद को राज्यपाल को सहायता और सलाह देनी होती है, सिवाय उन कार्यों के जिन्हें संविधान विशेष रूप से राज्यपाल को 'अपने विवेक से' करने की अनुमति देता है। यदि यह विवाद हो कि कोई मामला राज्यपाल के विवेकाधिकार में आता है या नहीं, तो इस प्रश्न पर राज्यपाल का अपना निर्णय अंतिम होता है।",
+      "ta": "அனுச்சேதம் 163, மாநில மட்டத்தில் அனுச்சேதம் 74-ஐ பிரதிபலிக்கிறது: முதலமைச்சர் தலைமையிலான அமைச்சரவை ஆளுநருக்கு உதவி மற்றும் ஆலோசனை வழங்க வேண்டும், அரசியலமைப்பு குறிப்பாக ஆளுநர் 'தனது விருப்புரிமையில்' செயல்பட அனுமதிக்கும் செயல்பாடுகளைத் தவிர. ஏதேனும் ஒரு விஷயம் ஆளுநரின் விருப்புரிமையின் கீழ் வருமா என்பதில் தகராறு எழுந்தால், அந்த கேள்வியில் ஆளுநரின் சொந்த முடிவே இறுதியானது."
+    },
+    "example": {
+      "en": "A Governor deciding, in a hung assembly situation, which party leader to invite first to form the government is often treated as an exercise of gubernatorial discretion under Article 163, distinct from day-to-day governance where the Governor must act on the Council of Ministers' advice.",
+      "hi": "त्रिशंकु विधानसभा की स्थिति में राज्यपाल द्वारा यह निर्णय लेना कि सरकार बनाने के लिए पहले किस दल के नेता को आमंत्रित किया जाए, अक्सर अनुच्छेद 163 के तहत राज्यपाल के विवेकाधिकार का प्रयोग माना जाता है।",
+      "ta": "தொங்கு சட்டமன்ற நிலையில், அரசு அமைக்க முதலில் யாரை அழைப்பது என்று ஆளுநர் முடிவு செய்வது பெரும்பாலும் அனுச்சேதம் 163-இன் கீழ் ஆளுநரின் விருப்புரிமை பயன்பாடாக கருதப்படுகிறது."
+    },
+    "quiz": {
+      "question": {
+        "en": "Under Article 163, when the Governor acts on his own discretion (where the Constitution allows it), is he bound by the advice of the Council of Ministers?",
+        "hi": "अनुच्छेद 163 के तहत, जब राज्यपाल अपने विवेक से कार्य करते हैं, क्या वे मंत्रिपरिषद की सलाह से बाध्य होते हैं?",
+        "ta": "அனுச்சேதம் 163-இன் கீழ், ஆளுநர் தனது விருப்புரிமையில் செயல்படும்போது, அவர் அமைச்சரவையின் ஆலோசனையால் கட்டுப்படுகிறாரா?"
+      },
+      "options": {
+        "en": [
+          "Yes, always",
+          "No — for matters the Constitution specifically requires him to exercise in his discretion, he is not bound by ministerial advice",
+          "Only on financial matters",
+          "Only during President's Rule"
+        ],
+        "hi": [
+          "हाँ, हमेशा",
+          "नहीं - उन मामलों के लिए जिन्हें संविधान विशेष रूप से उनके विवेक से करने को कहता है, वे मंत्रिपरिषद की सलाह से बाध्य नहीं होते",
+          "केवल वित्तीय मामलों पर",
+          "केवल राष्ट्रपति शासन के दौरान"
+        ],
+        "ta": [
+          "ஆம், எப்போதும்",
+          "இல்லை - அரசியலமைப்பு குறிப்பாக விருப்புரிமையில் செயல்பட வேண்டும் என கூறும் விஷயங்களுக்கு, அவர் அமைச்சர் ஆலோசனையால் கட்டுப்பட மாட்டார்",
+          "நிதி விஷயங்களில் மட்டும்",
+          "குடியரசுத் தலைவர் ஆட்சியின் போது மட்டும்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 163(1) carves out an exception for functions the Governor is required 'by or under this Constitution' to exercise in his discretion, where he need not act on the Council of Ministers' advice.",
+        "hi": "अनुच्छेद 163(1) उन कार्यों के लिए अपवाद बनाता है जिन्हें संविधान द्वारा राज्यपाल को 'अपने विवेक से' करना आवश्यक है, जहाँ उन्हें मंत्रिपरिषद की सलाह पर कार्य करने की आवश्यकता नहीं है।",
+        "ta": "அனுச்சேதம் 163(1), அரசியலமைப்பு ஆளுநரை 'தனது விருப்புரிமையில்' செயல்பட வேண்டும் என கோரும் செயல்பாடுகளுக்கு விதிவிலக்கு அளிக்கிறது, அங்கு அவர் அமைச்சரவையின் ஆலோசனையின்படி செயல்பட வேண்டிய அவசியமில்லை."
+      }
+    }
+  },
+  {
+    "id": "art_164",
+    "number": "164",
+    "part": "Part VI",
+    "partTitle": "The States",
+    "category": "States",
+    "title": "Other provisions as to Ministers (State)",
+    "officialText": {
+      "en": "164. Other provisions as to Ministers.—(1) The Chief Minister shall be appointed by the Governor and the other Ministers shall be appointed by the Governor on the advice of the Chief Minister, and the Ministers shall hold office during the pleasure of the Governor:\nProvided that in the States of Chhattisgarh, Jharkhand, Madhya Pradesh and Odisha, there shall be a Minister in charge of tribal welfare who may in addition be in charge of the welfare of the Scheduled Castes and backward classes or any other work.\n(1A) The total number of Ministers, including the Chief Minister, in the Council of Ministers in a State shall not exceed fifteen per cent. of the total number of members of the Legislative Assembly of that State:\nProvided that the number of Ministers, including the Chief Minister in a State, shall not be less than twelve.\n(1B) A member of either House of the Legislature of a State belonging to any political party who is disqualified for being a member of that House under paragraph 2 of the Tenth Schedule shall also be disqualified to be appointed as a Minister under clause (1) for duration of the period commencing from the date of his disqualification till the date on which the term of his office as such member would expire or where he contests any election to the Legislature of a State before the expiry of such period, till the date on which he is declared elected, whichever is earlier.\n(2) The Council of Ministers shall be collectively responsible to the Legislative Assembly of the State.\n(3) Before a Minister enters upon his office, the Governor shall administer to him the oaths of office and of secrecy according to the forms set out for the purpose in the Third Schedule.\n(4) A Minister who for any period of six consecutive months is not a member of the Legislature of the State shall at the expiration of that period cease to be a Minister.\n(5) The salaries and allowances of Ministers shall be such as the Legislature of the State may from time to time by law determine and, until the Legislature of the State so determines, shall be as specified in the Second Schedule.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 164 lays down state-level rules mirroring Article 75: the Governor appoints the Chief Minister and other ministers on the CM's advice; the total Council of Ministers (including the CM) cannot exceed 15% of the state Assembly's strength, but can never be fewer than 12 ministers (91st Amendment, 2003); and four states — Chhattisgarh, Jharkhand, Madhya Pradesh and Odisha — must specifically have a Minister in charge of tribal welfare.",
+      "hi": "अनुच्छेद 164 राज्य स्तर पर अनुच्छेद 75 जैसे नियम देता है: राज्यपाल मुख्यमंत्री की नियुक्ति करते हैं और अन्य मंत्रियों की नियुक्ति मुख्यमंत्री की सलाह पर होती है; कुल मंत्रिपरिषद (मुख्यमंत्री सहित) राज्य विधानसभा की सदस्य संख्या के 15% से अधिक नहीं हो सकती, लेकिन कभी भी 12 मंत्रियों से कम नहीं हो सकती (91वाँ संशोधन, 2003); और चार राज्यों - छत्तीसगढ़, झारखंड, मध्य प्रदेश और ओडिशा - में विशेष रूप से जनजातीय कल्याण का प्रभारी मंत्री होना आवश्यक है।",
+      "ta": "அனுச்சேதம் 164, அனுச்சேதம் 75-ஐ பிரதிபலிக்கும் மாநில மட்ட விதிகளை வகுக்கிறது: ஆளுநர் முதலமைச்சரை நியமிக்கிறார், மற்ற அமைச்சர்கள் முதலமைச்சரின் ஆலோசனையின் பேரில் நியமிக்கப்படுகின்றனர்; மொத்த அமைச்சரவை (முதலமைச்சர் உட்பட) மாநில சட்டமன்றத்தின் உறுப்பினர் எண்ணிக்கையில் 15%-ஐ தாண்டக்கூடாது, ஆனால் 12 அமைச்சர்களுக்கு குறையவும் கூடாது; மேலும் நான்கு மாநிலங்கள் - சத்தீஸ்கர், ஜார்க்கண்ட், மத்தியப் பிரதேசம் மற்றும் ஒடிசா - பழங்குடியினர் நலன் பொறுப்பாளர் அமைச்சரை கட்டாயம் கொண்டிருக்க வேண்டும்."
+    },
+    "example": {
+      "en": "In a small state like Goa or Sikkim, where 15% of the Assembly's strength would be fewer than 12 people, the Article 164(1A) proviso guarantees a minimum of 12 ministers (including the CM) so the government can function effectively — a rule that has occasionally sparked disputes when governments tried to run with fewer ministers.",
+      "hi": "गोवा या सिक्किम जैसे छोटे राज्य में, जहाँ विधानसभा की सदस्य संख्या का 15% 12 से कम होगा, अनुच्छेद 164(1A) का परंतुक कम से कम 12 मंत्रियों (मुख्यमंत्री सहित) की गारंटी देता है ताकि सरकार प्रभावी ढंग से कार्य कर सके।",
+      "ta": "கோவா அல்லது சிக்கிம் போன்ற சிறிய மாநிலத்தில், சட்டமன்ற உறுப்பினர் எண்ணிக்கையில் 15% 12-ஐ விட குறைவாக இருக்கும் இடத்தில், அனுச்சேதம் 164(1A)-இன் நிபந்தனை குறைந்தது 12 அமைச்சர்களை (முதலமைச்சர் உட்பட) உறுதி செய்கிறது."
+    },
+    "quiz": {
+      "question": {
+        "en": "What is the minimum number of Ministers (including the Chief Minister) that a State's Council of Ministers must have, as per Article 164(1A)?",
+        "hi": "अनुच्छेद 164(1A) के अनुसार, किसी राज्य की मंत्रिपरिषद (मुख्यमंत्री सहित) में न्यूनतम कितने मंत्री होने चाहिए?",
+        "ta": "அனுச்சேதம் 164(1A)-இன் படி, ஒரு மாநிலத்தின் அமைச்சரவையில் (முதலமைச்சர் உட்பட) குறைந்தபட்சம் எத்தனை அமைச்சர்கள் இருக்க வேண்டும்?"
+      },
+      "options": {
+        "en": [
+          "No minimum is fixed",
+          "Six",
+          "Twelve",
+          "Fifteen"
+        ],
+        "hi": [
+          "कोई न्यूनतम तय नहीं है",
+          "छह",
+          "बारह",
+          "पंद्रह"
+        ],
+        "ta": [
+          "குறைந்தபட்ச எண்ணிக்கை நிர்ணயிக்கப்படவில்லை",
+          "ஆறு",
+          "பன்னிரண்டு",
+          "பதினைந்து"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "en": "The proviso to Article 164(1A), added by the 91st Amendment (2003), guarantees that the number of Ministers in a State, including the Chief Minister, shall not be less than twelve.",
+        "hi": "91वें संशोधन (2003) द्वारा जोड़े गए अनुच्छेद 164(1A) के परंतुक के अनुसार किसी राज्य में मंत्रियों की संख्या, मुख्यमंत्री सहित, 12 से कम नहीं होगी।",
+        "ta": "91-வது திருத்தத்தால் (2003) சேர்க்கப்பட்ட அனுச்சேதம் 164(1A)-இன் நிபந்தனையின் படி, ஒரு மாநிலத்தில் முதலமைச்சர் உட்பட அமைச்சர்களின் எண்ணிக்கை 12-க்கு குறையக்கூடாது."
+      }
+    }
+  },
+  {
+    "id": "art_200",
+    "number": "200",
+    "part": "Part VI",
+    "partTitle": "The States",
+    "category": "States",
+    "title": "Assent to Bills (State Legislature)",
+    "officialText": {
+      "en": "200. Assent to Bills.—When a Bill has been passed by the Legislative Assembly of a State or, in the case of a State having a Legislative Council, has been passed by both Houses of the Legislature of the State, it shall be presented to the Governor and the Governor shall declare either that he assents to the Bill or that he withholds assent therefrom or that he reserves the Bill for the consideration of the President:\nProvided that the Governor may, as soon as possible after the presentation to him of the Bill for assent, return the Bill if it is not a Money Bill together with a message requesting that the House or Houses will reconsider the Bill or any specified provisions thereof and, in particular, will consider the desirability of introducing any such amendments as he may recommend in his message and, when a Bill is so returned, the House or Houses shall reconsider the Bill accordingly, and if the Bill is passed again by the House or Houses with or without amendment and presented to the Governor for assent, the Governor shall not withhold assent therefrom:\nProvided further that the Governor shall not assent to, but shall reserve for the consideration of the President, any Bill which in the opinion of the Governor would, if it became law, so derogate from the powers of the High Court as to endanger the position which that Court is by this Constitution designed to fill.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 200 is the state-level equivalent of Article 111: once a State Legislature passes a bill, the Governor can assent to it, withhold assent, or reserve it for the President's consideration. The Governor may also return a non-Money Bill once for reconsideration, but must assent if it's passed again; and the Governor must reserve any bill that would endanger the position of the High Court.",
+      "hi": "अनुच्छेद 200, अनुच्छेद 111 का राज्य-स्तरीय समकक्ष है: एक बार जब राज्य विधानमंडल कोई विधेयक पारित कर देता है, तो राज्यपाल उस पर सहमति दे सकते हैं, सहमति रोक सकते हैं, या उसे राष्ट्रपति के विचारार्थ आरक्षित रख सकते हैं। राज्यपाल किसी गैर-धन विधेयक को एक बार पुनर्विचार के लिए भी वापस भेज सकते हैं, पर दोबारा पारित होने पर उन्हें सहमति देनी होगी; और यदि कोई विधेयक उच्च न्यायालय की स्थिति को खतरे में डालता हो, तो राज्यपाल को उसे अवश्य आरक्षित रखना होगा।",
+      "ta": "அனுச்சேதம் 200, அனுச்சேதம் 111-இன் மாநில மட்ட இணையானது: மாநில சட்டமன்றம் ஒரு மசோதாவை நிறைவேற்றியவுடன், ஆளுநர் அதற்கு ஒப்புதல் தரலாம், ஒப்புதலை நிறுத்தி வைக்கலாம், அல்லது குடியரசுத் தலைவரின் பரிசீலனைக்காக ஒதுக்கி வைக்கலாம். நிதி மசோதா அல்லாதவற்றை ஆளுநர் ஒருமுறை மறுபரிசீலனைக்காக திருப்பி அனுப்பலாம், ஆனால் மீண்டும் நிறைவேற்றப்பட்டால் ஒப்புதல் தர வேண்டும்; உயர் நீதிமன்றத்தின் நிலையை ஆபத்தில் ஆழ்த்தும் எந்த மசோதாவையும் ஆளுநர் கட்டாயம் ஒதுக்கி வைக்க வேண்டும்."
+    },
+    "example": {
+      "en": "A State bill touching on a subject where the Centre has concerns — or one that could affect the High Court's powers — is often reserved by the Governor for the President's consideration under Article 200, moving the final decision to the Union level.",
+      "hi": "किसी ऐसे राज्य विधेयक को, जो किसी ऐसे विषय से जुड़ा हो जिस पर केंद्र को चिंता हो - या जो उच्च न्यायालय की शक्तियों को प्रभावित कर सकता हो - राज्यपाल प्रायः अनुच्छेद 200 के तहत राष्ट्रपति के विचारार्थ आरक्षित रख देते हैं, जिससे अंतिम निर्णय संघ स्तर पर चला जाता है।",
+      "ta": "மத்திய அரசுக்கு கவலையளிக்கும் ஒரு விஷயத்தை தொடும் மாநில மசோதா - அல்லது உயர் நீதிமன்றத்தின் அதிகாரங்களை பாதிக்கக்கூடிய ஒன்று - பெரும்பாலும் ஆளுநரால் அனுச்சேதம் 200-இன் கீழ் குடியரசுத் தலைவரின் பரிசீலனைக்காக ஒதுக்கி வைக்கப்படுகிறது."
+    },
+    "quiz": {
+      "question": {
+        "en": "Under Article 200, in what situation MUST a Governor reserve a bill for the President's consideration, rather than deciding on it personally?",
+        "hi": "अनुच्छेद 200 के तहत, किस स्थिति में राज्यपाल को किसी विधेयक को स्वयं निर्णय लेने के बजाय राष्ट्रपति के विचारार्थ अवश्य आरक्षित रखना होगा?",
+        "ta": "அனுச்சேதம் 200-இன் கீழ், ஆளுநர் ஒரு மசோதாவை தானாக முடிவு செய்யாமல் குடியரசுத் தலைவரின் பரிசீலனைக்காக கட்டாயம் ஒதுக்கி வைக்க வேண்டிய சூழ்நிலை எது?"
+      },
+      "options": {
+        "en": [
+          "Whenever the bill involves any tax",
+          "Whenever the bill, in the Governor's opinion, would so derogate from the High Court's powers as to endanger its constitutional position",
+          "Whenever the opposition requests it",
+          "Whenever the bill is more than 50 pages long"
+        ],
+        "hi": [
+          "जब भी विधेयक किसी कर से संबंधित हो",
+          "जब विधेयक, राज्यपाल की राय में, उच्च न्यायालय की शक्तियों को इस हद तक कम करता हो कि उसकी संवैधानिक स्थिति खतरे में पड़ जाए",
+          "जब भी विपक्ष अनुरोध करे",
+          "जब भी विधेयक 50 पृष्ठों से अधिक लंबा हो"
+        ],
+        "ta": [
+          "மசோதா எந்த வரியையும் உள்ளடக்கியிருந்தால்",
+          "மசோதா, ஆளுநரின் கருத்துப்படி, உயர் நீதிமன்றத்தின் அரசியலமைப்பு நிலையை ஆபத்தில் ஆழ்த்தும் அளவிற்கு அதன் அதிகாரங்களை குறைக்கும் என்றால்",
+          "எதிர்க்கட்சி கோரினால்",
+          "மசோதா 50 பக்கங்களுக்கு மேல் இருந்தால்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "The second proviso to Article 200 makes it mandatory for the Governor to reserve for the President's consideration any bill that would, in his opinion, derogate from the High Court's powers in a way that endangers its constitutional position.",
+        "hi": "अनुच्छेद 200 का दूसरा परंतुक राज्यपाल के लिए यह अनिवार्य बनाता है कि वे किसी भी ऐसे विधेयक को राष्ट्रपति के विचारार्थ आरक्षित रखें जो उनकी राय में उच्च न्यायालय की शक्तियों को उसकी संवैधानिक स्थिति खतरे में डालने की हद तक कम करता हो।",
+        "ta": "அனுச்சேதம் 200-இன் இரண்டாவது நிபந்தனை, உயர் நீதிமன்றத்தின் அரசியலமைப்பு நிலையை ஆபத்தில் ஆழ்த்தும் அளவிற்கு அதன் அதிகாரங்களை குறைக்கும் என ஆளுநர் கருதும் எந்த மசோதாவையும் குடியரசுத் தலைவரின் பரிசீலனைக்காக ஒதுக்கி வைப்பதை கட்டாயமாக்குகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_213",
+    "number": "213",
+    "part": "Part VI",
+    "partTitle": "The States",
+    "category": "States",
+    "title": "Power of Governor to promulgate Ordinances",
+    "officialText": {
+      "en": "213. Power of Governor to promulgate Ordinances during recess of Legislature.—(1) If at any time, except when the Legislative Assembly of a State is in session, or where there is a Legislative Council in a State, except when both Houses of the Legislature are in session, the Governor is satisfied that circumstances exist which render it necessary for him to take immediate action, he may promulgate such Ordinances as the circumstances appear to him to require:\nProvided that the Governor shall not, without instructions from the President, promulgate any such Ordinance if—\n(a) a Bill containing the same provisions would under this Constitution have required the previous sanction of the President for the introduction thereof into the Legislature; or\n(b) he would have deemed it necessary to reserve a Bill containing the same provisions for the consideration of the President; or\n(c) an Act of the Legislature of the State containing the same provisions would under this Constitution have been invalid unless, having been reserved for the consideration of the President, it had received the assent of the President.\n(2) An Ordinance promulgated under this article shall have the same force and effect as an Act of the Legislature of the State assented to by the Governor, but every such Ordinance—\n(a) shall be laid before the Legislative Assembly of the State, or where there is a Legislative Council in the State, before both the Houses, and shall cease to operate at the expiration of six weeks from the reassembly of the Legislature, or if before the expiration of that period a resolution disapproving it is passed by the Legislative Assembly and agreed to by the Legislative Council, if any, upon the passing of the resolution or, as the case may be, on the resolution being agreed to by the Council; and\n(b) may be withdrawn at any time by the Governor.\nExplanation.—Where the Houses of the Legislature of a State having a Legislative Council are summoned to reassemble on different dates, the period of six weeks shall be reckoned from the later of those dates for the purposes of this clause.\n(3) If and so far as an Ordinance under this article makes any provision which would not be valid if enacted in an Act of the Legislature of the State assented to by the Governor, it shall be void:\nProvided that, for the purposes of the provisions of this Constitution relating to the effect of an Act of the Legislature of a State which is repugnant to an Act of Parliament or an existing law with respect to a matter enumerated in the Concurrent List, an Ordinance promulgated under this article in pursuance of instructions from the President shall be deemed to be an Act of the Legislature of the State which has been reserved for the consideration of the President and assented to by him.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 213 gives State Governors a power parallel to the President's Article 123 power — issuing Ordinances when the state legislature is not in session and urgent action is needed. However, the Governor cannot promulgate certain kinds of Ordinances without the President's prior instructions — for instance, if the same provisions in a bill would have needed the President's sanction or reservation.",
+      "hi": "अनुच्छेद 213 राज्यपालों को राष्ट्रपति की अनुच्छेद 123 शक्ति के समानांतर शक्ति देता है - जब राज्य विधानमंडल सत्र में न हो और तत्काल कार्रवाई आवश्यक हो, तब अध्यादेश जारी करना। हालाँकि, राज्यपाल कुछ प्रकार के अध्यादेश राष्ट्रपति के पूर्व निर्देश के बिना जारी नहीं कर सकते - जैसे यदि किसी विधेयक में वही प्रावधान होने पर राष्ट्रपति की स्वीकृति या आरक्षण आवश्यक होता।",
+      "ta": "அனுச்சேதம் 213, மாநில சட்டமன்றம் கூடாத நேரத்தில் அவசர நடவடிக்கை தேவைப்படும்போது அவசரச் சட்டங்களை பிறப்பிக்க குடியரசுத் தலைவரின் அனுச்சேதம் 123 அதிகாரத்திற்கு இணையான அதிகாரத்தை மாநில ஆளுநர்களுக்கு தருகிறது. இருப்பினும், சில வகையான அவசரச் சட்டங்களை ஆளுநர் குடியரசுத் தலைவரின் முன் அறிவுறுத்தல் இல்லாமல் பிறப்பிக்க முடியாது."
+    },
+    "example": {
+      "en": "A State government facing an urgent problem during a legislative recess — such as a sudden public health or law-and-order issue — may have the Governor issue an Ordinance under Article 213, which must later be placed before the Assembly and replaced by a regular Act, or it lapses after six weeks of reassembly.",
+      "hi": "विधानमंडल के अवकाश के दौरान किसी तत्काल समस्या का सामना कर रही राज्य सरकार - जैसे अचानक कोई सार्वजनिक स्वास्थ्य या कानून-व्यवस्था का मुद्दा - राज्यपाल से अनुच्छेद 213 के तहत अध्यादेश जारी करवा सकती है, जिसे बाद में विधानसभा के समक्ष रखना होगा।",
+      "ta": "சட்டமன்ற விடுமுறையின் போது அவசர பிரச்சினையை எதிர்கொள்ளும் மாநில அரசு - எ.கா., திடீர் பொது சுகாதாரம் அல்லது சட்டம் ஒழுங்கு பிரச்சினை - ஆளுநரை அனுச்சேதம் 213-இன் கீழ் அவசரச் சட்டம் பிறப்பிக்க வைக்கலாம்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Under Article 213, when MUST a Governor obtain the President's instructions before promulgating an Ordinance?",
+        "hi": "अनुच्छेद 213 के तहत, राज्यपाल को अध्यादेश जारी करने से पहले राष्ट्रपति के निर्देश कब अवश्य लेने चाहिए?",
+        "ta": "அனுச்சேதம் 213-இன் கீழ், அவசரச் சட்டத்தை பிறப்பிக்கும் முன் ஆளுநர் எப்போது கட்டாயம் குடியரசுத் தலைவரின் அறிவுறுத்தலைப் பெற வேண்டும்?"
+      },
+      "options": {
+        "en": [
+          "Never, Governors have unrestricted ordinance power",
+          "When the same provisions, if introduced as a bill, would have required the President's previous sanction or reservation for his consideration",
+          "Only during a financial emergency",
+          "Only if the Chief Minister objects"
+        ],
+        "hi": [
+          "कभी नहीं, राज्यपालों के पास असीमित अध्यादेश शक्ति है",
+          "जब वही प्रावधान, यदि विधेयक के रूप में पेश किए जाते, तो राष्ट्रपति की पूर्व स्वीकृति या विचारार्थ आरक्षण की आवश्यकता होती",
+          "केवल वित्तीय आपातकाल के दौरान",
+          "केवल यदि मुख्यमंत्री आपत्ति करें"
+        ],
+        "ta": [
+          "ஒருபோதும் இல்லை, ஆளுநர்களுக்கு வரம்பற்ற அவசரச் சட்ட அதிகாரம் உண்டு",
+          "அதே விதிகள் மசோதாவாக அறிமுகப்படுத்தப்பட்டிருந்தால் குடியரசுத் தலைவரின் முன் ஒப்புதல் அல்லது அவரது பரிசீலனைக்காக ஒதுக்கீடு தேவைப்பட்டிருக்கும் என்றால்",
+          "நிதி அவசரகாலத்தின் போது மட்டும்",
+          "முதலமைச்சர் எதிர்த்தால் மட்டும்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "The proviso to Article 213(1) requires the Governor to get the President's instructions before promulgating an Ordinance in cases where an equivalent bill would have needed the President's prior sanction, or would have had to be reserved for his consideration.",
+        "hi": "अनुच्छेद 213(1) का परंतुक राज्यपाल के लिए यह आवश्यक बनाता है कि वे उन मामलों में राष्ट्रपति के निर्देश लें जहाँ समकक्ष विधेयक के लिए राष्ट्रपति की पूर्व स्वीकृति चाहिए होती।",
+        "ta": "அனுச்சேதம் 213(1)-இன் நிபந்தனை, சமமான மசோதாவிற்கு குடியரசுத் தலைவரின் முன் ஒப்புதல் தேவைப்பட்டிருக்கும் அல்லது அவரது பரிசீலனைக்காக ஒதுக்கப்பட்டிருக்க வேண்டிய சந்தர்ப்பங்களில், அவசரச் சட்டத்தை பிறப்பிக்கும் முன் ஆளுநர் குடியரசுத் தலைவரின் அறிவுறுத்தலைப் பெற வேண்டியதை கட்டாயமாக்குகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_226",
+    "number": "226",
+    "part": "Part VI",
+    "partTitle": "The States",
+    "category": "Judiciary",
+    "title": "Power of High Courts to issue certain writs",
+    "officialText": {
+      "en": "226. Power of High Courts to issue certain writs.—(1) Notwithstanding anything in article 32, every High Court shall have power, throughout the territories in relation to which it exercises jurisdiction, to issue to any person or authority, including in appropriate cases, any Government, within those territories directions, orders or writs, including writs in the nature of habeas corpus, mandamus, prohibition, quo warranto and certiorari, or any of them, for the enforcement of any of the rights conferred by Part III and for any other purpose.\n(2) The power conferred by clause (1) to issue directions, orders or writs to any Government, authority or person may also be exercised by any High Court exercising jurisdiction in relation to the territories within which the cause of action, wholly or in part, arises for the exercise of such power, notwithstanding that the seat of such Government or authority or the residence of such person is not within those territories.\n(3) Where any party against whom an interim order, whether by way of injunction or stay or in any other manner, is made on, or in any proceedings relating to, a petition under clause (1), without—\n(a) furnishing to such party copies of such petition and all documents in support of the plea for such interim order; and\n(b) giving such party an opportunity of being heard,\nmakes an application to the High Court for the vacation of such order and furnishes a copy of such application to the party in whose favour such order has been made or the counsel of such party, the High Court shall dispose of the application within a period of two weeks from the date on which it is received or from the date on which the copy of such application is so furnished, whichever is later, or where the High Court is closed on the last day of that period, before the expiry of the next day afterwards on which the High Court is open; and if the application is not so disposed of, the interim order shall, on the expiry of that period, or, as the case may be, the expiry of the said next day, stand vacated.\n(4) The power conferred on a High Court by this article shall not be in derogation of the power conferred on the Supreme Court by clause (2) of article 32.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code (indiacode.nic.in) / Legislative Department, Ministry of Law and Justice – Constitution of India, as on 1st May 2026 (incorporating amendments up to the Constitution (One Hundred and Sixth Amendment) Act, 2023).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 226 gives every High Court wide power to issue writs (habeas corpus, mandamus, prohibition, quo warranto, certiorari) — not just for enforcing Fundamental Rights, but 'for any other purpose' too, making High Courts' writ jurisdiction even broader than the Supreme Court's under Article 32. It also sets a strict two-week deadline for deciding applications to vacate ex-parte interim orders, so interim relief cannot be left hanging indefinitely.",
+      "hi": "अनुच्छेद 226 हर उच्च न्यायालय को रिट (बंदी प्रत्यक्षीकरण, परमादेश, प्रतिषेध, अधिकार-पृच्छा, उत्प्रेषण) जारी करने की व्यापक शक्ति देता है - न केवल मौलिक अधिकारों को लागू करने के लिए, बल्कि 'किसी अन्य उद्देश्य' के लिए भी, जिससे उच्च न्यायालयों का रिट क्षेत्राधिकार अनुच्छेद 32 के तहत सर्वोच्च न्यायालय से भी व्यापक हो जाता है। यह एकपक्षीय अंतरिम आदेशों को रद्द करने के आवेदनों पर निर्णय के लिए दो सप्ताह की सख्त समय सीमा भी तय करता है।",
+      "ta": "அனுச்சேதம் 226, ஒவ்வொரு உயர் நீதிமன்றத்திற்கும் ரிட்டுகளை (ஹேபியஸ் கார்பஸ், மாண்டமஸ், ப்ரொஹிபிஷன், குவோ வாரண்டோ, சர்டியோரரி) பிறப்பிக்க விரிவான அதிகாரத்தை தருகிறது - அடிப்படை உரிமைகளை நடைமுறைப்படுத்த மட்டுமல்ல, 'வேறு எந்த நோக்கத்திற்காகவும்', இதனால் உயர் நீதிமன்றங்களின் ரிட் அதிகார வரம்பு அனுச்சேதம் 32-இன் கீழ் உள்ள உச்ச நீதிமன்றத்தை விடவும் பரந்ததாகிறது. இது ஒருதலைப்பட்ச இடைக்கால உத்தரவுகளை ரத்து செய்யும் விண்ணப்பங்களுக்கு முடிவெடுக்க கண்டிப்பான இரண்டு வார காலவரம்பையும் நிர்ணயிக்கிறது."
+    },
+    "example": {
+      "en": "When someone is illegally detained, a writ of habeas corpus can be filed directly in the relevant High Court under Article 226, asking the court to direct the authorities to produce the person and justify the detention — a route widely used independent of whether a Fundamental Right is directly engaged.",
+      "hi": "जब किसी व्यक्ति को अवैध रूप से हिरासत में लिया जाता है, तो संबंधित उच्च न्यायालय में अनुच्छेद 226 के तहत सीधे बंदी प्रत्यक्षीकरण रिट दाखिल की जा सकती है, जिसमें अदालत से अधिकारियों को व्यक्ति को प्रस्तुत करने और हिरासत को उचित ठहराने का निर्देश देने को कहा जाता है।",
+      "ta": "ஒருவர் சட்டவிரோதமாக காவலில் வைக்கப்பட்டால், சம்பந்தப்பட்ட உயர் நீதிமன்றத்தில் அனுச்சேதம் 226-இன் கீழ் நேரடியாக ஹேபியஸ் கார்பஸ் ரிட் தாக்கல் செய்யலாம், அதிகாரிகள் அந்த நபரை முன்வைத்து காவலுக்கான காரணத்தை நியாயப்படுத்த நீதிமன்றம் உத்தரவிட வேண்டும் என்று கோரலாம்."
+    },
+    "quiz": {
+      "question": {
+        "en": "How is a High Court's writ jurisdiction under Article 226 broader than the Supreme Court's under Article 32?",
+        "hi": "अनुच्छेद 226 के तहत उच्च न्यायालय का रिट क्षेत्राधिकार अनुच्छेद 32 के तहत सर्वोच्च न्यायालय से किस प्रकार व्यापक है?",
+        "ta": "அனுச்சேதம் 226-இன் கீழ் உயர் நீதிமன்றத்தின் ரிட் அதிகார வரம்பு அனுச்சேதம் 32-இன் கீழ் உச்ச நீதிமன்றத்தை விட எவ்வாறு பரந்தது?"
+      },
+      "options": {
+        "en": [
+          "High Courts can issue writs against private individuals only",
+          "High Courts can issue writs 'for any other purpose' too, not just for enforcing Fundamental Rights",
+          "High Courts can overrule Supreme Court judgments",
+          "High Courts have no territorial limits"
+        ],
+        "hi": [
+          "उच्च न्यायालय केवल निजी व्यक्तियों के विरुद्ध रिट जारी कर सकते हैं",
+          "उच्च न्यायालय केवल मौलिक अधिकारों को लागू करने के लिए ही नहीं, बल्कि 'किसी अन्य उद्देश्य' के लिए भी रिट जारी कर सकते हैं",
+          "उच्च न्यायालय सर्वोच्च न्यायालय के निर्णयों को पलट सकते हैं",
+          "उच्च न्यायालयों की कोई क्षेत्रीय सीमा नहीं है"
+        ],
+        "ta": [
+          "உயர் நீதிமன்றங்கள் தனிநபர்களுக்கு எதிராக மட்டுமே ரிட் பிறப்பிக்க முடியும்",
+          "அடிப்படை உரிமைகளை நடைமுறைப்படுத்த மட்டுமல்லாமல் 'வேறு எந்த நோக்கத்திற்காகவும்' உயர் நீதிமன்றங்கள் ரிட் பிறப்பிக்க முடியும்",
+          "உயர் நீதிமன்றங்கள் உச்ச நீதிமன்ற தீர்ப்புகளை ரத்து செய்யலாம்",
+          "உயர் நீதிமன்றங்களுக்கு பிராந்திய வரம்பு இல்லை"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 226(1) allows High Courts to issue writs for the enforcement of Fundamental Rights 'and for any other purpose', while Article 32's Supreme Court writ power is tied specifically to enforcement of Fundamental Rights.",
+        "hi": "अनुच्छेद 226(1) उच्च न्यायालयों को मौलिक अधिकारों को लागू करने 'और किसी अन्य उद्देश्य' के लिए भी रिट जारी करने की अनुमति देता है, जबकि अनुच्छेद 32 के तहत सर्वोच्च न्यायालय की रिट शक्ति विशेष रूप से मौलिक अधिकारों के प्रवर्तन से जुड़ी है।",
+        "ta": "அனுச்சேதம் 226(1), அடிப்படை உரிமைகளை நடைமுறைப்படுத்த 'மற்றும் வேறு எந்த நோக்கத்திற்காகவும்' ரிட் பிறப்பிக்க உயர் நீதிமன்றங்களை அனுமதிக்கிறது, அனுச்சேதம் 32-இன் கீழ் உச்ச நீதிமன்றத்தின் ரிட் அதிகாரமோ குறிப்பாக அடிப்படை உரிமைகளின் நடைமுறைப்படுத்தலுடன் மட்டுமே இணைக்கப்பட்டுள்ளது."
+      }
+    }
+  }
+]

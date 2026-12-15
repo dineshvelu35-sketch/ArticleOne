@@ -1,0 +1,1850 @@
+[
+  {
+    "id": "preamble",
+    "number": "Preamble",
+    "part": "Preamble",
+    "partTitle": "",
+    "category": "Preamble",
+    "title": "Preamble",
+    "officialText": {
+      "en": "WE, THE PEOPLE OF INDIA, having solemnly resolved to constitute India into a SOVEREIGN SOCIALIST SECULAR DEMOCRATIC REPUBLIC and to secure to all its citizens: JUSTICE, social, economic and political; LIBERTY of thought, expression, belief, faith and worship; EQUALITY of status and of opportunity; and to promote among them all FRATERNITY assuring the dignity of the individual and the unity and integrity of the Nation; IN OUR CONSTITUENT ASSEMBLY this twenty-sixth day of November, 1949, do HEREBY ADOPT, ENACT AND GIVE TO OURSELVES THIS CONSTITUTION.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "The Preamble is the introduction to the Constitution. It declares that India is a Sovereign, Socialist, Secular, Democratic Republic, and lists the goals it promises every citizen: justice, liberty, equality and fraternity. It reflects the values that guided the Constitution's framers and courts use it to understand the Constitution's spirit.",
+      "hi": "उद्देशिका संविधान का परिचय है। यह घोषित करती है कि भारत एक प्रभुत्व-संपन्न समाजवादी पंथनिरपेक्ष लोकतांत्रिक गणराज्य है, और हर नागरिक के लिए न्याय, स्वतंत्रता, समता और बंधुत्व का लक्ष्य रखती है। यह संविधान निर्माताओं के मूल्यों को दर्शाती है, और अदालतें संविधान की भावना समझने के लिए इसका प्रयोग करती हैं।",
+      "ta": "முகவுரை அரசியலமைப்பின் அறிமுகமாகும். இந்தியாவை இறையாண்மை கொண்ட சமதர்ம மதச்சார்பற்ற ஜனநாயகக் குடியரசு என்று இது அறிவிக்கிறது, மேலும் ஒவ்வொரு குடிமகனுக்கும் நீதி, சுதந்திரம், சமத்துவம், சகோதரத்துவம் ஆகியவற்றை உறுதி செய்கிறது. இது அரசியலமைப்பை உருவாக்கியவர்களின் மதிப்பீடுகளை பிரதிபலிக்கிறது, நீதிமன்றங்கள் அரசியலமைப்பின் உணர்வை புரிந்துகொள்ள இதைப் பயன்படுத்துகின்றன."
+    },
+    "example": {
+      "en": "When courts decide a hard case about equal treatment regardless of religion or background, they often look back to the Preamble's ideals of justice and equality to guide their reasoning.",
+      "hi": "जब अदालतें धर्म या पृष्ठभूमि की परवाह किए बिना समान व्यवहार से जुड़े किसी कठिन मामले पर निर्णय लेती हैं, तो वे अक्सर अपने तर्क का मार्गदर्शन करने के लिए उद्देशिका के न्याय और समानता के आदर्शों की ओर देखती हैं।",
+      "ta": "மதம் அல்லது பின்னணியைப் பொருட்படுத்தாமல் சமமான நடத்தை தொடர்பான கடினமான வழக்கில் நீதிமன்றங்கள் தீர்ப்பளிக்கும்போது, அவை பெரும்பாலும் தங்கள் பகுத்தறிவிற்கு வழிகாட்ட முகவுரையின் நீதி மற்றும் சமத்துவம் என்ற இலட்சியங்களை நோக்குகின்றன."
+    },
+    "quiz": {
+      "question": {
+        "en": "Which word was added to the Preamble by the 42nd Amendment (1976), along with 'Socialist' and 'integrity'?",
+        "hi": "1976 के 42वें संशोधन द्वारा 'समाजवादी' और 'अखंडता' के साथ उद्देशिका में कौन सा शब्द जोड़ा गया था?",
+        "ta": "1976ஆம் ஆண்டின் 42வது திருத்தத்தின் மூலம் 'சமதர்மம்' மற்றும் 'ஒருமைப்பாடு' உடன் முகவுரையில் சேர்க்கப்பட்ட சொல் எது?"
+      },
+      "options": {
+        "en": [
+          "Secular",
+          "Federal",
+          "Republic",
+          "Parliamentary"
+        ],
+        "hi": [
+          "पंथनिरपेक्ष",
+          "संघीय",
+          "गणराज्य",
+          "संसदीय"
+        ],
+        "ta": [
+          "மதச்சார்பின்மை",
+          "கூட்டாட்சி",
+          "குடியரசு",
+          "பாராளுமன்றம்"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The Constitution (42nd Amendment) Act, 1976 inserted 'Socialist', 'Secular' and 'integrity' (of the Nation) into the Preamble; the original 1949 Preamble did not contain these words.",
+        "hi": "42वें संविधान संशोधन अधिनियम, 1976 ने उद्देशिका में 'समाजवादी', 'पंथनिरपेक्ष' और राष्ट्र की 'अखंडता' शब्द जोड़े; मूल 1949 की उद्देशिका में ये शब्द नहीं थे।",
+        "ta": "1976ஆம் ஆண்டின் 42வது அரசியலமைப்புத் திருத்தச் சட்டம் முகவுரையில் 'சமதர்மம்', 'மதச்சார்பின்மை' மற்றும் தேசத்தின் 'ஒருமைப்பாடு' ஆகிய சொற்களைச் சேர்த்தது; அசல் 1949 முகவுரையில் இச்சொற்கள் இருக்கவில்லை."
+      }
+    }
+  },
+  {
+    "id": "art_12",
+    "number": "12",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Definition",
+    "officialText": {
+      "en": "In this Part, unless the context otherwise requires, \"the State\" includes the Government and Parliament of India and the Government and the Legislature of each of the States and all local or other authorities within the territory of India or under the control of the Government of India.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 12 defines 'the State' for the whole of Part III. It covers the Union and State governments, Parliament and State legislatures, local bodies (like municipalities and panchayats) and other government authorities. This matters because fundamental rights can mainly be enforced against 'the State' as defined here.",
+      "hi": "अनुच्छेद 12 पूरे भाग III के लिए 'राज्य' शब्द को परिभाषित करता है। इसमें संघ और राज्य सरकारें, संसद और राज्य विधानमंडल, स्थानीय निकाय (जैसे नगर पालिका और पंचायत) और अन्य सरकारी प्राधिकरण शामिल हैं। यह इसलिए महत्वपूर्ण है क्योंकि मौलिक अधिकार मुख्यतः इसी परिभाषित 'राज्य' के विरुद्ध लागू किए जा सकते हैं।",
+      "ta": "அனுச்சேதம் 12, பகுதி III முழுவதற்கும் 'அரசு' என்ற சொல்லை வரையறுக்கிறது. இதில் யூனியன் மற்றும் மாநில அரசுகள், பாராளுமன்றம், மாநில சட்டமன்றங்கள், உள்ளூர் அமைப்புகள் (நகராட்சி, பஞ்சாயத்து) மற்றும் பிற அரசு அதிகாரங்கள் அடங்கும். அடிப்படை உரிமைகளை பெரும்பாலும் இந்த 'அரசுக்கு' எதிராகவே அமல்படுத்த முடியும் என்பதால் இது முக்கியமானது."
+    },
+    "example": {
+      "en": "If a government-run municipal corporation denies someone a licence in an arbitrary, discriminatory way, it can be challenged under fundamental rights because the municipal corporation counts as 'the State' under Article 12.",
+      "hi": "यदि कोई सरकारी नगर निगम किसी व्यक्ति को मनमाने और भेदभावपूर्ण तरीके से लाइसेंस देने से इनकार करता है, तो इसे मौलिक अधिकारों के तहत चुनौती दी जा सकती है, क्योंकि नगर निगम अनुच्छेद 12 के अंतर्गत 'राज्य' माना जाता है।",
+      "ta": "ஒரு அரசு நகராட்சி கழகம் ஒருவருக்கு தன்னிச்சையாக, பாகுபாடாக உரிமம் மறுத்தால், நகராட்சி அனுச்சேதம் 12இன் கீழ் 'அரசு' எனக் கருதப்படுவதால் அதை அடிப்படை உரிமைகளின் கீழ் எதிர்க்கலாம்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Under Article 12, which of these is included in the definition of 'the State'?",
+        "hi": "अनुच्छेद 12 के अनुसार, निम्न में से कौन 'राज्य' की परिभाषा में शामिल है?",
+        "ta": "அனுச்சேதம் 12 படி, பின்வருவனவற்றுள் எது 'அரசு' என்ற வரையறையில் அடங்கும்?"
+      },
+      "options": {
+        "en": [
+          "A private company with no government ownership",
+          "A local municipal authority",
+          "A private property dispute between neighbours",
+          "A religious trust run entirely by private donations"
+        ],
+        "hi": [
+          "ऐसी निजी कंपनी जिसमें सरकार का कोई हिस्सा नहीं",
+          "एक स्थानीय नगर प्राधिकरण",
+          "पड़ोसियों के बीच निजी संपत्ति विवाद",
+          "पूरी तरह निजी दान से चलने वाला धार्मिक ट्रस्ट"
+        ],
+        "ta": [
+          "அரசு பங்கேதுமில்லாத ஒரு தனியார் நிறுவனம்",
+          "ஒரு உள்ளூர் நகராட்சி அதிகாரம்",
+          "அண்டை வீட்டாருக்கிடையேயான தனியார் சொத்து தகராறு",
+          "முற்றிலும் தனியார் நன்கொடையால் நடத்தப்படும் மத அறக்கட்டளை"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 12 includes the Union and State governments, legislatures, and local or other authorities within India - such as municipal bodies - but not purely private entities.",
+        "hi": "अनुच्छेद 12 'राज्य' में संघ व राज्य सरकारों, विधानमंडलों तथा भारत के भीतर स्थानीय या अन्य प्राधिकरणों - जैसे नगर निकाय - को शामिल करता है, परंतु विशुद्ध निजी संस्थाओं को नहीं।",
+        "ta": "அனுச்சேதம் 12, 'அரசு' என்பதில் யூனியன் மற்றும் மாநில அரசுகள், சட்டமன்றங்கள், மற்றும் இந்தியாவிற்குள் உள்ள உள்ளூர் அல்லது பிற அதிகாரங்களை (நகராட்சி அமைப்புகள் உட்பட) சேர்க்கிறது, ஆனால் முற்றிலும் தனியார் நிறுவனங்களை அல்ல."
+      }
+    }
+  },
+  {
+    "id": "art_13",
+    "number": "13",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Laws inconsistent with or in derogation of the fundamental rights",
+    "officialText": {
+      "en": "(1) All laws in force in the territory of India immediately before the commencement of this Constitution, in so far as they are inconsistent with the provisions of this Part, shall, to the extent of such inconsistency, be void. (2) The State shall not make any law which takes away or abridges the rights conferred by this Part and any law made in contravention of this clause shall, to the extent of the contravention, be void. (3) In this article, unless the context otherwise requires,— (a) \"law\" includes any Ordinance, order, bye-law, rule, regulation, notification, custom or usage having in the territory of India the force of law; (b) \"laws in force\" includes laws passed or made by a Legislature or other competent authority in the territory of India before the commencement of this Constitution and not previously repealed, notwithstanding that any such law or any part thereof may not be then in operation either at all or in particular areas. (4) Nothing in this article shall apply to any amendment of this Constitution made under article 368.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 13 makes fundamental rights legally supreme. Any pre-Constitution law that conflicts with Part III is void to that extent, and the State cannot make any new law that takes away or reduces these rights - such a law is void. This is the provision that lets courts strike down unconstitutional laws.",
+      "hi": "अनुच्छेद 13 मौलिक अधिकारों को कानूनी रूप से सर्वोच्च बनाता है। संविधान-पूर्व कोई भी कानून जो भाग III से टकराता है, उस सीमा तक शून्य होगा, और राज्य कोई नया ऐसा कानून नहीं बना सकता जो इन अधिकारों को छीने या घटाए - ऐसा कानून शून्य होगा। यही प्रावधान अदालतों को असंवैधानिक कानूनों को रद्द करने की शक्ति देता है।",
+      "ta": "அனுச்சேதம் 13, அடிப்படை உரிமைகளை சட்டப்பூர்வமாக உச்சமாக்குகிறது. அரசியலமைப்புக்கு முன் இருந்த எந்தச் சட்டமும் பகுதி III உடன் முரண்பட்டால், அந்த அளவிற்கு அது செல்லாததாகிவிடும்; இந்த உரிமைகளை பறிக்கும் அல்லது குறைக்கும் புதிய சட்டத்தை அரசு இயற்ற முடியாது - அப்படிப்பட்ட சட்டம் செல்லாததாகும். இதுவே நீதிமன்றங்களுக்கு அரசியலமைப்புக்கு முரணான சட்டங்களை ரத்து செய்யும் அதிகாரத்தை அளிக்கிறது."
+    },
+    "example": {
+      "en": "If Parliament passed a law banning people of a certain caste from entering a public park, courts could declare that law void under Article 13 because it violates the fundamental right to equality.",
+      "hi": "यदि संसद कोई ऐसा कानून बनाए जो किसी विशेष जाति के लोगों को सार्वजनिक पार्क में प्रवेश से रोके, तो अदालतें अनुच्छेद 13 के तहत उस कानून को शून्य घोषित कर सकती हैं क्योंकि यह समानता के मौलिक अधिकार का उल्लंघन करता है।",
+      "ta": "ஒரு குறிப்பிட்ட சாதியைச் சேர்ந்தவர்கள் பொது பூங்காவிற்குள் நுழைய கூடாது என பாராளுமன்றம் சட்டம் இயற்றினால், அது சமத்துவத்திற்கான அடிப்படை உரிமையை மீறுவதால் நீதிமன்றங்கள் அனுச்சேதம் 13இன் கீழ் அச்சட்டத்தை செல்லாதது என அறிவிக்கலாம்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Under Article 13, what happens to a law that takes away a fundamental right guaranteed in Part III?",
+        "hi": "अनुच्छेद 13 के अनुसार, यदि कोई कानून भाग III में दिए गए मौलिक अधिकार को छीनता है तो उसका क्या होता है?",
+        "ta": "அனுச்சேதம் 13 படி, பகுதி III இல் உள்ள அடிப்படை உரிமையை பறிக்கும் ஒரு சட்டத்திற்கு என்ன நடக்கும்?"
+      },
+      "options": {
+        "en": [
+          "It remains valid but cannot be enforced in one state",
+          "It becomes void to the extent of the inconsistency",
+          "It automatically becomes a constitutional amendment",
+          "It is sent back to Parliament for a second vote"
+        ],
+        "hi": [
+          "वह मान्य रहता है पर एक राज्य में लागू नहीं होता",
+          "वह असंगति की सीमा तक शून्य हो जाता है",
+          "वह स्वतः संविधान संशोधन बन जाता है",
+          "उसे दोबारा मतदान के लिए संसद भेजा जाता है"
+        ],
+        "ta": [
+          "அது செல்லுபடியாகும், ஆனால் ஒரு மாநிலத்தில் மட்டும் அமல்படுத்தப்படாது",
+          "அது முரண்பாட்டின் அளவிற்கு செல்லாததாகிவிடும்",
+          "அது தானாகவே அரசியலமைப்புத் திருத்தமாக மாறும்",
+          "அது மீண்டும் வாக்களிப்புக்காக பாராளுமன்றத்திற்கு அனுப்பப்படும்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 13 provides that any law inconsistent with fundamental rights is void to the extent of that inconsistency, giving courts the power of judicial review.",
+        "hi": "अनुच्छेद 13 के अनुसार मौलिक अधिकारों से असंगत कोई भी कानून उस असंगति की सीमा तक शून्य होता है, जिससे अदालतों को न्यायिक समीक्षा की शक्ति मिलती है।",
+        "ta": "அனுச்சேதம் 13 படி, அடிப்படை உரிமைகளுடன் முரண்படும் எந்தச் சட்டமும் அந்த முரண்பாட்டின் அளவிற்கு செல்லாததாகிவிடும், இது நீதிமன்றங்களுக்கு நீதித்துறை மறுஆய்வு அதிகாரத்தை அளிக்கிறது."
+      }
+    }
+  },
+  {
+    "id": "art_14",
+    "number": "14",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Equality before law",
+    "officialText": {
+      "en": "The State shall not deny to any person equality before the law or the equal protection of the laws within the territory of India.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 14 guarantees that the State will treat everyone equally before the law and give everyone equal protection of the laws, within India. It allows reasonable classification (treating genuinely different groups differently for a valid reason) but forbids arbitrary or discriminatory treatment.",
+      "hi": "अनुच्छेद 14 यह सुनिश्चित करता है कि राज्य भारत में सभी के साथ कानून के समक्ष समान व्यवहार करेगा और सभी को कानूनों का समान संरक्षण देगा। यह 'युक्तियुक्त वर्गीकरण' (किसी वैध कारण से वास्तव में भिन्न समूहों के साथ अलग व्यवहार) की अनुमति देता है, परंतु मनमाने या भेदभावपूर्ण व्यवहार को मना करता है।",
+      "ta": "அனுச்சேதம் 14, இந்தியாவில் அரசு அனைவரையும் சட்டத்தின் முன் சமமாக நடத்தும் என்றும், அனைவருக்கும் சட்டங்களின் சமமான பாதுகாப்பை அளிக்கும் என்றும் உறுதி செய்கிறது. உண்மையிலேயே வேறுபட்ட குழுக்களை செல்லுபடியான காரணத்திற்காக வேறுபடுத்தி நடத்தும் 'நியாயமான வகைப்பாட்டை' இது அனுமதிக்கிறது, ஆனால் தன்னிச்சையான அல்லது பாகுபாடான நடத்தையை தடை செய்கிறது."
+    },
+    "example": {
+      "en": "A law giving equal tax benefits to all senior citizens is valid reasonable classification, but a rule allowing only people of one religion to apply for a government job would violate Article 14.",
+      "hi": "सभी वरिष्ठ नागरिकों को समान रूप से कर लाभ देने वाला कानून वैध युक्तियुक्त वर्गीकरण है, लेकिन केवल एक धर्म के लोगों को सरकारी नौकरी के लिए आवेदन करने देने वाला नियम अनुच्छेद 14 का उल्लंघन करेगा।",
+      "ta": "அனைத்து மூத்த குடிமக்களுக்கும் சமமாக வரி சலுகை அளிக்கும் சட்டம் செல்லுபடியான நியாயமான வகைப்பாடு ஆகும், ஆனால் ஒரு மதத்தினரை மட்டுமே அரசு வேலைக்கு விண்ணப்பிக்க அனுமதிக்கும் விதி அனுச்சேதம் 14ஐ மீறும்."
+    },
+    "quiz": {
+      "question": {
+        "en": "What does Article 14 guarantee?",
+        "hi": "अनुच्छेद 14 क्या गारंटी देता है?",
+        "ta": "அனுச்சேதம் 14 எதை உறுதி செய்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Free speech for journalists only",
+          "Equality before the law and equal protection of the laws for everyone in India",
+          "Reservation in all government jobs",
+          "The right to vote at 18"
+        ],
+        "hi": [
+          "केवल पत्रकारों के लिए वाक्-स्वतंत्रता",
+          "भारत में सभी के लिए कानून के समक्ष समानता और कानूनों का समान संरक्षण",
+          "सभी सरकारी नौकरियों में आरक्षण",
+          "18 वर्ष की आयु में मतदान का अधिकार"
+        ],
+        "ta": [
+          "பத்திரிகையாளர்களுக்கு மட்டும் பேச்சு சுதந்திரம்",
+          "இந்தியாவில் அனைவருக்கும் சட்டத்தின் முன் சமத்துவமும் சட்டங்களின் சமமான பாதுகாப்பும்",
+          "அனைத்து அரசு வேலைகளிலும் இடஒதுக்கீடு",
+          "18 வயதில் வாக்களிக்கும் உரிமை"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 14 guarantees equality before the law and equal protection of the laws to every person within the territory of India, while still permitting reasonable classification.",
+        "hi": "अनुच्छेद 14 भारत के राज्यक्षेत्र में प्रत्येक व्यक्ति को कानून के समक्ष समानता और कानूनों का समान संरक्षण प्रदान करता है, साथ ही युक्तियुक्त वर्गीकरण की अनुमति भी देता है।",
+        "ta": "அனுச்சேதம் 14, இந்திய எல்லைக்குள் உள்ள ஒவ்வொரு நபருக்கும் சட்டத்தின் முன் சமத்துவத்தையும் சட்டங்களின் சமமான பாதுகாப்பையும் உறுதி செய்கிறது, அதே நேரம் நியாயமான வகைப்பாட்டையும் அனுமதிக்கிறது."
+      }
+    }
+  },
+  {
+    "id": "art_15",
+    "number": "15",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Prohibition of discrimination on grounds of religion, race, caste, sex or place of birth",
+    "officialText": {
+      "en": "(1) The State shall not discriminate against any citizen on grounds only of religion, race, caste, sex, place of birth or any of them. (2) No citizen shall, on grounds only of religion, race, caste, sex, place of birth or any of them, be subject to any disability, liability, restriction or condition with regard to— (a) access to shops, public restaurants, hotels and places of public entertainment; or (b) the use of wells, tanks, bathing ghats, roads and places of public resort maintained wholly or partly out of State funds or dedicated to the use of the general public. (3) Nothing in this article shall prevent the State from making any special provision for women and children. (4) Nothing in this article or in clause (2) of article 29 shall prevent the State from making any special provision for the advancement of any socially and educationally backward classes of citizens or for the Scheduled Castes and the Scheduled Tribes. (5) Nothing in this article or in sub-clause (g) of clause (1) of article 19 shall prevent the State from making any special provision, by law, for the advancement of any socially and educationally backward classes of citizens or for the Scheduled Castes or the Scheduled Tribes in so far as such special provisions relate to their admission to educational institutions including private educational institutions, whether aided or unaided by the State, other than the minority educational institutions referred to in clause (1) of article 30. (6) Nothing in this article or sub-clause (g) of clause (1) of article 19 or clause (2) of article 29 shall prevent the State from making,— (a) any special provision for the advancement of any economically weaker sections of citizens other than the classes mentioned in clauses (4) and (5); and (b) any special provision for the advancement of any economically weaker sections of citizens other than the classes mentioned in clauses (4) and (5) in so far as such special provisions relate to their admission to educational institutions including private educational institutions, whether aided or unaided by the State, other than the minority educational institutions referred to in clause (1) of article 30, which in the case of reservation would be in addition to the existing reservations and subject to a maximum of ten per cent. of the total seats in each category. Explanation.—For the purposes of this article and article 16, \"economically weaker sections\" shall be such as may be notified by the State from time to time on the basis of family income and other indicators of economic disadvantage.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 15 bars the State from discriminating against citizens only on grounds of religion, race, caste, sex or place of birth, including access to shops, restaurants and public wells or roads. It also allows the State to make special, protective provisions for women, children, socially and educationally backward classes, Scheduled Castes/Tribes, and economically weaker sections (EWS).",
+      "hi": "अनुच्छेद 15 राज्य को केवल धर्म, मूलवंश, जाति, लिंग या जन्मस्थान के आधार पर नागरिकों के साथ भेदभाव करने से रोकता है, जिसमें दुकानों, रेस्तराओं और सार्वजनिक कुओं या सड़कों तक पहुंच शामिल है। यह राज्य को महिलाओं, बच्चों, सामाजिक व शैक्षणिक रूप से पिछड़े वर्गों, अनुसूचित जाति/जनजाति, और आर्थिक रूप से कमजोर वर्गों (EWS) के लिए विशेष सुरक्षात्मक प्रावधान बनाने की अनुमति भी देता है।",
+      "ta": "அனுச்சேதம் 15, மதம், இனம், சாதி, பாலினம் அல்லது பிறப்பிடம் ஆகியவற்றின் அடிப்படையில் மட்டும் குடிமக்களைப் பாகுபடுத்த அரசை தடை செய்கிறது, இதில் கடைகள், உணவகங்கள் மற்றும் பொது கிணறுகள் அல்லது சாலைகளுக்கான அணுகல் அடங்கும். பெண்கள், குழந்தைகள், சமூக மற்றும் கல்வி ரீதியாக பின்தங்கிய வகுப்பினர், பட்டியல் சாதி/பழங்குடியினர், மற்றும் பொருளாதார ரீதியாக பின்தங்கிய பிரிவினருக்கு (EWS) சிறப்பு பாதுகாப்பு ஏற்பாடுகளை அரசு செய்ய இது அனுமதிக்கிறது."
+    },
+    "example": {
+      "en": "A government can reserve train coaches or bus seats for women and children, and can reserve college seats for Scheduled Caste or economically weaker students - but it cannot refuse someone entry to a public restaurant because of their caste.",
+      "hi": "सरकार महिलाओं और बच्चों के लिए ट्रेन के डिब्बे या बस की सीटें आरक्षित कर सकती है, और अनुसूचित जाति या आर्थिक रूप से कमजोर छात्रों के लिए कॉलेज की सीटें आरक्षित कर सकती है - लेकिन वह किसी व्यक्ति को उसकी जाति के कारण सार्वजनिक रेस्तरां में प्रवेश से नहीं रोक सकती।",
+      "ta": "பெண்கள் மற்றும் குழந்தைகளுக்காக ரயில் பெட்டிகள் அல்லது பேருந்து இருக்கைகளை அரசு ஒதுக்கீடு செய்யலாம், பட்டியல் சாதி அல்லது பொருளாதார ரீதியாக பின்தங்கிய மாணவர்களுக்கு கல்லூரி இடங்களை ஒதுக்கலாம் - ஆனால் ஒருவரை அவரது சாதியின் காரணமாக பொது உணவகத்தில் நுழைய அரசு மறுக்க முடியாது."
+    },
+    "quiz": {
+      "question": {
+        "en": "Which of these special provisions does Article 15 permit the State to make, without violating equality?",
+        "hi": "अनुच्छेद 15 के तहत राज्य समानता का उल्लंघन किए बिना निम्न में से कौन सा विशेष प्रावधान बना सकता है?",
+        "ta": "அனுச்சேதம் 15இன் கீழ், சமத்துவத்தை மீறாமல் அரசு பின்வரும் எந்த சிறப்பு ஏற்பாட்டை செய்யலாம்?"
+      },
+      "options": {
+        "en": [
+          "A provision reserving seats for women, children and backward classes",
+          "A rule banning one religion's followers from public roads",
+          "A law giving one caste a monopoly over a trade",
+          "A rule charging higher bus fares to a particular linguistic group"
+        ],
+        "hi": [
+          "महिलाओं, बच्चों और पिछड़े वर्गों के लिए सीटें आरक्षित करने वाला प्रावधान",
+          "एक धर्म के अनुयायियों को सार्वजनिक सड़कों से प्रतिबंधित करने वाला नियम",
+          "एक जाति को किसी व्यापार पर एकाधिकार देने वाला कानून",
+          "किसी विशेष भाषाई समूह से अधिक बस किराया वसूलने वाला नियम"
+        ],
+        "ta": [
+          "பெண்கள், குழந்தைகள் மற்றும் பின்தங்கிய வகுப்பினருக்கு இடங்களை ஒதுக்கும் ஏற்பாடு",
+          "ஒரு மதத்தினரை பொது சாலைகளில் தடை செய்யும் விதி",
+          "ஒரு சாதிக்கு ஒரு தொழிலில் ஏகபோக உரிமை அளிக்கும் சட்டம்",
+          "ஒரு மொழி பேசும் குழுவிடம் அதிக பேருந்து கட்டணம் வசூலிக்கும் விதி"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 15(3), (4), (5) and (6) specifically allow special, protective provisions for women, children, backward classes, SC/ST and economically weaker sections - the other options describe discrimination, which Article 15 prohibits.",
+        "hi": "अनुच्छेद 15(3), (4), (5) और (6) विशेष रूप से महिलाओं, बच्चों, पिछड़े वर्गों, अनुसूचित जाति/जनजाति और आर्थिक रूप से कमजोर वर्गों के लिए विशेष सुरक्षात्मक प्रावधानों की अनुमति देते हैं - बाकी विकल्प भेदभाव को दर्शाते हैं, जिसे अनुच्छेद 15 प्रतिबंधित करता है।",
+        "ta": "அனுச்சேதம் 15(3), (4), (5) மற்றும் (6) ஆகியவை பெண்கள், குழந்தைகள், பின்தங்கிய வகுப்பினர், பட்டியல் சாதி/பழங்குடியினர் மற்றும் பொருளாதார ரீதியாக பின்தங்கியோருக்கு சிறப்பு பாதுகாப்பு ஏற்பாடுகளை குறிப்பாக அனுமதிக்கின்றன - மற்ற விருப்பங்கள் பாகுபாட்டை விவரிக்கின்றன, இதை அனுச்சேதம் 15 தடை செய்கிறது."
+      }
+    }
+  },
+  {
+    "id": "art_16",
+    "number": "16",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Equality of opportunity in matters of public employment",
+    "officialText": {
+      "en": "(1) There shall be equality of opportunity for all citizens in matters relating to employment or appointment to any office under the State. (2) No citizen shall, on grounds only of religion, race, caste, sex, descent, place of birth, residence or any of them, be ineligible for, or discriminated against in respect of, any employment or office under the State. (3) Nothing in this article shall prevent Parliament from making any law prescribing, in regard to a class or classes of employment or appointment to an office under the Government of, or any local or other authority within, a State or Union territory, any requirement as to residence within that State or Union territory prior to such employment or appointment. (4) Nothing in this article shall prevent the State from making any provision for the reservation of appointments or posts in favour of any backward class of citizens which, in the opinion of the State, is not adequately represented in the services under the State. (4A) Nothing in this article shall prevent the State from making any provision for reservation in matters of promotion, with consequential seniority, to any class or classes of posts in the services under the State in favour of the Scheduled Castes and the Scheduled Tribes which, in the opinion of the State, are not adequately represented in the services under the State. (4B) Nothing in this article shall prevent the State from considering any unfilled vacancies of a year which are reserved for being filled up in that year in accordance with any provision for reservation made under clause (4) or clause (4A) as a separate class of vacancies to be filled up in any succeeding year or years and such class of vacancies shall not be considered together with the vacancies of the year in which they are being filled up for determining the ceiling of fifty per cent reservation on total number of vacancies of that year. (5) Nothing in this article shall affect the operation of any law which provides that the incumbent of an office in connection with the affairs of any religious or denominational institution or any member of the governing body thereof shall be a person professing a particular religion or belonging to a particular denomination. (6) Nothing in this article shall prevent the State from making any provision for the reservation of appointments or posts in favour of any economically weaker sections of citizens other than the classes mentioned in clause (4), in addition to the existing reservation and subject to a maximum of ten per cent of the posts in each category.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 16 guarantees equal opportunity to all citizens in government jobs and bars discrimination on grounds like religion, caste or sex. It also allows the State to reserve posts and promotions for backward classes, Scheduled Castes/Tribes and economically weaker sections that are not adequately represented in government service.",
+      "hi": "अनुच्छेद 16 सभी नागरिकों को सरकारी नौकरियों में समान अवसर की गारंटी देता है और धर्म, जाति या लिंग जैसे आधारों पर भेदभाव को रोकता है। यह राज्य को पिछड़े वर्गों, अनुसूचित जाति/जनजाति और आर्थिक रूप से कमजोर वर्गों के लिए पदों व पदोन्नति में आरक्षण देने की अनुमति भी देता है, यदि वे सरकारी सेवा में पर्याप्त रूप से प्रतिनिधित्व नहीं रखते।",
+      "ta": "அனுச்சேதம் 16, அரசு வேலைகளில் அனைத்து குடிமக்களுக்கும் சமமான வாய்ப்பை உறுதி செய்கிறது, மதம், சாதி அல்லது பாலினம் போன்ற அடிப்படையில் பாகுபாட்டை தடை செய்கிறது. அரசு சேவையில் போதுமான பிரதிநிதித்துவம் இல்லாத பின்தங்கிய வகுப்பினர், பட்டியல் சாதி/பழங்குடியினர், மற்றும் பொருளாதார ரீதியாக பின்தங்கியோருக்கு பதவிகள் மற்றும் பதவி உயர்வுகளில் இடஒதுக்கீடு வழங்க இது அரசை அனுமதிக்கிறது."
+    },
+    "example": {
+      "en": "A government recruitment notice that unfairly rejects applicants of one caste is invalid, but a quota reserving some civil-service posts for Scheduled Tribe candidates who are underrepresented is valid under Article 16(4).",
+      "hi": "किसी एक जाति के आवेदकों को अनुचित रूप से अस्वीकार करने वाली सरकारी भर्ती सूचना अमान्य है, लेकिन अनुसूचित जनजाति के कम प्रतिनिधित्व वाले उम्मीदवारों के लिए कुछ सिविल सेवा पदों को आरक्षित करने वाला कोटा अनुच्छेद 16(4) के तहत वैध है।",
+      "ta": "ஒரு சாதியைச் சேர்ந்த விண்ணப்பதாரர்களை நியாயமற்ற முறையில் நிராகரிக்கும் அரசு ஆட்சேர்ப்பு அறிவிப்பு செல்லுபடியாகாது, ஆனால் போதுமான பிரதிநிதித்துவம் இல்லாத பட்டியல் பழங்குடியின வேட்பாளர்களுக்கு சில அரசுப் பணிகளை ஒதுக்கும் ஒதுக்கீடு அனுச்சேதம் 16(4)இன் கீழ் செல்லுபடியாகும்."
+    },
+    "quiz": {
+      "question": {
+        "en": "What does Article 16(4) allow the State to do?",
+        "hi": "अनुच्छेद 16(4) राज्य को क्या करने की अनुमति देता है?",
+        "ta": "அனுச்சேதம் 16(4) அரசை என்ன செய்ய அனுமதிக்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Ban any backward class from applying for government jobs",
+          "Reserve posts for backward classes not adequately represented in State services",
+          "Fix a lower salary for backward class employees",
+          "Allow only one religion's members to join the civil service"
+        ],
+        "hi": [
+          "किसी पिछड़े वर्ग को सरकारी नौकरी के लिए आवेदन करने से रोकना",
+          "राज्य सेवाओं में अपर्याप्त प्रतिनिधित्व वाले पिछड़े वर्गों के लिए पद आरक्षित करना",
+          "पिछड़े वर्ग के कर्मचारियों के लिए कम वेतन तय करना",
+          "केवल एक धर्म के सदस्यों को सिविल सेवा में शामिल होने देना"
+        ],
+        "ta": [
+          "பின்தங்கிய வகுப்பினரை அரசு வேலைக்கு விண்ணப்பிக்க தடை செய்தல்",
+          "அரசுப் பணிகளில் போதுமான பிரதிநிதித்துவம் இல்லாத பின்தங்கிய வகுப்பினருக்கு பதவிகளை ஒதுக்குதல்",
+          "பின்தங்கிய வகுப்பு ஊழியர்களுக்கு குறைந்த சம்பளம் நிர்ணயித்தல்",
+          "ஒரு மதத்தினரை மட்டும் அரசுப் பணியில் சேர அனுமதித்தல்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 16(4) lets the State reserve appointments or posts for backward classes it considers not adequately represented in State services; it does not permit banning any group or discriminating on religion.",
+        "hi": "अनुच्छेद 16(4) राज्य को उन पिछड़े वर्गों के लिए पद आरक्षित करने देता है जिन्हें वह राज्य सेवाओं में अपर्याप्त रूप से प्रतिनिधित्व प्राप्त मानता है; यह किसी समूह पर प्रतिबंध या धर्म के आधार पर भेदभाव की अनुमति नहीं देता।",
+        "ta": "அனுச்சேதம் 16(4), அரசுப் பணிகளில் போதுமான பிரதிநிதித்துவம் இல்லை என அரசு கருதும் பின்தங்கிய வகுப்பினருக்கு பதவிகளை ஒதுக்க அனுமதிக்கிறது; இது எந்த குழுவையும் தடை செய்யவோ மதத்தின் அடிப்படையில் பாகுபடுத்தவோ அனுமதிக்காது."
+      }
+    }
+  },
+  {
+    "id": "art_17",
+    "number": "17",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Abolition of Untouchability",
+    "officialText": {
+      "en": "\"Untouchability\" is abolished and its practice in any form is forbidden. The enforcement of any disability arising out of \"Untouchability\" shall be an offence punishable in accordance with law.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 17 abolishes the practice of untouchability in any form and makes it a punishable offence to enforce any social disability based on it, such as denying someone entry to a temple, well or shop because of their caste.",
+      "hi": "अनुच्छेद 17 किसी भी रूप में अस्पृश्यता (छुआछूत) की प्रथा को समाप्त करता है और इसके आधार पर किसी भी सामाजिक निर्योग्यता को लागू करना दंडनीय अपराध बनाता है, जैसे किसी व्यक्ति को उसकी जाति के कारण मंदिर, कुएं या दुकान में प्रवेश से रोकना।",
+      "ta": "அனுச்சேதம் 17, எந்த வடிவிலும் தீண்டாமை நடைமுறையை ஒழிக்கிறது, மேலும் அதன் அடிப்படையில் சாதியின் காரணமாக ஒருவரை கோயில், கிணறு அல்லது கடைக்குள் நுழைய மறுப்பது போன்ற சமூக தடையை அமல்படுத்துவதை தண்டனைக்குரிய குற்றமாக்குகிறது."
+    },
+    "example": {
+      "en": "If a shopkeeper refuses to serve a customer only because of their caste, that person can file a police complaint, since enforcing untouchability is a criminal offence under law.",
+      "hi": "यदि कोई दुकानदार किसी ग्राहक को केवल उसकी जाति के कारण सेवा देने से इनकार करता है, तो वह व्यक्ति पुलिस में शिकायत दर्ज करा सकता है, क्योंकि अस्पृश्यता लागू करना कानून के तहत एक आपराधिक अपराध है।",
+      "ta": "ஒரு கடைக்காரர் ஒரு வாடிக்கையாளருக்கு அவரது சாதியின் காரணமாக மட்டும் சேவை மறுத்தால், அந்த நபர் காவல் நிலையத்தில் புகார் அளிக்கலாம், ஏனெனில் தீண்டாமையை அமல்படுத்துவது சட்டத்தின் கீழ் ஒரு குற்றச் செயலாகும்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Practising untouchability against a person because of their caste is:",
+        "hi": "किसी व्यक्ति के विरुद्ध उसकी जाति के कारण अस्पृश्यता का व्यवहार करना है:",
+        "ta": "ஒருவரின் சாதியின் காரணமாக அவருக்கு எதிராக தீண்டாமையை கடைப்பிடிப்பது:"
+      },
+      "options": {
+        "en": [
+          "Allowed if done privately at home",
+          "A punishable offence under law",
+          "Only a social custom with no legal consequence",
+          "Legal if the local community agrees"
+        ],
+        "hi": [
+          "घर में निजी तौर पर करने पर मान्य है",
+          "कानून के तहत एक दंडनीय अपराध है",
+          "केवल एक सामाजिक प्रथा है जिसका कोई कानूनी परिणाम नहीं",
+          "यदि स्थानीय समुदाय सहमत हो तो कानूनी है"
+        ],
+        "ta": [
+          "வீட்டில் தனிப்பட்ட முறையில் செய்தால் அனுமதிக்கப்படும்",
+          "சட்டத்தின் கீழ் தண்டனைக்குரிய குற்றம்",
+          "சட்டரீதியான விளைவு இல்லாத ஒரு சமூக வழக்கம் மட்டுமே",
+          "உள்ளூர் சமூகம் ஒப்புக்கொண்டால் சட்டபூர்வமானது"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 17 makes the enforcement of untouchability, in any form, an offence punishable in accordance with law - it is not merely a custom, and no community consent can legalise it.",
+        "hi": "अनुच्छेद 17, किसी भी रूप में अस्पृश्यता को लागू करने को कानून के अनुसार दंडनीय अपराध बनाता है - यह केवल एक प्रथा नहीं है, और किसी समुदाय की सहमति इसे कानूनी नहीं बना सकती।",
+        "ta": "அனுச்சேதம் 17, எந்த வடிவிலும் தீண்டாமையை அமல்படுத்துவதை சட்டப்படி தண்டனைக்குரிய குற்றமாக்குகிறது - இது ஒரு வழக்கம் மட்டுமல்ல, எந்த சமூக ஒப்புதலும் இதை சட்டப்பூர்வமாக்க முடியாது."
+      }
+    }
+  },
+  {
+    "id": "art_18",
+    "number": "18",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Abolition of titles",
+    "officialText": {
+      "en": "(1) No title, not being a military or academic distinction, shall be conferred by the State. (2) No citizen of India shall accept any title from any foreign State. (3) No person who is not a citizen of India shall, while he holds any office of profit or trust under the State, accept without the consent of the President any title from any foreign State. (4) No person holding any office of profit or trust under the State shall, without the consent of the President, accept any present, emolument, or office of any kind from or under any foreign State.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 18 abolishes hereditary and other titles like 'Maharaja' or 'Rai Bahadur' that create a privileged class; the State may still confer military or academic honours. Citizens cannot accept titles from foreign states, and officials need the President's consent before accepting foreign titles, gifts or offices.",
+      "hi": "अनुच्छेद 18 'महाराजा' या 'राय बहादुर' जैसी वंशानुगत व अन्य उपाधियों को समाप्त करता है जो विशेषाधिकार प्राप्त वर्ग बनाती हैं; राज्य सैन्य या शैक्षणिक सम्मान फिर भी दे सकता है। नागरिक विदेशी राज्यों से उपाधि स्वीकार नहीं कर सकते, और अधिकारियों को विदेशी उपाधि, उपहार या पद स्वीकार करने से पहले राष्ट्रपति की सहमति चाहिए।",
+      "ta": "அனுச்சேதம் 18, 'மகாராஜா' அல்லது 'ராய் பகதூர்' போன்ற பரம்பரை மற்றும் பிற பட்டங்களை ஒழிக்கிறது, இவை சிறப்பு வர்க்கத்தை உருவாக்குகின்றன; இராணுவ அல்லது கல்வி சார்ந்த கௌரவங்களை அரசு இன்னும் வழங்கலாம். குடிமக்கள் வெளிநாட்டு அரசுகளிடமிருந்து பட்டங்களை ஏற்க முடியாது, அதிகாரிகள் வெளிநாட்டு பட்டம், பரிசு அல்லது பதவியை ஏற்பதற்கு முன் குடியரசுத் தலைவரின் ஒப்புதல் தேவை."
+    },
+    "example": {
+      "en": "An Indian citizen cannot accept a foreign 'Knighthood' or similar title without the government's clearance, and the Indian State itself cannot create a hereditary noble title for anyone.",
+      "hi": "एक भारतीय नागरिक सरकार की स्वीकृति के बिना विदेशी 'नाइटहुड' या इसी तरह की उपाधि स्वीकार नहीं कर सकता, और भारतीय राज्य स्वयं किसी के लिए वंशानुगत कुलीन उपाधि नहीं बना सकता।",
+      "ta": "ஒரு இந்தியக் குடிமகன் அரசின் அனுமதியின்றி வெளிநாட்டு 'நைட்ஹுட்' அல்லது அது போன்ற பட்டத்தை ஏற்க முடியாது, மேலும் இந்திய அரசே எவருக்கும் பரம்பரை உயர் பட்டத்தை உருவாக்க முடியாது."
+    },
+    "quiz": {
+      "question": {
+        "en": "Which of these can the Indian State still confer under Article 18, despite the general ban on titles?",
+        "hi": "उपाधियों पर सामान्य प्रतिबंध के बावजूद, अनुच्छेद 18 के तहत भारतीय राज्य निम्न में से क्या प्रदान कर सकता है?",
+        "ta": "பட்டங்கள் மீதான பொதுவான தடை இருந்தபோதிலும், அனுச்சேதம் 18இன் கீழ் இந்திய அரசு இன்னும் எதை வழங்கலாம்?"
+      },
+      "options": {
+        "en": [
+          "A hereditary 'Raja' title",
+          "A military or academic distinction",
+          "A noble title for a business family",
+          "A permanent royal title for a city's founder"
+        ],
+        "hi": [
+          "वंशानुगत 'राजा' उपाधि",
+          "सैन्य या शैक्षणिक सम्मान",
+          "किसी व्यावसायिक परिवार के लिए कुलीन उपाधि",
+          "किसी शहर के संस्थापक के लिए स्थायी शाही उपाधि"
+        ],
+        "ta": [
+          "பரம்பரை 'ராஜா' பட்டம்",
+          "இராணுவ அல்லது கல்விசார் கௌரவம்",
+          "ஒரு வணிகக் குடும்பத்திற்கான உயர் பட்டம்",
+          "ஒரு நகரத்தை நிறுவியவருக்கான நிரந்தர அரச பட்டம்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 18(1) specifically excludes military or academic distinctions from the ban on titles - hereditary or noble titles of the kind listed in the other options are what the article abolishes.",
+        "hi": "अनुच्छेद 18(1) उपाधियों पर प्रतिबंध से विशेष रूप से सैन्य या शैक्षणिक सम्मान को छूट देता है - अन्य विकल्पों में बताई गई वंशानुगत या कुलीन उपाधियां ही वे हैं जिन्हें यह अनुच्छेद समाप्त करता है।",
+        "ta": "அனுச்சேதம் 18(1), பட்டங்கள் மீதான தடையிலிருந்து இராணுவ அல்லது கல்விசார் கௌரவங்களை குறிப்பாக விலக்குகிறது - மற்ற விருப்பங்களில் கூறப்பட்ட பரம்பரை அல்லது உயர் பட்டங்களே இந்த அனுச்சேதம் ஒழிப்பவை."
+      }
+    }
+  },
+  {
+    "id": "art_19",
+    "number": "19",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Protection of certain rights regarding freedom of speech, etc.",
+    "officialText": {
+      "en": "(1) All citizens shall have the right— (a) to freedom of speech and expression; (b) to assemble peaceably and without arms; (c) to form associations or unions or co-operative societies; (d) to move freely throughout the territory of India; (e) to reside and settle in any part of the territory of India; and (g) to practise any profession, or to carry on any occupation, trade or business. [Sub-clause (f), the right to acquire, hold and dispose of property, was omitted by the Constitution (Forty-fourth Amendment) Act, 1978, with effect from 20 June 1979.] (2) Nothing in sub-clause (a) of clause (1) shall affect the operation of any existing law, or prevent the State from making any law, in so far as such law imposes reasonable restrictions on the exercise of the right conferred by the said sub-clause in the interests of the sovereignty and integrity of India, the security of the State, friendly relations with foreign States, public order, decency or morality, or in relation to contempt of court, defamation or incitement to an offence. (3) Nothing in sub-clause (b) of the said clause shall affect the operation of any existing law in so far as it imposes, or prevent the State from making any law imposing, in the interests of the sovereignty and integrity of India or public order, reasonable restrictions on the exercise of the right conferred by the said sub-clause. (4) Nothing in sub-clause (c) of the said clause shall affect the operation of any existing law in so far as it imposes, or prevent the State from making any law imposing, in the interests of the sovereignty and integrity of India or public order or morality, reasonable restrictions on the exercise of the right conferred by the said sub-clause. (5) Nothing in sub-clauses (d) and (e) of the said clause shall affect the operation of any existing law in so far as it imposes, or prevent the State from making any law imposing, reasonable restrictions on the exercise of any of the rights conferred by the said sub-clauses either in the interests of the general public or for the protection of the interests of any Scheduled Tribe. (6) Nothing in sub-clause (g) of the said clause shall affect the operation of any existing law in so far as it imposes, or prevent the State from making any law imposing, in the interests of the general public, reasonable restrictions on the exercise of the right conferred by the said sub-clause, and, in particular, nothing in the said sub-clause shall affect the operation of any existing law in so far as it relates to, or prevent the State from making any law relating to,— (i) the professional or technical qualifications necessary for practising any profession or carrying on any occupation, trade or business; or (ii) the carrying on by the State, or by a corporation owned or controlled by the State, of any trade, business, industry or service, whether to the exclusion, complete or partial, of citizens or otherwise.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 19 lists six basic freedoms for citizens: speech and expression, peaceful assembly, forming associations, moving freely across India, residing anywhere in India, and practising any profession or business. The right to property that was originally sub-clause (f) was removed in 1978. All these freedoms can be limited by 'reasonable restrictions' the State makes by law, for reasons like public order, security or morality.",
+      "hi": "अनुच्छेद 19 नागरिकों के लिए छह बुनियादी स्वतंत्रताओं को सूचीबद्ध करता है: वाक् और अभिव्यक्ति, शांतिपूर्ण सभा, संगठन बनाना, पूरे भारत में स्वतंत्र आवागमन, भारत में कहीं भी निवास, और कोई भी पेशा या व्यवसाय करना। मूल रूप से उपखंड (च) रही संपत्ति अर्जित करने की स्वतंत्रता 1978 में हटा दी गई थी। इन सभी स्वतंत्रताओं पर राज्य सार्वजनिक व्यवस्था, सुरक्षा या नैतिकता जैसे कारणों से कानून द्वारा 'युक्तियुक्त प्रतिबंध' लगा सकता है।",
+      "ta": "அனுச்சேதம் 19, குடிமக்களுக்கான ஆறு அடிப்படை சுதந்திரங்களை பட்டியலிடுகிறது: பேச்சு மற்றும் கருத்து சுதந்திரம், அமைதியான கூட்டம், சங்கங்கள் அமைத்தல், இந்தியா முழுவதும் சுதந்திரமாக நடமாடுதல், இந்தியாவில் எங்கும் வசித்தல், எந்த தொழிலையும் வணிகத்தையும் செய்தல். முதலில் துணைப்பிரிவு (f) ஆக இருந்த சொத்து உரிமை 1978இல் நீக்கப்பட்டது. இந்த சுதந்திரங்கள் அனைத்தையும், பொது ஒழுங்கு, பாதுகாப்பு அல்லது ஒழுக்கம் போன்ற காரணங்களுக்காக அரசு சட்டத்தின் மூலம் 'நியாயமான கட்டுப்பாடுகளுக்கு' உட்படுத்தலாம்."
+    },
+    "example": {
+      "en": "A citizen can criticise government policy in a newspaper (freedom of speech), but a law banning speech that incites violence is a valid 'reasonable restriction' under Article 19(2).",
+      "hi": "एक नागरिक समाचार पत्र में सरकार की नीति की आलोचना कर सकता है (वाक्-स्वतंत्रता), लेकिन हिंसा भड़काने वाले भाषण पर प्रतिबंध लगाने वाला कानून अनुच्छेद 19(2) के तहत एक वैध 'युक्तियुक्त प्रतिबंध' है।",
+      "ta": "ஒரு குடிமகன் செய்தித்தாளில் அரசின் கொள்கையை விமர்சிக்கலாம் (பேச்சு சுதந்திரம்), ஆனால் வன்முறையைத் தூண்டும் பேச்சை தடை செய்யும் சட்டம் அனுச்சேதம் 19(2)இன் கீழ் ஒரு செல்லுபடியான 'நியாயமான கட்டுப்பாடு' ஆகும்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Which of the original Article 19(1) freedoms was removed by the 44th Constitutional Amendment (1978)?",
+        "hi": "44वें संविधान संशोधन (1978) द्वारा अनुच्छेद 19(1) की मूल स्वतंत्रताओं में से कौन सी हटा दी गई थी?",
+        "ta": "44வது அரசியலமைப்புத் திருத்தத்தால் (1978) அனுச்சேதம் 19(1)இன் அசல் சுதந்திரங்களில் எது நீக்கப்பட்டது?"
+      },
+      "options": {
+        "en": [
+          "Freedom of speech and expression",
+          "The right to acquire, hold and dispose of property",
+          "Freedom to move freely in India",
+          "Freedom to practise any profession"
+        ],
+        "hi": [
+          "वाक् और अभिव्यक्ति की स्वतंत्रता",
+          "संपत्ति अर्जित करने, रखने और बेचने का अधिकार",
+          "भारत में स्वतंत्र आवागमन की स्वतंत्रता",
+          "कोई भी पेशा अपनाने की स्वतंत्रता"
+        ],
+        "ta": [
+          "பேச்சு மற்றும் கருத்து சுதந்திரம்",
+          "சொத்தை பெறுதல், வைத்திருத்தல், விற்றல் ஆகிய உரிமை",
+          "இந்தியாவில் சுதந்திரமாக நடமாடும் சுதந்திரம்",
+          "எந்த தொழிலையும் செய்யும் சுதந்திரம்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "The right to acquire, hold and dispose of property, originally Article 19(1)(f), was omitted by the 44th Amendment Act, 1978 (effective 1979); property is now only a legal right under Article 300A, not a fundamental right.",
+        "hi": "संपत्ति अर्जित करने, रखने और बेचने का अधिकार, जो मूल रूप से अनुच्छेद 19(1)(च) था, 44वें संशोधन अधिनियम, 1978 (1979 से प्रभावी) द्वारा हटा दिया गया; अब संपत्ति केवल अनुच्छेद 300A के तहत एक कानूनी अधिकार है, मौलिक अधिकार नहीं।",
+        "ta": "முதலில் அனுச்சேதம் 19(1)(f) ஆக இருந்த சொத்தை பெறுதல், வைத்திருத்தல், விற்றல் ஆகிய உரிமை, 44வது திருத்தச் சட்டம் 1978 (1979 முதல் அமலில்) மூலம் நீக்கப்பட்டது; இப்போது சொத்து அனுச்சேதம் 300A இன் கீழ் ஒரு சட்ட உரிமை மட்டுமே, அடிப்படை உரிமை அல்ல."
+      }
+    }
+  },
+  {
+    "id": "art_20",
+    "number": "20",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Protection in respect of conviction for offences",
+    "officialText": {
+      "en": "(1) No person shall be convicted of any offence except for violation of a law in force at the time of the commission of the Act charged as an offence, nor be subjected to a penalty greater than that which might have been inflicted under the law in force at the time of the commission of the offence. (2) No person shall be prosecuted and punished for the same offence more than once. (3) No person accused of any offence shall be compelled to be a witness against himself.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 20 gives three protections to anyone accused of a crime: they cannot be punished under a law that did not exist when the act was done or given a harsher penalty than the law then allowed (no ex-post-facto punishment); they cannot be tried and punished twice for the same offence (no double jeopardy); and they cannot be forced to testify against themselves (no self-incrimination).",
+      "hi": "अनुच्छेद 20 किसी अपराध के आरोपी व्यक्ति को तीन सुरक्षाएं देता है: उसे ऐसे कानून के तहत दंडित नहीं किया जा सकता जो कार्य करते समय अस्तित्व में नहीं था, न ही उस समय के कानून से अधिक कठोर दंड दिया जा सकता है (पूर्वव्यापी दंड नहीं); उसे एक ही अपराध के लिए दो बार मुकदमा चलाकर दंडित नहीं किया जा सकता (दोहरा दंड नहीं); और उसे अपने विरुद्ध गवाही देने के लिए मजबूर नहीं किया जा सकता (स्वयं को दोषी न ठहराने का अधिकार)।",
+      "ta": "அனுச்சேதம் 20, குற்றம் சாட்டப்பட்ட எவருக்கும் மூன்று பாதுகாப்புகளை அளிக்கிறது: செயல் செய்யப்பட்ட நேரத்தில் இல்லாத சட்டத்தின் கீழ் அவரை தண்டிக்க முடியாது, அன்றைய சட்டம் அனுமதித்ததை விட கடுமையான தண்டனையும் அளிக்க முடியாது (முன்னோக்கி நடைமுறைக்கு வராத தண்டனை இல்லை); ஒரே குற்றத்திற்காக இரு முறை விசாரணை செய்து தண்டிக்க முடியாது (இரட்டை தண்டனை இல்லை); தனக்கு எதிராக சாட்சியம் அளிக்க அவரை கட்டாயப்படுத்த முடியாது (சுயகுற்றச்சாட்டு இல்லை)."
+    },
+    "example": {
+      "en": "If an act becomes illegal only from 2024, a person who did that same act in 2020 cannot be convicted for it; and once acquitted or convicted for a theft, the same person cannot be tried again for that same theft.",
+      "hi": "यदि कोई कार्य केवल 2024 से अवैध होता है, तो जिस व्यक्ति ने 2020 में वही कार्य किया था उसे उसके लिए दोषी नहीं ठहराया जा सकता; और एक बार चोरी के मामले में बरी या दोषी ठहराए जाने के बाद, उसी व्यक्ति पर उसी चोरी के लिए फिर से मुकदमा नहीं चलाया जा सकता।",
+      "ta": "ஒரு செயல் 2024 முதல் மட்டுமே சட்டவிரோதமானால், 2020இல் அதே செயலைச் செய்த நபரை அதற்காக குற்றவாளி என தீர்ப்பளிக்க முடியாது; மேலும் ஒரு திருட்டு வழக்கில் விடுவிக்கப்பட்ட அல்லது தண்டிக்கப்பட்ட பிறகு, அதே நபர் மீண்டும் அதே திருட்டுக்காக விசாரிக்கப்பட முடியாது."
+    },
+    "quiz": {
+      "question": {
+        "en": "The protection against self-incrimination in Article 20(3) means an accused person:",
+        "hi": "अनुच्छेद 20(3) में स्वयं को दोषी न ठहराने की सुरक्षा का अर्थ है कि आरोपी व्यक्ति:",
+        "ta": "அனுச்சேதம் 20(3)இல் உள்ள சுயகுற்றச்சாட்டுக்கு எதிரான பாதுகாப்பு என்பது குற்றம் சாட்டப்பட்ட நபர்:"
+      },
+      "options": {
+        "en": [
+          "Must answer every question the police ask",
+          "Cannot be compelled to be a witness against himself",
+          "Can be forced to confess under pressure",
+          "Loses the right to remain silent after arrest"
+        ],
+        "hi": [
+          "पुलिस के हर प्रश्न का उत्तर देना चाहिए",
+          "उसे अपने विरुद्ध गवाह बनने के लिए मजबूर नहीं किया जा सकता",
+          "दबाव में उससे स्वीकारोक्ति करवाई जा सकती है",
+          "गिरफ्तारी के बाद चुप रहने का अधिकार खो देता है"
+        ],
+        "ta": [
+          "காவல்துறை கேட்கும் ஒவ்வொரு கேள்விக்கும் பதில் சொல்ல வேண்டும்",
+          "தனக்கு எதிராக சாட்சியாக இருக்க கட்டாயப்படுத்த முடியாது",
+          "அழுத்தத்தின் கீழ் ஒப்புதல் வாக்குமூலம் பெறப்படலாம்",
+          "கைது செய்யப்பட்ட பிறகு மௌனமாக இருக்கும் உரிமையை இழக்கிறார்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 20(3) protects an accused person from being compelled to be a witness against himself - this is the constitutional basis for the right to remain silent and against forced confessions.",
+        "hi": "अनुच्छेद 20(3) आरोपी व्यक्ति को अपने विरुद्ध गवाह बनने के लिए मजबूर किए जाने से बचाता है - यही चुप रहने के अधिकार और जबरन स्वीकारोक्ति के विरुद्ध संवैधानिक आधार है।",
+        "ta": "அனுச்சேதம் 20(3), குற்றம் சாட்டப்பட்ட நபரை தனக்கு எதிராக சாட்சியாக இருக்க கட்டாயப்படுத்துவதிலிருந்து பாதுகாக்கிறது - இதுவே மௌனமாக இருக்கும் உரிமைக்கும் கட்டாய ஒப்புதல் வாக்குமூலத்திற்கு எதிரான அரசியலமைப்பு அடிப்படையாகும்."
+      }
+    }
+  },
+  {
+    "id": "art_21",
+    "number": "21",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Protection of life and personal liberty",
+    "officialText": {
+      "en": "No person shall be deprived of his life or personal liberty except according to procedure established by law.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 21 protects every person's life and personal liberty from being taken away except through a fair, just and reasonable procedure established by law. Since the Maneka Gandhi case (1978), courts have read many rights into this short sentence, including the right to privacy, livelihood, a clean environment, dignity and a speedy trial.",
+      "hi": "अनुच्छेद 21 हर व्यक्ति के जीवन और व्यक्तिगत स्वतंत्रता की रक्षा करता है, जिसे केवल कानून द्वारा स्थापित निष्पक्ष, न्यायसंगत और युक्तियुक्त प्रक्रिया के अनुसार ही छीना जा सकता है। मेनका गांधी मामले (1978) के बाद से, अदालतों ने इस छोटे से वाक्य में निजता, आजीविका, स्वच्छ पर्यावरण, गरिमा और शीघ्र सुनवाई जैसे कई अधिकार शामिल किए हैं।",
+      "ta": "அனுச்சேதம் 21, ஒவ்வொரு நபரின் உயிர் மற்றும் தனிப்பட்ட சுதந்திரத்தையும் பாதுகாக்கிறது, இது சட்டத்தால் நிறுவப்பட்ட நியாயமான, சரியான நடைமுறையின் மூலம் மட்டுமே பறிக்கப்படலாம். மேனகா காந்தி வழக்கிற்குப் (1978) பிறகு, நீதிமன்றங்கள் இந்த சிறிய வாக்கியத்தில் தனியுரிமை, வாழ்வாதாரம், சுத்தமான சூழல், கண்ணியம் மற்றும் விரைவான விசாரணை போன்ற பல உரிமைகளை உள்ளடக்கியுள்ளன."
+    },
+    "example": {
+      "en": "The Supreme Court's 2017 Puttaswamy judgment held that the right to privacy is part of the right to life and personal liberty under Article 21, even though privacy is not mentioned in its text.",
+      "hi": "सर्वोच्च न्यायालय के 2017 के पुट्टस्वामी निर्णय ने कहा कि निजता का अधिकार अनुच्छेद 21 के तहत जीवन और व्यक्तिगत स्वतंत्रता के अधिकार का हिस्सा है, भले ही निजता का उल्लेख इसके पाठ में न हो।",
+      "ta": "உச்ச நீதிமன்றத்தின் 2017 புட்டசாமி தீர்ப்பு, தனியுரிமை உரிமை அனுச்சேதம் 21இன் கீழ் வாழ்வுரிமை மற்றும் தனிப்பட்ட சுதந்திரத்தின் ஒரு பகுதி எனக் கூறியது, அதன் உரையில் தனியுரிமை குறிப்பிடப்படவில்லை என்றாலும்."
+    },
+    "quiz": {
+      "question": {
+        "en": "According to the Supreme Court's interpretation of Article 21 since the Maneka Gandhi case, the 'procedure established by law' used to deprive someone of life or liberty must be:",
+        "hi": "मेनका गांधी मामले के बाद से अनुच्छेद 21 की सर्वोच्च न्यायालय की व्याख्या के अनुसार, किसी व्यक्ति को जीवन या स्वतंत्रता से वंचित करने के लिए प्रयुक्त 'कानून द्वारा स्थापित प्रक्रिया' होनी चाहिए:",
+        "ta": "மேனகா காந்தி வழக்கிற்குப் பிறகு அனுச்சேதம் 21 பற்றிய உச்ச நீதிமன்றத்தின் விளக்கத்தின்படி, ஒருவரை உயிர் அல்லது சுதந்திரத்தில் இருந்து பறிக்க பயன்படுத்தப்படும் 'சட்டத்தால் நிறுவப்பட்ட நடைமுறை' எப்படி இருக்க வேண்டும்?"
+      },
+      "options": {
+        "en": [
+          "Fair, just and reasonable, not arbitrary",
+          "Decided entirely by the police without any law",
+          "Optional if the government calls it an emergency",
+          "Applicable only to Indian citizens, not other persons"
+        ],
+        "hi": [
+          "निष्पक्ष, न्यायसंगत और युक्तियुक्त, मनमानी नहीं",
+          "बिना किसी कानून के पूरी तरह पुलिस द्वारा तय",
+          "यदि सरकार इसे आपातकाल कहे तो वैकल्पिक",
+          "केवल भारतीय नागरिकों पर लागू, अन्य व्यक्तियों पर नहीं"
+        ],
+        "ta": [
+          "நியாயமான, சரியான, தன்னிச்சையற்ற நடைமுறை",
+          "எந்த சட்டமும் இல்லாமல் முழுக்க காவல்துறையால் தீர்மானிக்கப்படுவது",
+          "அரசு அவசரநிலை எனக் கூறினால் விருப்பத்தேர்வு",
+          "இந்திய குடிமக்களுக்கு மட்டும் பொருந்தும், பிற நபர்களுக்கு அல்ல"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "In Maneka Gandhi v. Union of India (1978), the Supreme Court held that the procedure under Article 21 must be fair, just and reasonable, not arbitrary - linking Article 21 closely with Articles 14 and 19, and extending its protection to citizens and non-citizens alike.",
+        "hi": "मेनका गांधी बनाम भारत संघ (1978) मामले में सर्वोच्च न्यायालय ने कहा कि अनुच्छेद 21 के तहत प्रक्रिया निष्पक्ष, न्यायसंगत और युक्तियुक्त होनी चाहिए, मनमानी नहीं - इसने अनुच्छेद 21 को अनुच्छेद 14 और 19 से जोड़ा, और इसकी सुरक्षा नागरिकों और गैर-नागरिकों दोनों तक बढ़ाई।",
+        "ta": "மேனகா காந்தி எதிராக இந்திய ஒன்றியம் (1978) வழக்கில், அனுச்சேதம் 21இன் கீழ் நடைமுறை நியாயமான, சரியான, தன்னிச்சையற்றதாக இருக்க வேண்டும் என உச்ச நீதிமன்றம் தீர்ப்பளித்தது - இது அனுச்சேதம் 21ஐ அனுச்சேதம் 14, 19 உடன் நெருக்கமாக இணைத்தது, மேலும் அதன் பாதுகாப்பை குடிமக்கள் மற்றும் குடிமக்கள் அல்லாதோர் இருவருக்கும் நீட்டித்தது."
+      }
+    }
+  },
+  {
+    "id": "art_21a",
+    "number": "21A",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Right to education",
+    "officialText": {
+      "en": "The State shall provide free and compulsory education to all children of the age of six to fourteen years in such manner as the State may, by law, determine.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 21A, inserted by the 86th Amendment (2002), makes free and compulsory education a fundamental right for every child aged six to fourteen. Parliament gave effect to it through the Right to Education Act, 2009, which lays down how schools must admit and teach these children.",
+      "hi": "86वें संशोधन (2002) द्वारा जोड़ा गया अनुच्छेद 21A, छह से चौदह वर्ष की आयु के हर बच्चे के लिए निःशुल्क और अनिवार्य शिक्षा को मौलिक अधिकार बनाता है। संसद ने इसे शिक्षा का अधिकार अधिनियम, 2009 के माध्यम से लागू किया, जो यह बताता है कि स्कूलों को इन बच्चों को कैसे प्रवेश देना और पढ़ाना है।",
+      "ta": "86வது திருத்தத்தால் (2002) சேர்க்கப்பட்ட அனுச்சேதம் 21A, ஆறு முதல் பதினான்கு வயது வரையிலான ஒவ்வொரு குழந்தைக்கும் இலவச மற்றும் கட்டாயக் கல்வியை அடிப்படை உரிமையாக்குகிறது. பாராளுமன்றம் இதை கல்வி உரிமைச் சட்டம், 2009 மூலம் அமல்படுத்தியது, இது பள்ளிகள் இந்த குழந்தைகளை எவ்வாறு சேர்த்து கற்பிக்க வேண்டும் எனக் கூறுகிறது."
+    },
+    "example": {
+      "en": "A government school cannot turn away, or charge fees to, a seven-year-old child who wants to enrol, because free and compulsory education for ages six to fourteen is a fundamental right.",
+      "hi": "एक सरकारी स्कूल सात वर्षीय बच्चे को प्रवेश लेने से मना नहीं कर सकता या उससे शुल्क नहीं ले सकता, क्योंकि छह से चौदह वर्ष की आयु के लिए निःशुल्क और अनिवार्य शिक्षा एक मौलिक अधिकार है।",
+      "ta": "ஒரு அரசு பள்ளி, சேர விரும்பும் ஏழு வயது குழந்தையை நிராகரிக்கவோ அல்லது கட்டணம் வசூலிக்கவோ முடியாது, ஏனெனில் ஆறு முதல் பதினான்கு வயது வரை இலவச மற்றும் கட்டாயக் கல்வி ஒரு அடிப்படை உரிமை."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 21A guarantees free and compulsory education to children in which age group?",
+        "hi": "अनुच्छेद 21A किस आयु वर्ग के बच्चों को निःशुल्क और अनिवार्य शिक्षा की गारंटी देता है?",
+        "ta": "அனுச்சேதம் 21A எந்த வயது குழுவிலுள்ள குழந்தைகளுக்கு இலவச மற்றும் கட்டாயக் கல்வியை உறுதி செய்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Three to six years",
+          "Six to fourteen years",
+          "Fourteen to eighteen years",
+          "Birth to eighteen years"
+        ],
+        "hi": [
+          "तीन से छह वर्ष",
+          "छह से चौदह वर्ष",
+          "चौदह से अठारह वर्ष",
+          "जन्म से अठारह वर्ष"
+        ],
+        "ta": [
+          "மூன்று முதல் ஆறு வயது",
+          "ஆறு முதல் பதினான்கு வயது",
+          "பதினான்கு முதல் பதினெட்டு வயது",
+          "பிறப்பு முதல் பதினெட்டு வயது வரை"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 21A specifically covers children of the age of six to fourteen years; younger children are addressed separately under the Directive Principle in Article 45.",
+        "hi": "अनुच्छेद 21A विशेष रूप से छह से चौदह वर्ष की आयु के बच्चों को शामिल करता है; इससे कम आयु के बच्चों के लिए अनुच्छेद 45 के तहत अलग से निर्देशक सिद्धांत है।",
+        "ta": "அனுச்சேதம் 21A குறிப்பாக ஆறு முதல் பதினான்கு வயது வரையிலான குழந்தைகளை உள்ளடக்குகிறது; அதற்கும் குறைந்த வயதுடைய குழந்தைகளுக்கு அனுச்சேதம் 45இன் கீழ் தனி வழிகாட்டுதல் கொள்கை உள்ளது."
+      }
+    }
+  },
+  {
+    "id": "art_22",
+    "number": "22",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Protection against arrest and detention in certain cases",
+    "officialText": {
+      "en": "(1) No person who is arrested shall be detained in custody without being informed, as soon as may be, of the grounds for such arrest nor shall he be denied the right to consult, and to be defended by, a legal practitioner of his choice. (2) Every person who is arrested and detained in custody shall be produced before the nearest magistrate within a period of twenty-four hours of such arrest excluding the time necessary for the journey from the place of arrest to the court of the magistrate and no such person shall be detained in custody beyond the said period without the authority of a magistrate. (3) Nothing in clauses (1) and (2) shall apply— (a) to any person who for the time being is an enemy alien; or (b) to any person who is arrested or detained under any law providing for preventive detention. (4) No law providing for preventive detention shall authorise the detention of a person for a longer period than three months unless— (a) an Advisory Board consisting of persons who are, or have been, or are qualified to be appointed as, Judges of a High Court has reported before the expiration of the said period of three months that there is in its opinion sufficient cause for such detention: Provided that nothing in this sub-clause shall authorise the detention of any person beyond the maximum period prescribed by any law made by Parliament under sub-clause (b) of clause (7); or (b) such person is detained in accordance with the provisions of any law made by Parliament under sub-clauses (a) and (b) of clause (7). (5) When any person is detained in pursuance of an order made under any law providing for preventive detention, the authority making the order shall, as soon as may be, communicate to such person the grounds on which the order has been made and shall afford him the earliest opportunity of making a representation against the order. (6) Nothing in clause (5) shall require the authority making any such order as is referred to in that clause to disclose facts which such authority considers to be against the public interest to disclose. (7) Parliament may by law prescribe— (a) the circumstances under which, and the class or classes of cases in which, a person may be detained for a period longer than three months under any law providing for preventive detention without obtaining the opinion of an Advisory Board in accordance with the provisions of sub-clause (a) of clause (4); (b) the maximum period for which any person may in any class or classes of cases be detained under any law providing for preventive detention; and (c) the procedure to be followed by an Advisory Board in an inquiry under sub-clause (a) of clause (4). [Note: The Constitution (Forty-fourth Amendment) Act, 1978 provided for substituting \"two months\" for \"three months\" in clauses (4) and (7) and for a differently composed Advisory Board, but this change has not been brought into force; clauses (4) and (7) therefore continue to operate in their original form with a three-month period.]",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 22 protects arrested persons: they must be told the reason for arrest, allowed a lawyer of their choice, and produced before a magistrate within 24 hours. For preventive detention (holding someone without trial to prevent a future act), it requires an Advisory Board to review any detention beyond three months and gives the detained person a chance to object to the order.",
+      "hi": "अनुच्छेद 22 गिरफ्तार व्यक्तियों की रक्षा करता है: उन्हें गिरफ्तारी का कारण बताया जाना चाहिए, उनकी पसंद के वकील की अनुमति दी जानी चाहिए, और 24 घंटे के भीतर मजिस्ट्रेट के सामने पेश किया जाना चाहिए। निवारक निरोध (भविष्य के किसी कार्य को रोकने के लिए बिना मुकदमे के हिरासत में रखना) के लिए, तीन महीने से अधिक की हिरासत की समीक्षा एक सलाहकार बोर्ड द्वारा आवश्यक है, और हिरासत में लिए गए व्यक्ति को आदेश पर आपत्ति जताने का मौका दिया जाता है।",
+      "ta": "அனுச்சேதம் 22, கைது செய்யப்பட்டவர்களை பாதுகாக்கிறது: அவர்களுக்கு கைது செய்யப்பட்ட காரணம் தெரிவிக்கப்பட வேண்டும், அவர்கள் தேர்ந்தெடுக்கும் வழக்கறிஞரை அணுக அனுமதிக்கப்பட வேண்டும், 24 மணி நேரத்திற்குள் நீதிபதி முன் ஆஜர்படுத்தப்பட வேண்டும். தடுப்புக் காவல் (எதிர்கால செயலைத் தடுக்க விசாரணை இல்லாமல் தடுத்து வைத்தல்) விஷயத்தில், மூன்று மாதங்களுக்கு மேல் தடுப்புக் காவலை ஆலோசனைக் குழு மறுஆய்வு செய்ய வேண்டும், மேலும் தடுக்கப்பட்ட நபருக்கு உத்தரவை எதிர்த்து கருத்து தெரிவிக்க வாய்ப்பு அளிக்கப்படுகிறது."
+    },
+    "example": {
+      "en": "When the police arrest someone, they must inform the person why they are being arrested and bring them before a magistrate within 24 hours - they cannot keep the person in a lock-up indefinitely without court oversight.",
+      "hi": "जब पुलिस किसी व्यक्ति को गिरफ्तार करती है, तो उसे बताना होगा कि उसे क्यों गिरफ्तार किया जा रहा है और 24 घंटे के भीतर मजिस्ट्रेट के सामने पेश करना होगा - वे अदालत की निगरानी के बिना व्यक्ति को अनिश्चित काल तक लॉक-अप में नहीं रख सकते।",
+      "ta": "காவல்துறை ஒருவரை கைது செய்யும்போது, ஏன் கைது செய்யப்படுகிறார் என்பதை அவருக்கு தெரிவிக்க வேண்டும், 24 மணி நேரத்திற்குள் நீதிபதி முன் ஆஜர்படுத்த வேண்டும் - நீதிமன்ற மேற்பார்வை இல்லாமல் அவரை காவல் நிலையத்தில் காலவரம்பின்றி வைத்திருக்க முடியாது."
+    },
+    "quiz": {
+      "question": {
+        "en": "Under Article 22(2), within how many hours must an arrested person be produced before the nearest magistrate?",
+        "hi": "अनुच्छेद 22(2) के तहत, गिरफ्तार व्यक्ति को निकटतम मजिस्ट्रेट के समक्ष कितने घंटों के भीतर पेश किया जाना चाहिए?",
+        "ta": "அனுச்சேதம் 22(2)இன் கீழ், கைது செய்யப்பட்ட நபர் எத்தனை மணி நேரத்திற்குள் அருகிலுள்ள நீதிபதி முன் ஆஜர்படுத்தப்பட வேண்டும்?"
+      },
+      "options": {
+        "en": [
+          "48 hours",
+          "72 hours",
+          "24 hours, excluding journey time",
+          "7 days"
+        ],
+        "hi": [
+          "48 घंटे",
+          "72 घंटे",
+          "24 घंटे, यात्रा के समय को छोड़कर",
+          "7 दिन"
+        ],
+        "ta": [
+          "48 மணி நேரம்",
+          "72 மணி நேரம்",
+          "24 மணி நேரம், பயண நேரத்தைத் தவிர்த்து",
+          "7 நாட்கள்"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Article 22(2) requires that an arrested person be produced before the nearest magistrate within 24 hours of arrest, excluding the time needed to travel from the place of arrest to the court.",
+        "hi": "अनुच्छेद 22(2) के अनुसार गिरफ्तार व्यक्ति को गिरफ्तारी के 24 घंटे के भीतर निकटतम मजिस्ट्रेट के समक्ष पेश किया जाना चाहिए, जिसमें गिरफ्तारी स्थल से अदालत तक यात्रा का समय शामिल नहीं है।",
+        "ta": "அனுச்சேதம் 22(2), கைது செய்யப்பட்ட இடத்திலிருந்து நீதிமன்றம் வரை பயணிக்கத் தேவையான நேரத்தைத் தவிர்த்து, கைது செய்யப்பட்ட 24 மணி நேரத்திற்குள் நபரை அருகிலுள்ள நீதிபதி முன் ஆஜர்படுத்த வேண்டும் என கூறுகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_23",
+    "number": "23",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Prohibition of traffic in human beings and forced labour",
+    "officialText": {
+      "en": "(1) Traffic in human beings and begar and other similar forms of forced labour are prohibited and any contravention of this provision shall be an offence punishable in accordance with law. (2) Nothing in this article shall prevent the State from imposing compulsory service for public purposes, and in imposing such service the State shall not make any discrimination on grounds only of religion, race, caste or class or any of them.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 23 bans human trafficking, begar (forced, unpaid labour) and similar forms of forced labour, making them punishable offences. It still permits the State to require compulsory service for public purposes, like conscription or community work, as long as it is not discriminatory.",
+      "hi": "अनुच्छेद 23 मानव तस्करी, बेगार (जबरन, अवैतनिक श्रम) और इसी तरह के अन्य जबरन श्रम को प्रतिबंधित करता है, और इन्हें दंडनीय अपराध बनाता है। यह राज्य को सार्वजनिक उद्देश्यों के लिए अनिवार्य सेवा, जैसे सैन्य भर्ती या सामुदायिक कार्य, की मांग करने की अनुमति देता है, जब तक वह भेदभावपूर्ण न हो।",
+      "ta": "அனுச்சேதம் 23, மனித கடத்தல், பேகார் (கட்டாய, ஊதியமில்லா உழைப்பு) மற்றும் இது போன்ற பிற கட்டாய உழைப்பு வடிவங்களை தடை செய்கிறது, இவற்றை தண்டனைக்குரிய குற்றங்களாக்குகிறது. பொதுநலன் நோக்கங்களுக்காக கட்டாய சேவையை (எ.கா., ராணுவ சேவை அல்லது சமூகப் பணி) கோர அரசை இது அனுமதிக்கிறது, அது பாகுபாடற்றதாக இருக்கும் வரை."
+    },
+    "example": {
+      "en": "Forcing a bonded labourer to work on a farm without wages to repay an old debt is illegal under Article 23, and the person can be freed and the employer prosecuted.",
+      "hi": "किसी पुराने कर्ज को चुकाने के लिए एक बंधुआ मजदूर को बिना मजदूरी के खेत में काम करने के लिए मजबूर करना अनुच्छेद 23 के तहत अवैध है, और उस व्यक्ति को मुक्त कराया जा सकता है तथा नियोक्ता पर मुकदमा चलाया जा सकता है।",
+      "ta": "ஒரு பழைய கடனை அடைக்க ஒரு அடிமைத் தொழிலாளியை ஊதியமின்றி பண்ணையில் வேலை செய்ய கட்டாயப்படுத்துவது அனுச்சேதம் 23இன் கீழ் சட்டவிரோதம், அந்த நபரை விடுவிக்கலாம், முதலாளி மீது வழக்குத் தொடரலாம்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Which of these does Article 23 prohibit?",
+        "hi": "अनुच्छेद 23 निम्न में से किसे प्रतिबंधित करता है?",
+        "ta": "அனுச்சேதம் 23 பின்வருவனவற்றுள் எதை தடை செய்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Voluntary community service organised by citizens",
+          "Trafficking in human beings and begar (forced labour)",
+          "Paid employment in a private company",
+          "Compulsory service required by law for public purposes"
+        ],
+        "hi": [
+          "नागरिकों द्वारा आयोजित स्वैच्छिक सामुदायिक सेवा",
+          "मानव तस्करी और बेगार (जबरन श्रम)",
+          "किसी निजी कंपनी में वेतनभोगी रोजगार",
+          "कानून द्वारा सार्वजनिक उद्देश्यों के लिए आवश्यक अनिवार्य सेवा"
+        ],
+        "ta": [
+          "குடிமக்களால் ஏற்பாடு செய்யப்படும் தன்னார்வ சமூகப் பணி",
+          "மனித கடத்தல் மற்றும் பேகார் (கட்டாய உழைப்பு)",
+          "ஒரு தனியார் நிறுவனத்தில் ஊதியம் பெறும் வேலை",
+          "பொதுநல நோக்கங்களுக்காக சட்டத்தால் தேவைப்படும் கட்டாய சேவை"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 23(1) specifically prohibits traffic in human beings and begar or similar forced labour; clause (2) separately permits non-discriminatory compulsory service for public purposes.",
+        "hi": "अनुच्छेद 23(1) विशेष रूप से मानव तस्करी और बेगार या इसी तरह के जबरन श्रम को प्रतिबंधित करता है; खंड (2) अलग से सार्वजनिक उद्देश्यों के लिए गैर-भेदभावपूर्ण अनिवार्य सेवा की अनुमति देता है।",
+        "ta": "அனுச்சேதம் 23(1) குறிப்பாக மனித கடத்தலையும் பேகார் அல்லது அது போன்ற கட்டாய உழைப்பையும் தடை செய்கிறது; பிரிவு (2) தனியாக பொதுநல நோக்கங்களுக்காக பாகுபாடற்ற கட்டாய சேவையை அனுமதிக்கிறது."
+      }
+    }
+  },
+  {
+    "id": "art_24",
+    "number": "24",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Prohibition of employment of children in factories, etc.",
+    "officialText": {
+      "en": "No child below the age of fourteen years shall be employed to work in any factory or mine or engaged in any other hazardous employment.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 24 bans employing children under 14 in factories, mines, or any other hazardous work, to protect them from dangerous labour and allow them a childhood and education instead.",
+      "hi": "अनुच्छेद 24, 14 वर्ष से कम आयु के बच्चों को कारखानों, खदानों या किसी अन्य खतरनाक काम में नियोजित करने पर प्रतिबंध लगाता है, ताकि उन्हें खतरनाक श्रम से बचाया जा सके और उन्हें बचपन व शिक्षा दी जा सके।",
+      "ta": "அனுச்சேதம் 24, 14 வயதுக்குட்பட்ட குழந்தைகளை தொழிற்சாலைகள், சுரங்கங்கள் அல்லது பிற ஆபத்தான வேலைகளில் பணியமர்த்துவதை தடை செய்கிறது, இதனால் அவர்களை ஆபத்தான உழைப்பிலிருந்து பாதுகாத்து குழந்தைப் பருவம் மற்றும் கல்வியை அளிக்கிறது."
+    },
+    "example": {
+      "en": "A factory that hires a 12-year-old to operate heavy machinery is breaking the law under Article 24, regardless of whether the child's family agrees to it.",
+      "hi": "भारी मशीनरी चलाने के लिए 12 वर्षीय बच्चे को काम पर रखने वाला कारखाना अनुच्छेद 24 के तहत कानून तोड़ रहा है, भले ही बच्चे का परिवार इसके लिए सहमत हो।",
+      "ta": "கனரக இயந்திரங்களை இயக்க 12 வயது குழந்தையை பணியமர்த்தும் தொழிற்சாலை, குழந்தையின் குடும்பம் ஒப்புக்கொண்டாலும், அனுச்சேதம் 24இன் கீழ் சட்டத்தை மீறுகிறது."
+    },
+    "quiz": {
+      "question": {
+        "en": "Below what age does Article 24 bar children from working in factories, mines or hazardous jobs?",
+        "hi": "अनुच्छेद 24 किस आयु से कम के बच्चों को कारखानों, खदानों या खतरनाक कामों में काम करने से रोकता है?",
+        "ta": "அனுச்சேதம் 24, எந்த வயதுக்குட்பட்ட குழந்தைகளை தொழிற்சாலைகள், சுரங்கங்கள் அல்லது ஆபத்தான வேலைகளில் வேலை செய்வதிலிருந்து தடுக்கிறது?"
+      },
+      "options": {
+        "en": [
+          "12 years",
+          "14 years",
+          "16 years",
+          "18 years"
+        ],
+        "hi": [
+          "12 वर्ष",
+          "14 वर्ष",
+          "16 वर्ष",
+          "18 वर्ष"
+        ],
+        "ta": [
+          "12 வயது",
+          "14 வயது",
+          "16 வயது",
+          "18 வயது"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 24 sets the age limit at fourteen years - no child below that age may be employed in a factory, mine, or other hazardous employment.",
+        "hi": "अनुच्छेद 24 आयु सीमा चौदह वर्ष निर्धारित करता है - इस आयु से कम के किसी भी बच्चे को कारखाने, खदान या किसी अन्य खतरनाक नियोजन में काम पर नहीं रखा जा सकता।",
+        "ta": "அனுச்சேதம் 24, வயது வரம்பை பதினான்கு ஆண்டுகளாக நிர்ணயிக்கிறது - அதற்குக் குறைவான வயதுடைய எந்தக் குழந்தையும் தொழிற்சாலை, சுரங்கம் அல்லது பிற ஆபத்தான வேலையில் பணியமர்த்தப்பட முடியாது."
+      }
+    }
+  },
+  {
+    "id": "art_25",
+    "number": "25",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Freedom of conscience and free profession, practice and propagation of religion",
+    "officialText": {
+      "en": "(1) Subject to public order, morality and health and to the other provisions of this Part, all persons are equally entitled to freedom of conscience and the right freely to profess, practise and propagate religion. (2) Nothing in this article shall affect the operation of any existing law or prevent the State from making any law— (a) regulating or restricting any economic, financial, political or other secular activity which may be associated with religious practice; (b) providing for social welfare and reform or the throwing open of Hindu religious institutions of a public character to all classes and sections of Hindus. Explanation I.—The wearing and carrying of kirpans shall be deemed to be included in the profession of the Sikh religion. Explanation II.—In sub-clause (b) of clause (2), reference to Hindus shall be construed as including a reference to persons professing the Sikh, Jaina or Buddhist religion, and the reference to Hindu religious institutions shall be construed accordingly.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 25 gives every person, not just citizens, the freedom to hold any religious belief and to practise, profess and spread their religion, subject to public order, morality and health. The State can still regulate secular activities linked to religion (like business run by a temple) and open Hindu religious institutions to all sections, including Sikhs, Jains and Buddhists for this purpose.",
+      "hi": "अनुच्छेद 25 केवल नागरिकों को ही नहीं, बल्कि हर व्यक्ति को किसी भी धार्मिक विश्वास को मानने और अपने धर्म का आचरण, प्रचार व प्रसार करने की स्वतंत्रता देता है, जो सार्वजनिक व्यवस्था, नैतिकता और स्वास्थ्य के अधीन है। राज्य धर्म से जुड़ी धर्मनिरपेक्ष गतिविधियों (जैसे मंदिर द्वारा चलाया जाने वाला व्यवसाय) को विनियमित कर सकता है और हिंदू धार्मिक संस्थानों को इस प्रयोजन के लिए सिख, जैन और बौद्धों सहित सभी वर्गों के लिए खोल सकता है।",
+      "ta": "அனுச்சேதம் 25, குடிமக்கள் மட்டுமின்றி ஒவ்வொரு நபருக்கும் எந்த மத நம்பிக்கையையும் கொண்டிருக்கவும், தங்கள் மதத்தை கடைப்பிடிக்கவும், பிரகடனப்படுத்தவும், பரப்பவும் சுதந்திரம் அளிக்கிறது, இது பொது ஒழுங்கு, ஒழுக்கம் மற்றும் சுகாதாரத்திற்கு உட்பட்டது. மதத்துடன் தொடர்புடைய மதச்சார்பற்ற செயல்பாடுகளை (எ.கா., கோயில் நடத்தும் வணிகம்) அரசு ஒழுங்குபடுத்தலாம், மேலும் இந்த நோக்கத்திற்காக சீக்கியர், ஜைனர், பௌத்தர்கள் உட்பட அனைத்து பிரிவினருக்கும் இந்து மத நிறுவனங்களைத் திறக்கலாம்."
+    },
+    "example": {
+      "en": "A person can choose to follow any religion or none at all, and a Sikh person's right to wear and carry a kirpan is specifically protected as part of practising their faith.",
+      "hi": "एक व्यक्ति किसी भी धर्म का पालन करने या न करने का विकल्प चुन सकता है, और एक सिख व्यक्ति के कृपाण पहनने और रखने के अधिकार को उनके धर्म के आचरण के हिस्से के रूप में विशेष रूप से संरक्षित किया गया है।",
+      "ta": "ஒரு நபர் எந்த மதத்தையும் அல்லது எதையும் பின்பற்றாமல் இருக்க தேர்வு செய்யலாம், மேலும் ஒரு சீக்கியரின் கிர்பான் அணியும், வைத்திருக்கும் உரிமை அவரது மதத்தை கடைப்பிடிப்பதன் ஒரு பகுதியாக குறிப்பாக பாதுகாக்கப்படுகிறது."
+    },
+    "quiz": {
+      "question": {
+        "en": "Under Article 25, wearing and carrying a kirpan is specifically protected as part of the profession of which religion?",
+        "hi": "अनुच्छेद 25 के तहत, कृपाण पहनना और रखना विशेष रूप से किस धर्म के आचरण के हिस्से के रूप में संरक्षित है?",
+        "ta": "அனுச்சேதம் 25இன் கீழ், கிர்பான் அணிவதும் வைத்திருப்பதும் எந்த மதத்தை கடைப்பிடிப்பதன் பகுதியாக குறிப்பாக பாதுகாக்கப்படுகிறது?"
+      },
+      "options": {
+        "en": [
+          "Hindu religion",
+          "Sikh religion",
+          "Jain religion",
+          "Buddhist religion"
+        ],
+        "hi": [
+          "हिंदू धर्म",
+          "सिख धर्म",
+          "जैन धर्म",
+          "बौद्ध धर्म"
+        ],
+        "ta": [
+          "இந்து மதம்",
+          "சீக்கிய மதம்",
+          "ஜைன மதம்",
+          "பௌத்த மதம்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Explanation I to Article 25 specifically deems the wearing and carrying of kirpans to be included in the profession of the Sikh religion.",
+        "hi": "अनुच्छेद 25 की स्पष्टीकरण I विशेष रूप से कृपाण पहनने और रखने को सिख धर्म के आचरण में शामिल मानती है।",
+        "ta": "அனுச்சேதம் 25இன் விளக்கம் I, கிர்பான் அணிவதும் வைத்திருப்பதும் சீக்கிய மதத்தை கடைப்பிடிப்பதில் அடங்கும் என குறிப்பாகக் கருதுகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_26",
+    "number": "26",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Freedom to manage religious affairs",
+    "officialText": {
+      "en": "Subject to public order, morality and health, every religious denomination or any section thereof shall have the right— (a) to establish and maintain institutions for religious and charitable purposes; (b) to manage its own affairs in matters of religion; (c) to own and acquire movable and immovable property; and (d) to administer such property in accordance with law.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 26 gives every religious group (a denomination or section of one) the right to set up its own religious and charitable institutions, run its own internal religious affairs, and own, acquire and manage property - all subject to public order, morality and health.",
+      "hi": "अनुच्छेद 26 हर धार्मिक समूह (एक संप्रदाय या उसके किसी वर्ग) को अपनी धार्मिक और धर्मार्थ संस्थाएं स्थापित करने, अपने आंतरिक धार्मिक मामलों का प्रबंधन करने, और संपत्ति रखने, अर्जित करने व प्रबंधित करने का अधिकार देता है - यह सब सार्वजनिक व्यवस्था, नैतिकता और स्वास्थ्य के अधीन है।",
+      "ta": "அனுச்சேதம் 26, ஒவ்வொரு மத குழுவிற்கும் (ஒரு பிரிவு அல்லது அதன் ஒரு பகுதி) தனது சொந்த மத மற்றும் தொண்டு நிறுவனங்களை அமைக்கவும், தனது உள் மத விவகாரங்களை நிர்வகிக்கவும், சொத்தை வைத்திருக்கவும், பெறவும், நிர்வகிக்கவும் உரிமை அளிக்கிறது - இவை அனைத்தும் பொது ஒழுங்கு, ஒழுக்கம் மற்றும் சுகாதாரத்திற்கு உட்பட்டவை."
+    },
+    "example": {
+      "en": "A religious denomination can set up and run its own trust to manage a temple, mosque or church and its charitable funds, deciding its own internal religious practices.",
+      "hi": "एक धार्मिक संप्रदाय अपने मंदिर, मस्जिद या चर्च और उसके धर्मार्थ कोष के प्रबंधन के लिए अपना स्वयं का ट्रस्ट स्थापित कर सकता है और चला सकता है, और अपने आंतरिक धार्मिक रीति-रिवाजों पर स्वयं निर्णय ले सकता है।",
+      "ta": "ஒரு மத பிரிவு, தனது கோயில், மசூதி அல்லது தேவாலயத்தையும் அதன் தொண்டு நிதியையும் நிர்வகிக்க தனது சொந்த அறக்கட்டளையை அமைத்து நடத்தலாம், தனது உள் மத வழக்கங்களை தானே தீர்மானிக்கலாம்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 26(b) protects a religious denomination's right to:",
+        "hi": "अनुच्छेद 26(b) एक धार्मिक संप्रदाय के किस अधिकार की रक्षा करता है?",
+        "ta": "அனுச்சேதம் 26(b) ஒரு மத பிரிவின் எந்த உரிமையை பாதுகாக்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Collect taxes from the general public",
+          "Manage its own affairs in matters of religion",
+          "Override state laws on public safety",
+          "Deny admission to its charitable hospitals"
+        ],
+        "hi": [
+          "आम जनता से कर वसूलना",
+          "धर्म से संबंधित मामलों में अपने स्वयं के कार्यों का प्रबंधन करना",
+          "सार्वजनिक सुरक्षा पर राज्य के कानूनों को निरस्त करना",
+          "अपने धर्मार्थ अस्पतालों में प्रवेश से इनकार करना"
+        ],
+        "ta": [
+          "பொது மக்களிடமிருந்து வரி வசூலித்தல்",
+          "மத விஷயங்களில் தனது சொந்த விவகாரங்களை நிர்வகித்தல்",
+          "பொது பாதுகாப்பு குறித்த மாநில சட்டங்களை மீறுதல்",
+          "தனது தொண்டு மருத்துவமனைகளில் சேர்க்கையை மறுத்தல்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 26(b) specifically protects a religious denomination's right to manage its own affairs in matters of religion, alongside the rights in (a), (c) and (d) to set up institutions and own property.",
+        "hi": "अनुच्छेद 26(b) विशेष रूप से एक धार्मिक संप्रदाय के धर्म से संबंधित मामलों में अपने कार्यों के प्रबंधन के अधिकार की रक्षा करता है, साथ ही (a), (c) और (d) में संस्थाएं स्थापित करने व संपत्ति रखने के अधिकार भी शामिल हैं।",
+        "ta": "அனுச்சேதம் 26(b), ஒரு மத பிரிவின் மத விஷயங்களில் தனது சொந்த விவகாரங்களை நிர்வகிக்கும் உரிமையை குறிப்பாக பாதுகாக்கிறது, இதனுடன் (a), (c), (d) ஆகியவற்றில் நிறுவனங்களை அமைக்கவும் சொத்து வைத்திருக்கவும் உரிமைகளும் உள்ளன."
+      }
+    }
+  },
+  {
+    "id": "art_27",
+    "number": "27",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Freedom as to payment of taxes for promotion of any particular religion",
+    "officialText": {
+      "en": "No person shall be compelled to pay any taxes, the proceeds of which are specifically appropriated in payment of expenses for the promotion or maintenance of any particular religion or religious denomination.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 27 stops the State from forcing anyone to pay a tax whose money is specifically earmarked to promote or maintain one particular religion or denomination. It keeps State funds religiously neutral, though general taxes used for broad public purposes that happen to benefit religious places too are not barred.",
+      "hi": "अनुच्छेद 27 राज्य को किसी व्यक्ति को ऐसा कर देने के लिए मजबूर करने से रोकता है जिसका पैसा विशेष रूप से किसी एक धर्म या संप्रदाय को बढ़ावा देने या बनाए रखने के लिए निर्धारित हो। यह राज्य के धन को धार्मिक रूप से तटस्थ रखता है, हालांकि सामान्य सार्वजनिक उद्देश्यों के लिए प्रयुक्त सामान्य कर, भले ही उनसे धार्मिक स्थलों को भी लाभ हो, प्रतिबंधित नहीं हैं।",
+      "ta": "அனுச்சேதம் 27, ஒரு குறிப்பிட்ட மதம் அல்லது பிரிவை மேம்படுத்த அல்லது பராமரிக்க என்றே ஒதுக்கப்பட்ட பணத்தை கொண்ட வரியை செலுத்த எவரையும் அரசு கட்டாயப்படுத்துவதை தடுக்கிறது. இது அரசின் நிதியை மத ரீதியாக நடுநிலையாக வைத்திருக்கிறது, இருப்பினும் பரந்த பொது நோக்கங்களுக்காக பயன்படுத்தப்படும் பொதுவான வரிகள், அவை மத இடங்களுக்கும் பயன் தந்தாலும், தடை செய்யப்படவில்லை."
+    },
+    "example": {
+      "en": "The government cannot create a special tax whose entire proceeds are given only to maintain temples of one religion, because that would force taxpayers of other faiths to fund it.",
+      "hi": "सरकार ऐसा कोई विशेष कर नहीं बना सकती जिसकी पूरी आय केवल एक धर्म के मंदिरों के रखरखाव के लिए दी जाए, क्योंकि इससे अन्य धर्मों के करदाताओं को इसे वित्तपोषित करने के लिए मजबूर होना पड़ेगा।",
+      "ta": "அரசு, ஒரு மதத்தின் கோயில்களை பராமரிக்க மட்டுமே முழுவதும் பயன்படுத்தப்படும் சிறப்பு வரியை உருவாக்க முடியாது, ஏனெனில் அது பிற மதங்களைச் சேர்ந்த வரி செலுத்துவோரை அதற்கு நிதியளிக்க கட்டாயப்படுத்தும்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 27 specifically prevents a tax from being used for what purpose?",
+        "hi": "अनुच्छेद 27 विशेष रूप से किसी कर के किस उद्देश्य के लिए उपयोग को रोकता है?",
+        "ta": "அனுச்சேதம் 27 குறிப்பாக எந்த நோக்கத்திற்காக வரி பயன்படுத்தப்படுவதைத் தடுக்கிறது?"
+      },
+      "options": {
+        "en": [
+          "General public infrastructure like roads",
+          "Promoting or maintaining one particular religion",
+          "National defence spending",
+          "Public healthcare for all citizens"
+        ],
+        "hi": [
+          "सड़कों जैसे सामान्य सार्वजनिक बुनियादी ढांचे",
+          "किसी एक विशेष धर्म को बढ़ावा देना या बनाए रखना",
+          "राष्ट्रीय रक्षा व्यय",
+          "सभी नागरिकों के लिए सार्वजनिक स्वास्थ्य सेवा"
+        ],
+        "ta": [
+          "சாலைகள் போன்ற பொது உள்கட்டமைப்பு",
+          "ஒரு குறிப்பிட்ட மதத்தை மேம்படுத்துதல் அல்லது பராமரித்தல்",
+          "தேசிய பாதுகாப்பு செலவு",
+          "அனைத்து குடிமக்களுக்கும் பொது சுகாதாரம்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 27 bars taxes whose proceeds are specifically appropriated for promoting or maintaining a particular religion or denomination, to keep the State secular in its finances.",
+        "hi": "अनुच्छेद 27 उन करों को प्रतिबंधित करता है जिनकी आय विशेष रूप से किसी विशेष धर्म या संप्रदाय को बढ़ावा देने या बनाए रखने के लिए निर्धारित हो, ताकि राज्य अपने वित्त में पंथनिरपेक्ष बना रहे।",
+        "ta": "அனுச்சேதம் 27, ஒரு குறிப்பிட்ட மதம் அல்லது பிரிவை மேம்படுத்த அல்லது பராமரிக்க என்றே ஒதுக்கப்பட்ட வரிகளைத் தடை செய்கிறது, இதனால் அரசு தனது நிதியில் மதச்சார்பற்றதாக இருக்கும்."
+      }
+    }
+  },
+  {
+    "id": "art_28",
+    "number": "28",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Freedom as to attendance at religious instruction or religious worship in certain educational institutions",
+    "officialText": {
+      "en": "(1) No religious instruction shall be provided in any educational institution wholly maintained out of State funds. (2) Nothing in clause (1) shall apply to an educational institution which is administered by the State but has been established under any endowment or trust which requires that religious instruction shall be imparted in such institution. (3) No person attending any educational institution recognised by the State or receiving aid out of State funds shall be required to take part in any religious instruction that may be imparted in such institution or to attend any religious worship that may be conducted in such institution or in any premises attached thereto unless such person or, if such person is a minor, his guardian has given his consent thereto.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 28 keeps religious instruction out of schools run entirely on State funds, while making an exception for State-administered institutions set up under an older religious trust or endowment. In any State-recognised or State-aided institution, nobody can be forced to attend religious teaching or worship without their (or, for a minor, their guardian's) consent.",
+      "hi": "अनुच्छेद 28 पूरी तरह राज्य के धन से चलने वाले स्कूलों में धार्मिक शिक्षा को रोकता है, जबकि किसी पुराने धार्मिक ट्रस्ट या बंदोबस्ती के तहत स्थापित राज्य-प्रशासित संस्थानों के लिए अपवाद बनाता है। किसी भी राज्य-मान्यता प्राप्त या राज्य-सहायता प्राप्त संस्थान में, किसी को भी उनकी (या नाबालिग होने पर उनके अभिभावक की) सहमति के बिना धार्मिक शिक्षा या पूजा में भाग लेने के लिए मजबूर नहीं किया जा सकता।",
+      "ta": "அனுச்சேதம் 28, முழுவதும் அரசு நிதியில் நடத்தப்படும் பள்ளிகளில் மத போதனையைத் தடுக்கிறது, ஆனால் பழைய மத அறக்கட்டளை அல்லது நன்கொடையின் கீழ் அமைக்கப்பட்ட அரசு நிர்வகிக்கும் நிறுவனங்களுக்கு விதிவிலக்கு அளிக்கிறது. அரசு அங்கீகரித்த அல்லது அரசு உதவி பெறும் எந்த நிறுவனத்திலும், ஒருவரின் (அல்லது சிறார் என்றால் அவரது பாதுகாவலரின்) ஒப்புதல் இல்லாமல் மத போதனை அல்லது வழிபாட்டில் பங்கேற்க எவரையும் கட்டாயப்படுத்த முடியாது."
+    },
+    "example": {
+      "en": "A fully government-funded school cannot hold compulsory prayer classes of one particular faith, but a government-aided school founded by a religious trust can offer religious teaching, as long as no student is forced to attend without consent.",
+      "hi": "पूरी तरह सरकारी धन से चलने वाला स्कूल किसी एक विशेष धर्म की अनिवार्य प्रार्थना कक्षाएं नहीं चला सकता, लेकिन किसी धार्मिक ट्रस्ट द्वारा स्थापित सरकारी सहायता प्राप्त स्कूल धार्मिक शिक्षा दे सकता है, जब तक किसी छात्र को सहमति के बिना उपस्थित होने के लिए मजबूर न किया जाए।",
+      "ta": "முழுவதும் அரசு நிதியில் நடத்தப்படும் பள்ளி ஒரு குறிப்பிட்ட மதத்தின் கட்டாய பிரார்த்தனை வகுப்புகளை நடத்த முடியாது, ஆனால் ஒரு மத அறக்கட்டளையால் நிறுவப்பட்ட அரசு உதவி பெறும் பள்ளி, எந்த மாணவரும் ஒப்புதல் இன்றி கலந்துகொள்ள கட்டாயப்படுத்தப்படாத வரை, மத போதனையை வழங்கலாம்."
+    },
+    "quiz": {
+      "question": {
+        "en": "In an educational institution wholly maintained out of State funds, Article 28(1) says religious instruction shall be:",
+        "hi": "पूरी तरह राज्य के धन से चलने वाले शैक्षणिक संस्थान में, अनुच्छेद 28(1) के अनुसार धार्मिक शिक्षा:",
+        "ta": "முழுவதும் அரசு நிதியில் நடத்தப்படும் ஒரு கல்வி நிறுவனத்தில், அனுச்சேதம் 28(1) படி மத போதனை:"
+      },
+      "options": {
+        "en": [
+          "Compulsory for all students",
+          "Not provided at all",
+          "Allowed only on weekends",
+          "Decided by the class teacher alone"
+        ],
+        "hi": [
+          "सभी छात्रों के लिए अनिवार्य",
+          "बिल्कुल नहीं दी जाएगी",
+          "केवल सप्ताहांत पर अनुमत",
+          "केवल कक्षा शिक्षक द्वारा तय"
+        ],
+        "ta": [
+          "அனைத்து மாணவர்களுக்கும் கட்டாயம்",
+          "முற்றிலும் வழங்கப்படாது",
+          "வார இறுதி நாட்களில் மட்டும் அனுமதி",
+          "வகுப்பு ஆசிரியரால் மட்டும் முடிவு செய்யப்படும்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 28(1) says no religious instruction shall be provided at all in an institution wholly maintained out of State funds; the exception in clause (2) applies only to State-administered institutions founded under an older religious endowment or trust.",
+        "hi": "अनुच्छेद 28(1) कहता है कि पूरी तरह राज्य के धन से चलने वाले संस्थान में कोई धार्मिक शिक्षा बिल्कुल नहीं दी जाएगी; खंड (2) का अपवाद केवल किसी पुरानी धार्मिक बंदोबस्ती या ट्रस्ट के तहत स्थापित राज्य-प्रशासित संस्थानों पर लागू होता है।",
+        "ta": "அனுச்சேதம் 28(1), முழுவதும் அரசு நிதியில் நடத்தப்படும் நிறுவனத்தில் எந்த மத போதனையும் வழங்கப்படாது என கூறுகிறது; பிரிவு (2)இன் விதிவிலக்கு பழைய மத நன்கொடை அல்லது அறக்கட்டளையின் கீழ் நிறுவப்பட்ட அரசு நிர்வகிக்கும் நிறுவனங்களுக்கு மட்டுமே பொருந்தும்."
+      }
+    }
+  },
+  {
+    "id": "art_29",
+    "number": "29",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Protection of interests of minorities",
+    "officialText": {
+      "en": "(1) Any section of the citizens residing in the territory of India or any part thereof having a distinct language, script or culture of its own shall have the right to conserve the same. (2) No citizen shall be denied admission into any educational institution maintained by the State or receiving aid out of State funds on grounds only of religion, race, caste, language or any of them.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 29 protects any group of citizens, anywhere in India, who have their own distinct language, script or culture, giving them the right to preserve it. It also bars denying any citizen admission to a State-run or State-aided educational institution only because of their religion, race, caste or language.",
+      "hi": "अनुच्छेद 29 भारत में कहीं भी, अपनी विशिष्ट भाषा, लिपि या संस्कृति रखने वाले नागरिकों के किसी भी समूह की रक्षा करता है, और उन्हें इसे संरक्षित रखने का अधिकार देता है। यह किसी भी नागरिक को केवल उसके धर्म, मूलवंश, जाति या भाषा के आधार पर राज्य द्वारा संचालित या राज्य-सहायता प्राप्त शैक्षणिक संस्थान में प्रवेश से वंचित करने पर भी रोक लगाता है।",
+      "ta": "அனுச்சேதம் 29, இந்தியாவில் எங்கு வாழ்ந்தாலும், தனது சொந்த மொழி, எழுத்து அல்லது கலாச்சாரத்தைக் கொண்ட குடிமக்களின் எந்த குழுவையும் பாதுகாக்கிறது, அதை பாதுகாக்க அவர்களுக்கு உரிமை அளிக்கிறது. மதம், இனம், சாதி அல்லது மொழியின் அடிப்படையில் மட்டும் ஒரு குடிமகனை அரசு நடத்தும் அல்லது அரசு உதவி பெறும் கல்வி நிறுவனத்தில் சேர்க்கையை மறுப்பதையும் இது தடுக்கிறது."
+    },
+    "example": {
+      "en": "A linguistic community can run schools and cultural associations to keep its language and traditions alive, and a State university cannot reject a qualified student's application just because of their caste.",
+      "hi": "एक भाषाई समुदाय अपनी भाषा और परंपराओं को जीवित रखने के लिए स्कूल और सांस्कृतिक संघ चला सकता है, और एक राज्य विश्वविद्यालय किसी योग्य छात्र के आवेदन को केवल उसकी जाति के कारण अस्वीकार नहीं कर सकता।",
+      "ta": "ஒரு மொழி சமூகம் தனது மொழி மற்றும் பாரம்பரியங்களை உயிர்ப்புடன் வைத்திருக்க பள்ளிகள் மற்றும் கலாச்சார சங்கங்களை நடத்தலாம், ஒரு மாநில பல்கலைக்கழகம் தகுதியுள்ள மாணவரின் விண்ணப்பத்தை அவரது சாதியின் காரணமாக மட்டும் நிராகரிக்க முடியாது."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 29(2) bars denial of admission to a State-maintained or State-aided educational institution on grounds only of:",
+        "hi": "अनुच्छेद 29(2) राज्य-संचालित या राज्य-सहायता प्राप्त शैक्षणिक संस्थान में प्रवेश से इनकार को किन आधारों पर रोकता है?",
+        "ta": "அனுச்சேதம் 29(2), அரசு நடத்தும் அல்லது அரசு உதவி பெறும் கல்வி நிறுவனத்தில் சேர்க்கையை மறுப்பதை எந்த அடிப்படையில் தடுக்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Only academic marks",
+          "Religion, race, caste or language alone",
+          "Age of the applicant",
+          "Distance of the applicant's home from the school"
+        ],
+        "hi": [
+          "केवल शैक्षणिक अंक",
+          "केवल धर्म, मूलवंश, जाति या भाषा",
+          "आवेदक की आयु",
+          "आवेदक के घर से स्कूल की दूरी"
+        ],
+        "ta": [
+          "கல்வி மதிப்பெண்கள் மட்டும்",
+          "மதம், இனம், சாதி அல்லது மொழி மட்டும்",
+          "விண்ணப்பதாரரின் வயது",
+          "விண்ணப்பதாரரின் வீட்டிலிருந்து பள்ளிக்கான தூரம்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 29(2) specifically prohibits denying admission to a State-maintained or State-aided institution on grounds only of religion, race, caste, language or any of them.",
+        "hi": "अनुच्छेद 29(2) विशेष रूप से राज्य-संचालित या राज्य-सहायता प्राप्त संस्थान में केवल धर्म, मूलवंश, जाति, भाषा या इनमें से किसी के आधार पर प्रवेश से इनकार को प्रतिबंधित करता है।",
+        "ta": "அனுச்சேதம் 29(2), அரசு நடத்தும் அல்லது அரசு உதவி பெறும் நிறுவனத்தில் மதம், இனம், சாதி, மொழி அல்லது இவற்றில் ஏதேனும் ஒன்றின் அடிப்படையில் மட்டும் சேர்க்கையை மறுப்பதை குறிப்பாக தடை செய்கிறது."
+      }
+    }
+  },
+  {
+    "id": "art_30",
+    "number": "30",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Right of minorities to establish and administer educational institutions",
+    "officialText": {
+      "en": "(1) All minorities, whether based on religion or language, shall have the right to establish and administer educational institutions of their choice. (1A) In making any law providing for the compulsory acquisition of any property of an educational institution established and administered by a minority, referred to in clause (1), the State shall ensure that the amount fixed by or determined under such law for the acquisition of such property is such as would not restrict or abrogate the right guaranteed under that clause. (2) The State shall not, in granting aid to educational institutions, discriminate against any educational institution on the ground that it is under the management of a minority, whether based on religion or language.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 30 gives every religious or linguistic minority the right to set up and run its own educational institutions. If the State ever acquires such an institution's property, it must pay a fair amount that does not effectively destroy this right. The State also cannot discriminate against minority-run institutions when giving out financial aid.",
+      "hi": "अनुच्छेद 30 हर धार्मिक या भाषाई अल्पसंख्यक को अपनी स्वयं की शैक्षणिक संस्थाएं स्थापित करने और चलाने का अधिकार देता है। यदि राज्य कभी ऐसी संस्था की संपत्ति का अधिग्रहण करता है, तो उसे उचित राशि देनी होगी जो इस अधिकार को प्रभावी रूप से समाप्त न करे। राज्य वित्तीय सहायता देते समय अल्पसंख्यक द्वारा संचालित संस्थानों के विरुद्ध भेदभाव भी नहीं कर सकता।",
+      "ta": "அனுச்சேதம் 30, ஒவ்வொரு மத அல்லது மொழி சிறுபான்மையினருக்கும் தனது சொந்த கல்வி நிறுவனங்களை அமைத்து நடத்தும் உரிமையை அளிக்கிறது. அரசு அத்தகைய நிறுவனத்தின் சொத்தை ஒருபோதும் கையகப்படுத்தினால், இந்த உரிமையை திறம்பட அழிக்காத நியாயமான தொகையை அது செலுத்த வேண்டும். நிதி உதவி வழங்கும்போது சிறுபான்மையினர் நடத்தும் நிறுவனங்களுக்கு எதிராக அரசு பாகுபாடு காட்டவும் முடியாது."
+    },
+    "example": {
+      "en": "A linguistic minority community can establish its own school to teach in its mother tongue, and the government must consider that school for aid on the same terms as any other school.",
+      "hi": "एक भाषाई अल्पसंख्यक समुदाय अपनी मातृभाषा में पढ़ाने के लिए अपना स्कूल स्थापित कर सकता है, और सरकार को उस स्कूल पर किसी भी अन्य स्कूल के समान शर्तों पर सहायता के लिए विचार करना होगा।",
+      "ta": "ஒரு மொழி சிறுபான்மை சமூகம் தனது தாய்மொழியில் கற்பிக்க தனது சொந்த பள்ளியை அமைக்கலாம், அரசு அந்த பள்ளியை மற்ற பள்ளிகளைப் போலவே உதவிக்காக பரிசீலிக்க வேண்டும்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 30 protects the right of which groups to establish and administer their own educational institutions?",
+        "hi": "अनुच्छेद 30 किन समूहों के अपनी स्वयं की शैक्षणिक संस्थाएं स्थापित करने और चलाने के अधिकार की रक्षा करता है?",
+        "ta": "அனுச்சேதம் 30, எந்த குழுக்களுக்கு தங்கள் சொந்த கல்வி நிறுவனங்களை அமைத்து நடத்தும் உரிமையை பாதுகாக்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Only State governments",
+          "Religious and linguistic minorities",
+          "Only the Union government",
+          "Any private business house"
+        ],
+        "hi": [
+          "केवल राज्य सरकारें",
+          "धार्मिक और भाषाई अल्पसंख्यक",
+          "केवल केंद्र सरकार",
+          "कोई भी निजी व्यावसायिक समूह"
+        ],
+        "ta": [
+          "மாநில அரசுகள் மட்டும்",
+          "மத மற்றும் மொழி சிறுபான்மையினர்",
+          "யூனியன் அரசு மட்டும்",
+          "எந்த தனியார் வணிக நிறுவனமும்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 30(1) specifically protects the right of religious and linguistic minorities to establish and administer educational institutions of their choice.",
+        "hi": "अनुच्छेद 30(1) विशेष रूप से धार्मिक और भाषाई अल्पसंख्यकों के अपनी पसंद की शैक्षणिक संस्थाएं स्थापित करने और चलाने के अधिकार की रक्षा करता है।",
+        "ta": "அனுச்சேதம் 30(1), மத மற்றும் மொழி சிறுபான்மையினர் தங்கள் விருப்பப்படி கல்வி நிறுவனங்களை அமைத்து நடத்தும் உரிமையை குறிப்பாக பாதுகாக்கிறது."
+      }
+    }
+  },
+  {
+    "id": "art_31a",
+    "number": "31A",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Saving of laws providing for acquisition of estates, etc.",
+    "officialText": {
+      "en": "(1) Notwithstanding anything contained in article 13, no law providing for— (a) the acquisition by the State of any estate or of any rights therein or the extinguishment or modification of any such rights, or (b) the taking over of the management of any property by the State for a limited period either in the public interest or in order to secure the proper management of the property, or (c) the amalgamation of two or more corporations either in the public interest or in order to secure the proper management of any of the corporations, or (d) the extinguishment or modification of any rights of managing agents, secretaries and treasurers, managing directors, directors or managers of corporations, or of any voting rights of shareholders thereof, or (e) the extinguishment or modification of any rights accruing by virtue of any agreement, lease or licence for the purpose of searching for, or winning, any mineral or mineral oil, or the premature termination or cancellation of any such agreement, lease or licence, shall be deemed to be void on the ground that it is inconsistent with, or takes away or abridges any of the rights conferred by article 14 or article 19: Provided that where such law is a law made by the Legislature of a State, the provisions of this article shall not apply thereto unless such law, having been reserved for the consideration of the President, has received his assent: Provided further that where any law makes any provision for the acquisition by the State of any estate and where any land comprised therein is held by a person under his personal cultivation, it shall not be lawful for the State to acquire any portion of such land as is within the ceiling limit applicable to him under any law for the time being in force or any building or structure standing thereon or appurtenant thereto, unless the law relating to the acquisition of such land, building or structure, provides for payment of compensation at a rate which shall not be less than the market value thereof. (2) In this article,— (a) the expression \"estate\" shall, in relation to any local area, have the same meaning as that expression or its local equivalent has in the existing law relating to land tenures in force in that area and shall also include— (i) any jagir, inam or muafi or other similar grant and in the States of Tamil Nadu and Kerala, any janmam right; (ii) any land held under ryotwari settlement; (iii) any land held or let for purposes of agriculture or for purposes ancillary thereto, including waste land, forest land, land for pasture or sites of buildings and other structures occupied by cultivators of land, agricultural labourers and village artisans; (b) the expression \"rights\", in relation to an estate, shall include any rights vesting in a proprietor, sub-proprietor, under-proprietor, tenure-holder, raiyat, under-raiyat or other intermediary and any rights or privileges in respect of land revenue.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 31A protects agrarian reform laws - such as abolishing large estates (zamindari), taking over mismanaged property, or amalgamating corporations - from being struck down merely for conflicting with the right to equality (Article 14) or the freedoms in Article 19. It still requires fair compensation for land under a person's own cultivation within the legal ceiling limit.",
+      "hi": "अनुच्छेद 31A कृषि सुधार कानूनों की रक्षा करता है - जैसे बड़ी जमींदारी समाप्त करना, कुप्रबंधित संपत्ति का अधिग्रहण करना, या निगमों का विलय करना - इन्हें केवल समानता के अधिकार (अनुच्छेद 14) या अनुच्छेद 19 की स्वतंत्रताओं से टकराने के कारण रद्द होने से बचाता है। यह फिर भी कानूनी सीमा के भीतर व्यक्ति की स्वयं की खेती वाली भूमि के लिए उचित मुआवजे की मांग करता है।",
+      "ta": "அனுச்சேதம் 31A, வேளாண் சீர்திருத்தச் சட்டங்களை - பெரிய நிலப்பிரபுத்துவத்தை (ஜமீன்தாரி) ஒழித்தல், தவறாக நிர்வகிக்கப்படும் சொத்தை கையகப்படுத்துதல், அல்லது நிறுவனங்களை இணைத்தல் போன்றவை - சமத்துவ உரிமை (அனுச்சேதம் 14) அல்லது அனுச்சேதம் 19இன் சுதந்திரங்களுடன் முரண்படுவதால் மட்டும் ரத்து செய்யப்படுவதிலிருந்து பாதுகாக்கிறது. இருப்பினும், சட்டப்பூர்வ வரம்புக்குள் ஒருவர் சொந்தமாக பயிரிடும் நிலத்திற்கு நியாயமான இழப்பீட்டை இது கோருகிறது."
+    },
+    "example": {
+      "en": "A State law that abolishes the zamindari system and redistributes large estates to landless farmers cannot be struck down simply because a former zamindar claims it violates his right to equality or property.",
+      "hi": "जमींदारी प्रथा को समाप्त कर बड़ी जमींदारियों को भूमिहीन किसानों में पुनर्वितरित करने वाला राज्य कानून केवल इसलिए रद्द नहीं किया जा सकता कि किसी पूर्व जमींदार का दावा है कि यह उसके समानता या संपत्ति के अधिकार का उल्लंघन करता है।",
+      "ta": "ஜமீன்தாரி முறையை ஒழித்து பெரிய நிலங்களை நிலமற்ற விவசாயிகளுக்கு மறுபங்கீடு செய்யும் மாநில சட்டம், ஒரு முன்னாள் ஜமீன்தார் அது தனது சமத்துவம் அல்லது சொத்துரிமையை மீறுகிறது எனக் கூறுவதால் மட்டும் ரத்து செய்யப்பட முடியாது."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 31A primarily shields which kind of laws from challenge under Articles 14 and 19?",
+        "hi": "अनुच्छेद 31A मुख्य रूप से किस प्रकार के कानूनों को अनुच्छेद 14 और 19 के तहत चुनौती से बचाता है?",
+        "ta": "அனுச்சேதம் 31A முதன்மையாக எந்த வகை சட்டங்களை அனுச்சேதம் 14 மற்றும் 19இன் கீழ் சவாலிலிருந்து பாதுகாக்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Laws banning free speech",
+          "Agrarian reform laws like estate acquisition",
+          "Laws regulating elections",
+          "Laws about foreign treaties"
+        ],
+        "hi": [
+          "वाक्-स्वतंत्रता पर प्रतिबंध लगाने वाले कानून",
+          "जमींदारी उन्मूलन जैसे कृषि सुधार कानून",
+          "चुनाव को विनियमित करने वाले कानून",
+          "विदेशी संधियों से जुड़े कानून"
+        ],
+        "ta": [
+          "பேச்சு சுதந்திரத்தை தடை செய்யும் சட்டங்கள்",
+          "நிலம் கையகப்படுத்துதல் போன்ற வேளாண் சீர்திருத்தச் சட்டங்கள்",
+          "தேர்தல்களை ஒழுங்குபடுத்தும் சட்டங்கள்",
+          "வெளிநாட்டு ஒப்பந்தங்கள் பற்றிய சட்டங்கள்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 31A was inserted mainly to protect agrarian reform and estate-acquisition laws (and related matters like taking over corporations) from being struck down for violating Articles 14 or 19.",
+        "hi": "अनुच्छेद 31A मुख्य रूप से कृषि सुधार और जमींदारी अधिग्रहण कानूनों (और निगमों के अधिग्रहण जैसे संबंधित मामलों) को अनुच्छेद 14 या 19 के उल्लंघन के लिए रद्द होने से बचाने हेतु जोड़ा गया था।",
+        "ta": "அனுச்சேதம் 31A, முக்கியமாக வேளாண் சீர்திருத்தம் மற்றும் நில கையகப்படுத்தல் சட்டங்களை (மற்றும் நிறுவனங்களை கையகப்படுத்துதல் போன்ற தொடர்புடைய விஷயங்களை) அனுச்சேதம் 14 அல்லது 19 மீறல் என ரத்து செய்யப்படுவதிலிருந்து பாதுகாக்க சேர்க்கப்பட்டது."
+      }
+    }
+  },
+  {
+    "id": "art_31b",
+    "number": "31B",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Validation of certain Acts and Regulations",
+    "officialText": {
+      "en": "Without prejudice to the generality of the provisions contained in article 31A, none of the Acts and Regulations specified in the Ninth Schedule nor any of the provisions thereof shall be deemed to be void, or ever to have become void, on the ground that such Act, Regulation or provision is inconsistent with, or takes away or abridges any of the rights conferred by, any provisions of this Part, and notwithstanding any judgment, decree or order of any court or Tribunal to the contrary, each of the said Acts and Regulations shall, subject to the power of any competent Legislature to repeal or amend it, continue in force.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 31B protects laws listed in the Ninth Schedule of the Constitution from being challenged as void for violating fundamental rights in Part III. However, the Supreme Court has held (in I.R. Coelho, 2007) that even Ninth Schedule laws can still be examined if they damage the Constitution's 'basic structure'.",
+      "hi": "अनुच्छेद 31B संविधान की नौवीं अनुसूची में सूचीबद्ध कानूनों को भाग III में दिए गए मौलिक अधिकारों के उल्लंघन के लिए शून्य घोषित किए जाने की चुनौती से बचाता है। हालांकि, सर्वोच्च न्यायालय ने (आई.आर. कोएलो, 2007 मामले में) कहा है कि नौवीं अनुसूची के कानूनों की भी जांच की जा सकती है यदि वे संविधान के 'मूल ढांचे' को नुकसान पहुंचाते हैं।",
+      "ta": "அனுச்சேதம் 31B, அரசியலமைப்பின் ஒன்பதாவது அட்டவணையில் பட்டியலிடப்பட்ட சட்டங்களை, பகுதி III இல் உள்ள அடிப்படை உரிமைகளை மீறுவதாக செல்லாது என சவாலிலிருந்து பாதுகாக்கிறது. இருப்பினும், ஒன்பதாவது அட்டவணை சட்டங்கள் கூட அரசியலமைப்பின் 'அடிப்படை அமைப்பை' சேதப்படுத்தினால் அவற்றை பரிசீலிக்க முடியும் என உச்ச நீதிமன்றம் (ஐ.ஆர். கோயில்ஹோ, 2007) தீர்ப்பளித்துள்ளது."
+    },
+    "example": {
+      "en": "Various land reform laws placed in the Ninth Schedule cannot be struck down merely for violating a fundamental right, though courts can still review them if they harm the Constitution's basic structure.",
+      "hi": "नौवीं अनुसूची में रखे गए विभिन्न भूमि सुधार कानूनों को केवल किसी मौलिक अधिकार के उल्लंघन के कारण रद्द नहीं किया जा सकता, हालांकि यदि वे संविधान के मूल ढांचे को नुकसान पहुंचाते हैं तो अदालतें उनकी समीक्षा कर सकती हैं।",
+      "ta": "ஒன்பதாவது அட்டவணையில் வைக்கப்பட்ட பல்வேறு நில சீர்திருத்தச் சட்டங்களை, ஒரு அடிப்படை உரிமையை மீறுவதால் மட்டும் ரத்து செய்ய முடியாது, இருப்பினும் அவை அரசியலமைப்பின் அடிப்படை அமைப்பிற்கு சேதம் விளைவித்தால் நீதிமன்றங்கள் அவற்றை மறுஆய்வு செய்யலாம்."
+    },
+    "quiz": {
+      "question": {
+        "en": "What protection does Article 31B give to laws listed in the Ninth Schedule?",
+        "hi": "अनुच्छेद 31B नौवीं अनुसूची में सूचीबद्ध कानूनों को क्या सुरक्षा देता है?",
+        "ta": "ஒன்பதாவது அட்டவணையில் பட்டியலிடப்பட்ட சட்டங்களுக்கு அனுச்சேதம் 31B என்ன பாதுகாப்பை அளிக்கிறது?"
+      },
+      "options": {
+        "en": [
+          "They cannot be amended by Parliament at all",
+          "They are shielded from being voided for inconsistency with Part III rights",
+          "They automatically become part of the Preamble",
+          "They can never be reviewed by any court for any reason"
+        ],
+        "hi": [
+          "उन्हें संसद द्वारा बिल्कुल भी संशोधित नहीं किया जा सकता",
+          "उन्हें भाग III के अधिकारों से असंगति के कारण शून्य होने से बचाया जाता है",
+          "वे स्वतः उद्देशिका का हिस्सा बन जाते हैं",
+          "उनकी किसी भी कारण से किसी भी अदालत द्वारा समीक्षा कभी नहीं हो सकती"
+        ],
+        "ta": [
+          "அவற்றை பாராளுமன்றம் முற்றிலும் திருத்த முடியாது",
+          "பகுதி III உரிமைகளுடன் முரண்பாட்டிற்காக அவை செல்லாததாக்கப்படுவதிலிருந்து பாதுகாக்கப்படுகின்றன",
+          "அவை தானாகவே முகவுரையின் பகுதியாகிவிடும்",
+          "எந்த காரணத்திற்காகவும் எந்த நீதிமன்றமும் அவற்றை ஒருபோதும் மறுஆய்வு செய்ய முடியாது"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 31B shields Acts and Regulations in the Ninth Schedule from being deemed void for inconsistency with Part III rights; it does not make them permanently immune from all judicial review (the basic structure doctrine still applies) and Parliament can still repeal or amend them.",
+        "hi": "अनुच्छेद 31B नौवीं अनुसूची के अधिनियमों व विनियमों को भाग III के अधिकारों से असंगति के कारण शून्य घोषित होने से बचाता है; यह उन्हें हर प्रकार की न्यायिक समीक्षा से स्थायी रूप से मुक्त नहीं करता (मूल ढांचा सिद्धांत फिर भी लागू होता है) और संसद उन्हें अभी भी निरस्त या संशोधित कर सकती है।",
+        "ta": "அனுச்சேதம் 31B, ஒன்பதாவது அட்டவணையில் உள்ள சட்டங்கள் மற்றும் விதிமுறைகளை பகுதி III உரிமைகளுடன் முரண்பாட்டிற்காக செல்லாததாக்கப்படுவதிலிருந்து பாதுகாக்கிறது; இது அவற்றை அனைத்து நீதித்துறை மறுஆய்விலிருந்தும் நிரந்தரமாக விலக்கவில்லை (அடிப்படை அமைப்புக் கோட்பாடு இன்னும் பொருந்தும்), பாராளுமன்றம் அவற்றை இன்னும் ரத்து செய்யவோ திருத்தவோ முடியும்."
+      }
+    }
+  },
+  {
+    "id": "art_31c",
+    "number": "31C",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Saving of laws giving effect to certain directive principles",
+    "officialText": {
+      "en": "Notwithstanding anything contained in article 13, no law giving effect to the policy of the State towards securing all or any of the principles laid down in Part IV shall be deemed to be void on the ground that it is inconsistent with, or takes away or abridges any of the rights conferred by article 14 or article 19; and no law containing a declaration that it is for giving effect to such policy shall be called in question in any court on the ground that it does not give effect to such policy: Provided that where such law is made by the Legislature of a State, the provisions of this article shall not apply thereto unless such law, having been reserved for the consideration of the President, has received his assent.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 31C protects laws that implement the Directive Principles of State Policy (Part IV) from being struck down for conflicting with the right to equality (Article 14) or the freedoms in Article 19. The Supreme Court's Minerva Mills judgment (1980) held that completely barring judicial review of such laws would damage the Constitution's basic structure, so courts can still examine whether a law genuinely gives effect to a directive principle.",
+      "hi": "अनुच्छेद 31C राज्य के नीति निदेशक तत्वों (भाग IV) को लागू करने वाले कानूनों को समानता के अधिकार (अनुच्छेद 14) या अनुच्छेद 19 की स्वतंत्रताओं से टकराने के कारण रद्द होने से बचाता है। सर्वोच्च न्यायालय के मिनर्वा मिल्स निर्णय (1980) ने कहा कि ऐसे कानूनों की न्यायिक समीक्षा को पूरी तरह रोकना संविधान के मूल ढांचे को नुकसान पहुंचाएगा, इसलिए अदालतें यह जांच सकती हैं कि कोई कानून वास्तव में किसी निदेशक तत्व को लागू करता है या नहीं।",
+      "ta": "அனுச்சேதம் 31C, மாநில கொள்கையின் வழிகாட்டுதல் நெறிமுறைகளை (பகுதி IV) அமல்படுத்தும் சட்டங்களை சமத்துவ உரிமை (அனுச்சேதம் 14) அல்லது அனுச்சேதம் 19இன் சுதந்திரங்களுடன் முரண்படுவதால் ரத்து செய்யப்படுவதிலிருந்து பாதுகாக்கிறது. உச்ச நீதிமன்றத்தின் மினர்வா மில்ஸ் தீர்ப்பு (1980), இத்தகைய சட்டங்களின் நீதித்துறை மறுஆய்வை முற்றிலும் தடுப்பது அரசியலமைப்பின் அடிப்படை அமைப்பிற்கு சேதம் விளைவிக்கும் என தீர்ப்பளித்தது, எனவே ஒரு சட்டம் உண்மையிலேயே ஒரு வழிகாட்டுதல் நெறிமுறையை அமல்படுத்துகிறதா எனப் பரிசோதிக்க நீதிமன்றங்களால் முடியும்."
+    },
+    "example": {
+      "en": "A law redistributing concentrated wealth for the common good, to fulfil the directive principle in Article 39(b)-(c), is protected from being struck down merely for affecting the right to equality.",
+      "hi": "अनुच्छेद 39(b)-(c) के निदेशक तत्व को पूरा करने के लिए सामूहिक भलाई हेतु केंद्रित धन का पुनर्वितरण करने वाला कानून, समानता के अधिकार को प्रभावित करने मात्र से रद्द होने से बचाया जाता है।",
+      "ta": "அனுச்சேதம் 39(b)-(c) இன் வழிகாட்டுதல் நெறிமுறையை நிறைவேற்ற, பொது நலனுக்காக குவிந்த செல்வத்தை மறுபங்கீடு செய்யும் சட்டம், சமத்துவ உரிமையை பாதிப்பதால் மட்டும் ரத்து செய்யப்படுவதிலிருந்து பாதுகாக்கப்படுகிறது."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 31C shields laws that give effect to which part of the Constitution from challenge under Articles 14 and 19?",
+        "hi": "अनुच्छेद 31C संविधान के किस भाग को लागू करने वाले कानूनों को अनुच्छेद 14 और 19 के तहत चुनौती से बचाता है?",
+        "ta": "அனுச்சேதம் 31C, அரசியலமைப்பின் எந்த பகுதியை அமல்படுத்தும் சட்டங்களை அனுச்சேதம் 14, 19இன் கீழ் சவாலிலிருந்து பாதுகாக்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Part IV - the Directive Principles of State Policy",
+          "Part II - Citizenship",
+          "Part V - the Union",
+          "Part XX - Amendment of the Constitution"
+        ],
+        "hi": [
+          "भाग IV - राज्य के नीति निदेशक तत्व",
+          "भाग II - नागरिकता",
+          "भाग V - संघ",
+          "भाग XX - संविधान का संशोधन"
+        ],
+        "ta": [
+          "பகுதி IV - மாநில கொள்கையின் வழிகாட்டுதல் நெறிமுறைகள்",
+          "பகுதி II - குடியுரிமை",
+          "பகுதி V - யூனியன்",
+          "பகுதி XX - அரசியலமைப்பு திருத்தம்"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 31C protects laws giving effect to the Directive Principles of State Policy in Part IV from being voided for inconsistency with Articles 14 or 19, subject to judicial review for basic structure as clarified in Minerva Mills (1980).",
+        "hi": "अनुच्छेद 31C भाग IV के राज्य नीति निदेशक तत्वों को लागू करने वाले कानूनों को अनुच्छेद 14 या 19 से असंगति के कारण शून्य होने से बचाता है, जो मिनर्वा मिल्स (1980) में स्पष्ट किए गए मूल ढांचे की न्यायिक समीक्षा के अधीन है।",
+        "ta": "அனுச்சேதம் 31C, பகுதி IV இன் மாநில கொள்கை வழிகாட்டுதல் நெறிமுறைகளை அமல்படுத்தும் சட்டங்களை அனுச்சேதம் 14 அல்லது 19 உடனான முரண்பாட்டிற்காக செல்லாததாக்கப்படுவதிலிருந்து பாதுகாக்கிறது, இது மினர்வா மில்ஸ் (1980) இல் தெளிவுபடுத்தப்பட்டபடி அடிப்படை அமைப்பு நீதித்துறை மறுஆய்வுக்கு உட்பட்டது."
+      }
+    }
+  },
+  {
+    "id": "art_32",
+    "number": "32",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Remedies for enforcement of rights conferred by this Part",
+    "officialText": {
+      "en": "(1) The right to move the Supreme Court by appropriate proceedings for the enforcement of the rights conferred by this Part is guaranteed. (2) The Supreme Court shall have power to issue directions or orders or writs, including writs in the nature of habeas corpus, mandamus, prohibition, quo warranto and certiorari, whichever may be appropriate, for the enforcement of any of the rights conferred by this Part. (3) Without prejudice to the powers conferred on the Supreme Court by clauses (1) and (2), Parliament may by law empower any other court to exercise within the local limits of its jurisdiction all or any of the powers exercisable by the Supreme Court under clause (2). (4) The right guaranteed by this article shall not be suspended except as otherwise provided for by this Constitution.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 32 lets any person go directly to the Supreme Court to enforce their fundamental rights, and empowers the Court to issue writs like habeas corpus (to free someone unlawfully detained) or mandamus (to order a public authority to do its duty). Dr. B.R. Ambedkar called this article the 'heart and soul' of the Constitution because it makes every other fundamental right enforceable.",
+      "hi": "अनुच्छेद 32 किसी भी व्यक्ति को अपने मौलिक अधिकारों को लागू कराने के लिए सीधे सर्वोच्च न्यायालय जाने की अनुमति देता है, और न्यायालय को बंदी प्रत्यक्षीकरण (गैरकानूनी रूप से हिरासत में लिए गए व्यक्ति को मुक्त कराने के लिए) या परमादेश (किसी सार्वजनिक प्राधिकरण को अपना कर्तव्य निभाने का आदेश देने के लिए) जैसे रिट जारी करने की शक्ति देता है। डॉ. बी.आर. अंबेडकर ने इस अनुच्छेद को संविधान की 'आत्मा और हृदय' कहा क्योंकि यह हर अन्य मौलिक अधिकार को प्रवर्तनीय बनाता है।",
+      "ta": "அனுச்சேதம் 32, எவரும் தங்கள் அடிப்படை உரிமைகளை அமல்படுத்த நேரடியாக உச்ச நீதிமன்றத்திற்கு செல்ல அனுமதிக்கிறது, மேலும் ஹேபியஸ் கார்பஸ் (சட்டவிரோதமாக தடுக்கப்பட்டவரை விடுவிக்க) அல்லது மேண்டமஸ் (ஒரு பொது அதிகாரத்தை தனது கடமையை செய்ய உத்தரவிட) போன்ற ரிட்டுகளை வழங்க நீதிமன்றத்திற்கு அதிகாரம் அளிக்கிறது. டாக்டர் பி.ஆர். அம்பேத்கர் இந்த அனுச்சேதத்தை அரசியலமைப்பின் 'இதயமும் உயிரும்' என்று அழைத்தார், ஏனெனில் இது மற்ற ஒவ்வொரு அடிப்படை உரிமையையும் அமல்படுத்தக்கூடியதாக்குகிறது."
+    },
+    "example": {
+      "en": "If police illegally detain someone beyond the permitted time, their family can file a habeas corpus petition directly in the Supreme Court under Article 32 to secure their release.",
+      "hi": "यदि पुलिस किसी व्यक्ति को अनुमत समय से अधिक समय तक गैरकानूनी रूप से हिरासत में रखती है, तो उसका परिवार उसकी रिहाई सुनिश्चित करने के लिए अनुच्छेद 32 के तहत सीधे सर्वोच्च न्यायालय में बंदी प्रत्यक्षीकरण याचिका दायर कर सकता है।",
+      "ta": "காவல்துறை ஒருவரை அனுமதிக்கப்பட்ட நேரத்தை விட அதிகமாக சட்டவிரோதமாக தடுத்து வைத்தால், அவரது குடும்பம் அவரை விடுவிக்க அனுச்சேதம் 32இன் கீழ் நேரடியாக உச்ச நீதிமன்றத்தில் ஹேபியஸ் கார்பஸ் மனுவை தாக்கல் செய்யலாம்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Who famously called Article 32 the 'heart and soul' of the Constitution?",
+        "hi": "अनुच्छेद 32 को संविधान की 'आत्मा और हृदय' किसने प्रसिद्ध रूप से कहा था?",
+        "ta": "அனுச்சேதம் 32ஐ அரசியலமைப்பின் 'இதயமும் உயிரும்' என்று புகழ்பெற்ற முறையில் அழைத்தவர் யார்?"
+      },
+      "options": {
+        "en": [
+          "Mahatma Gandhi",
+          "Dr. B.R. Ambedkar",
+          "Jawaharlal Nehru",
+          "Sardar Vallabhbhai Patel"
+        ],
+        "hi": [
+          "महात्मा गांधी",
+          "डॉ. बी.आर. अंबेडकर",
+          "जवाहरलाल नेहरू",
+          "सरदार वल्लभभाई पटेल"
+        ],
+        "ta": [
+          "மகாத்மா காந்தி",
+          "டாக்டர் பி.ஆர். அம்பேத்கர்",
+          "ஜவஹர்லால் நேரு",
+          "சர்தார் வல்லபபாய் படேல்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Dr. B.R. Ambedkar, chairman of the Drafting Committee, described Article 32 as the 'heart and soul' of the Constitution because it guarantees a direct remedy for the enforcement of all fundamental rights.",
+        "hi": "प्रारूप समिति के अध्यक्ष डॉ. बी.आर. अंबेडकर ने अनुच्छेद 32 को संविधान की 'आत्मा और हृदय' बताया क्योंकि यह सभी मौलिक अधिकारों को लागू कराने के लिए सीधा उपचार सुनिश्चित करता है।",
+        "ta": "வரைவுக் குழுவின் தலைவரான டாக்டர் பி.ஆர். அம்பேத்கர், அனுச்சேதம் 32ஐ அரசியலமைப்பின் 'இதயமும் உயிரும்' என விவரித்தார், ஏனெனில் இது அனைத்து அடிப்படை உரிமைகளையும் அமல்படுத்த நேரடி தீர்வை உறுதி செய்கிறது."
+      }
+    }
+  },
+  {
+    "id": "art_33",
+    "number": "33",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Power of Parliament to modify the rights conferred by this Part in their application to Forces, etc.",
+    "officialText": {
+      "en": "Parliament may, by law, determine to what extent any of the rights conferred by this Part shall, in their application to,— (a) the members of the Armed Forces; or (b) the members of the Forces charged with the maintenance of public order; or (c) persons employed in any bureau or other organisation established by the State for purposes of intelligence or counter intelligence; or (d) person employed in, or in connection with, the telecommunication systems set up for the purposes of any Force, bureau or organisation referred to in clauses (a) to (c), be restricted or abrogated so as to ensure the proper discharge of their duties and the maintenance of discipline among them.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 33 lets Parliament restrict or remove certain fundamental rights for members of the Armed Forces, police forces maintaining public order, intelligence agencies, and related communication staff, so that discipline and effective duty are not undermined.",
+      "hi": "अनुच्छेद 33 संसद को सशस्त्र बलों, सार्वजनिक व्यवस्था बनाए रखने वाले पुलिस बलों, खुफिया एजेंसियों और संबंधित संचार कर्मचारियों के लिए कुछ मौलिक अधिकारों को प्रतिबंधित या समाप्त करने की अनुमति देता है, ताकि अनुशासन और प्रभावी कर्तव्य-निर्वहन में बाधा न आए।",
+      "ta": "அனுச்சேதம் 33, இராணுவம், பொது ஒழுங்கை பராமரிக்கும் காவல் படைகள், உளவுத்துறை அமைப்புகள் மற்றும் தொடர்புடைய தொடர்பு ஊழியர்களுக்கு சில அடிப்படை உரிமைகளை கட்டுப்படுத்த அல்லது நீக்க பாராளுமன்றத்தை அனுமதிக்கிறது, இதனால் ஒழுக்கமும் திறம்பட கடமை நிறைவேற்றமும் பாதிக்கப்படாது."
+    },
+    "example": {
+      "en": "A soldier's right to freely join any political association can be restricted by a Parliamentary law under Article 33, to keep the Armed Forces disciplined and politically neutral.",
+      "hi": "एक सैनिक के किसी भी राजनीतिक संगठन से स्वतंत्र रूप से जुड़ने के अधिकार को अनुच्छेद 33 के तहत संसदीय कानून द्वारा प्रतिबंधित किया जा सकता है, ताकि सशस्त्र बल अनुशासित और राजनीतिक रूप से तटस्थ बने रहें।",
+      "ta": "ஒரு சிப்பாயின் எந்த அரசியல் சங்கத்திலும் சுதந்திரமாக சேரும் உரிமையை அனுச்சேதம் 33இன் கீழ் பாராளுமன்ற சட்டத்தால் கட்டுப்படுத்தலாம், இதனால் இராணுவம் ஒழுக்கமுடனும் அரசியல் நடுநிலையுடனும் இருக்கும்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 33 allows Parliament to restrict fundamental rights for which of these groups?",
+        "hi": "अनुच्छेद 33 संसद को निम्न में से किस समूह के लिए मौलिक अधिकारों को प्रतिबंधित करने की अनुमति देता है?",
+        "ta": "அனுச்சேதம் 33, பின்வரும் எந்த குழுவிற்கு அடிப்படை உரிமைகளை கட்டுப்படுத்த பாராளுமன்றத்தை அனுமதிக்கிறது?"
+      },
+      "options": {
+        "en": [
+          "School teachers",
+          "Members of the Armed Forces and similar disciplined forces",
+          "Elected Members of Parliament",
+          "Private sector employees"
+        ],
+        "hi": [
+          "स्कूल शिक्षक",
+          "सशस्त्र बलों और इसी तरह के अनुशासित बलों के सदस्य",
+          "निर्वाचित संसद सदस्य",
+          "निजी क्षेत्र के कर्मचारी"
+        ],
+        "ta": [
+          "பள்ளி ஆசிரியர்கள்",
+          "இராணுவம் மற்றும் அது போன்ற ஒழுக்கமான படைகளின் உறுப்பினர்கள்",
+          "தேர்ந்தெடுக்கப்பட்ட பாராளுமன்ற உறுப்பினர்கள்",
+          "தனியார் துறை ஊழியர்கள்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 33 applies specifically to the Armed Forces, forces maintaining public order, intelligence organisations, and related communication staff - allowing Parliament to modify their fundamental rights to maintain discipline.",
+        "hi": "अनुच्छेद 33 विशेष रूप से सशस्त्र बलों, सार्वजनिक व्यवस्था बनाए रखने वाले बलों, खुफिया संगठनों और संबंधित संचार कर्मचारियों पर लागू होता है - जिससे संसद अनुशासन बनाए रखने के लिए उनके मौलिक अधिकारों में बदलाव कर सकती है।",
+        "ta": "அனுச்சேதம் 33, இராணுவம், பொது ஒழுங்கை பராமரிக்கும் படைகள், உளவுத்துறை அமைப்புகள் மற்றும் தொடர்புடைய தொடர்பு ஊழியர்களுக்கு குறிப்பாக பொருந்தும் - இது ஒழுக்கத்தை பராமரிக்க அவர்களின் அடிப்படை உரிமைகளை மாற்ற பாராளுமன்றத்தை அனுமதிக்கிறது."
+      }
+    }
+  },
+  {
+    "id": "art_34",
+    "number": "34",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Restriction on rights conferred by this Part while martial law is in force in any area",
+    "officialText": {
+      "en": "Notwithstanding anything in the foregoing provisions of this Part, Parliament may by law indemnify any person in the service of the Union or of a State or any other person in respect of any act done by him in connection with the maintenance or restoration of order in any area within the territory of India where martial law was in force or validate any sentence passed, punishment inflicted, forfeiture ordered or other act done under martial law in such area.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 34 lets Parliament pass a law to protect (indemnify) officials or other persons for acts done to maintain or restore order in an area under martial law, and to validate sentences or punishments imposed during that time, even if those acts would otherwise conflict with fundamental rights.",
+      "hi": "अनुच्छेद 34 संसद को एक ऐसा कानून पारित करने की अनुमति देता है जो मार्शल लॉ के तहत किसी क्षेत्र में व्यवस्था बनाए रखने या बहाल करने के लिए किए गए कार्यों हेतु अधिकारियों या अन्य व्यक्तियों को सुरक्षा (क्षतिपूर्ति) प्रदान करे, और उस दौरान दी गई सजाओं या दंडों को मान्य करे, भले ही वे कार्य अन्यथा मौलिक अधिकारों से टकराते हों।",
+      "ta": "அனுச்சேதம் 34, இராணுவச் சட்டத்தின் கீழ் ஒரு பகுதியில் ஒழுங்கை பராமரிக்க அல்லது மீட்டெடுக்க செய்யப்பட்ட செயல்களுக்காக அதிகாரிகள் அல்லது பிற நபர்களை பாதுகாக்க (இழப்பீடு அளிக்க) ஒரு சட்டத்தை இயற்ற பாராளுமன்றத்தை அனுமதிக்கிறது, மேலும் அந்த காலகட்டத்தில் விதிக்கப்பட்ட தண்டனைகளை செல்லுபடியாக்குகிறது, அந்த செயல்கள் பொதுவாக அடிப்படை உரிமைகளுடன் முரண்பட்டாலும் கூட."
+    },
+    "example": {
+      "en": "If martial law is imposed in a region to restore order after unrest, Parliament can later pass a law protecting officials from being sued for reasonable actions they took to restore peace during that period.",
+      "hi": "यदि अशांति के बाद व्यवस्था बहाल करने के लिए किसी क्षेत्र में मार्शल लॉ लगाया जाता है, तो संसद बाद में एक कानून पारित कर सकती है जो अधिकारियों को उस दौरान शांति बहाल करने के लिए किए गए उचित कार्यों के लिए मुकदमा चलाए जाने से बचाए।",
+      "ta": "அமைதியின்மைக்குப் பிறகு ஒழுங்கை மீட்க ஒரு பகுதியில் இராணுவச் சட்டம் அமல்படுத்தப்பட்டால், அந்த காலகட்டத்தில் அமைதியை மீட்க செய்த நியாயமான செயல்களுக்காக அதிகாரிகள் மீது வழக்கு தொடரப்படுவதிலிருந்து அவர்களை பாதுகாக்க பாராளுமன்றம் பின்னர் ஒரு சட்டத்தை இயற்றலாம்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 34 deals with restrictions on fundamental rights during which situation?",
+        "hi": "अनुच्छेद 34 किस स्थिति के दौरान मौलिक अधिकारों पर प्रतिबंधों से संबंधित है?",
+        "ta": "அனுச்சேதம் 34 எந்த சூழ்நிலையின்போது அடிப்படை உரிமைகள் மீதான கட்டுப்பாடுகளைக் கையாளுகிறது?"
+      },
+      "options": {
+        "en": [
+          "A general election",
+          "Martial law in force in an area",
+          "A State's annual budget session",
+          "A religious festival"
+        ],
+        "hi": [
+          "आम चुनाव",
+          "किसी क्षेत्र में लागू मार्शल लॉ",
+          "किसी राज्य का वार्षिक बजट सत्र",
+          "एक धार्मिक त्योहार"
+        ],
+        "ta": [
+          "பொதுத் தேர்தல்",
+          "ஒரு பகுதியில் அமலில் உள்ள இராணுவச் சட்டம்",
+          "ஒரு மாநிலத்தின் வருடாந்திர பட்ஜெட் கூட்டத்தொடர்",
+          "ஒரு மத விழா"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 34 specifically applies while martial law is in force in an area, allowing Parliament to indemnify persons for actions taken to restore order and to validate acts done under that martial law.",
+        "hi": "अनुच्छेद 34 विशेष रूप से तब लागू होता है जब किसी क्षेत्र में मार्शल लॉ लागू हो, जिससे संसद व्यवस्था बहाल करने के लिए किए गए कार्यों हेतु व्यक्तियों को क्षतिपूर्ति दे सकती है और उस मार्शल लॉ के तहत किए गए कार्यों को मान्य कर सकती है।",
+        "ta": "அனுச்சேதம் 34, ஒரு பகுதியில் இராணுவச் சட்டம் அமலில் இருக்கும்போது குறிப்பாக பொருந்தும், இது ஒழுங்கை மீட்க செய்யப்பட்ட செயல்களுக்காக நபர்களுக்கு இழப்பீடு அளிக்கவும், அந்த இராணுவச் சட்டத்தின் கீழ் செய்யப்பட்ட செயல்களை செல்லுபடியாக்கவும் பாராளுமன்றத்தை அனுமதிக்கிறது."
+      }
+    }
+  },
+  {
+    "id": "art_35",
+    "number": "35",
+    "part": "Part III",
+    "partTitle": "Fundamental Rights",
+    "category": "Fundamental Rights",
+    "title": "Legislation to give effect to the provisions of this Part",
+    "officialText": {
+      "en": "Notwithstanding anything in this Constitution,— (a) Parliament shall have, and the Legislature of a State shall not have, power to make laws— (i) with respect to any of the matters which under clause (3) of article 16, clause (3) of article 32, article 33 and article 34 may be provided for by law made by Parliament; and (ii) for prescribing punishment for those acts which are declared to be offences under this Part, and Parliament shall, as soon as may be after the commencement of this Constitution, make laws for prescribing punishment for the acts referred to in sub-clause (ii); (b) any law in force immediately before the commencement of this Constitution in the territory of India with respect to any of the matters referred to in sub-clause (i) of clause (a) or providing for punishment for any act referred to in sub-clause (ii) of that clause shall, subject to the terms thereof and to any adaptations and modifications that may be made therein under article 372, continue in force until altered or repealed or amended by Parliament. Explanation.—In this article, the expression \"law in force\" has the same meaning as in article 372.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, Ministry of Law and Justice, Legislative Department - The Constitution of India (consolidated text, COI_2024), published at lddashboard.legislative.gov.in/sites/default/files/coi/COI_2024.pdf.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 35 reserves certain law-making powers about fundamental rights exclusively for Parliament, not State legislatures - such as prescribing residence requirements under Article 16(3) and fixing punishments for offences declared under Part III, like untouchability. This keeps these matters uniform across the whole country.",
+      "hi": "अनुच्छेद 35 मौलिक अधिकारों से संबंधित कुछ कानून बनाने की शक्तियों को विशेष रूप से संसद के लिए सुरक्षित रखता है, राज्य विधानमंडलों के लिए नहीं - जैसे अनुच्छेद 16(3) के तहत निवास संबंधी आवश्यकताएं तय करना और भाग III के तहत घोषित अपराधों, जैसे अस्पृश्यता, के लिए दंड निर्धारित करना। यह इन मामलों को पूरे देश में एक समान बनाए रखता है।",
+      "ta": "அனுச்சேதம் 35, அடிப்படை உரிமைகள் தொடர்பான சில சட்டமியற்றும் அதிகாரங்களை மாநில சட்டமன்றங்களுக்கு அல்ல, பிரத்யேகமாக பாராளுமன்றத்திற்கு ஒதுக்குகிறது - அனுச்சேதம் 16(3)இன் கீழ் குடியிருப்பு தேவைகளை நிர்ணயித்தல் மற்றும் பகுதி III இன் கீழ் அறிவிக்கப்பட்ட குற்றங்களுக்கான (தீண்டாமை போன்றவை) தண்டனையை நிர்ணயித்தல் போன்றவை. இது இந்த விஷயங்களை நாடு முழுவதும் ஒரேவிதமாக வைத்திருக்கிறது."
+    },
+    "example": {
+      "en": "Parliament, not any State Assembly, enacted the Protection of Civil Rights Act to punish the practice of untouchability nationwide, as required by Article 35.",
+      "hi": "संसद ने, किसी राज्य विधानसभा ने नहीं, अस्पृश्यता की प्रथा को पूरे देश में दंडित करने के लिए नागरिक अधिकार संरक्षण अधिनियम बनाया, जैसा कि अनुच्छेद 35 आवश्यक बनाता है।",
+      "ta": "அனுச்சேதம் 35 கோரியபடி, தீண்டாமை நடைமுறையை நாடு முழுவதும் தண்டிக்க, எந்த மாநில சட்டமன்றமும் அல்ல, பாராளுமன்றமே குடிமக்கள் உரிமைகள் பாதுகாப்புச் சட்டத்தை இயற்றியது."
+    },
+    "quiz": {
+      "question": {
+        "en": "Under Article 35, who has the exclusive power to make laws prescribing punishment for offences declared under Part III (such as untouchability)?",
+        "hi": "अनुच्छेद 35 के तहत, भाग III में घोषित अपराधों (जैसे अस्पृश्यता) के लिए दंड निर्धारित करने वाला कानून बनाने की विशेष शक्ति किसके पास है?",
+        "ta": "அனுச்சேதம் 35இன் கீழ், பகுதி III இன் கீழ் அறிவிக்கப்பட்ட குற்றங்களுக்கு (தீண்டாமை போன்றவை) தண்டனையை நிர்ணயிக்கும் சட்டத்தை இயற்ற பிரத்யேக அதிகாரம் யாருக்கு உள்ளது?"
+      },
+      "options": {
+        "en": [
+          "Any State Legislature acting alone",
+          "Parliament",
+          "The Supreme Court",
+          "Local municipal bodies"
+        ],
+        "hi": [
+          "अकेले कोई भी राज्य विधानमंडल",
+          "संसद",
+          "सर्वोच्च न्यायालय",
+          "स्थानीय नगर निकाय"
+        ],
+        "ta": [
+          "எந்த மாநில சட்டமன்றமும் தனியாக",
+          "பாராளுமன்றம்",
+          "உச்ச நீதிமன்றம்",
+          "உள்ளூர் நகராட்சி அமைப்புகள்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 35(a) gives Parliament - and not State Legislatures - exclusive power to prescribe punishment for acts declared offences under Part III, and to legislate on matters like the residence requirement under Article 16(3).",
+        "hi": "अनुच्छेद 35(a) भाग III के तहत घोषित अपराधों के लिए दंड निर्धारित करने और अनुच्छेद 16(3) जैसे निवास संबंधी मामलों पर कानून बनाने की विशेष शक्ति संसद को देता है, राज्य विधानमंडलों को नहीं।",
+        "ta": "அனுச்சேதம் 35(a), பகுதி III இன் கீழ் அறிவிக்கப்பட்ட குற்றங்களுக்கு தண்டனையை நிர்ணயிக்கவும், அனுச்சேதம் 16(3) போன்ற குடியிருப்பு தொடர்பான விஷயங்களில் சட்டமியற்றவும் பிரத்யேக அதிகாரத்தை மாநில சட்டமன்றங்களுக்கு அல்ல, பாராளுமன்றத்திற்கு அளிக்கிறது."
+      }
+    }
+  }
+]

@@ -10,6 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT_DIR = ROOT / "app/src/main/assets/content"
+PARTS_DIR = ROOT / "docs/content_parts"
 
 REQUIRED_TOP_KEYS = {
     "id", "number", "part", "category", "title", "officialText",
@@ -18,7 +19,7 @@ REQUIRED_TOP_KEYS = {
 
 
 def load_part(n: int):
-    path = CONTENT_DIR / f"articles_part_{n}.json"
+    path = PARTS_DIR / f"articles_part_{n}.json"
     if not path.exists():
         print(f"  (part {n} not present yet: {path.name})")
         return []

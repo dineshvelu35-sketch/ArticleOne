@@ -1,0 +1,2048 @@
+[
+  {
+    "id": "art_239",
+    "number": "239",
+    "part": "Part VIII",
+    "partTitle": "The Union Territories",
+    "category": "States",
+    "title": "Administration of Union Territories",
+    "officialText": {
+      "en": "239. Administration of Union territories.—(1) Save as otherwise provided by Parliament by law, every Union territory shall be administered by the President acting, to such extent as he thinks fit, through an administrator to be appointed by him with such designation as he may specify.\n(2) Notwithstanding anything contained in Part VI, the President may appoint the Governor of a State as the administrator of an adjoining Union territory, and where a Governor is so appointed, he shall exercise his functions as such administrator independently of his Council of Ministers.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in, bitstream/123456789/19150/1/constitution_of_india.pdf), cross-checked clause-by-clause via fetch of the same official PDF.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Union Territories are regions that do not have full statehood and are run directly by the Central Government. Article 239 says the President administers each Union Territory through an Administrator (sometimes called a Lieutenant Governor), and in some cases the Governor of a neighbouring State can be appointed as the Administrator of an adjoining Union Territory.",
+      "hi": "केंद्र शासित प्रदेश वे क्षेत्र हैं जिन्हें पूर्ण राज्य का दर्जा प्राप्त नहीं है और जिन्हें सीधे केंद्र सरकार द्वारा चलाया जाता है। अनुच्छेद 239 के अनुसार राष्ट्रपति प्रत्येक केंद्र शासित प्रदेश का प्रशासन एक प्रशासक (जिसे कभी-कभी उपराज्यपाल कहा जाता है) के माध्यम से करते हैं, और कुछ मामलों में पड़ोसी राज्य के राज्यपाल को ही सटे हुए केंद्र शासित प्रदेश का प्रशासक नियुक्त किया जा सकता है।",
+      "ta": "யூனியன் பிரதேசங்கள் என்பவை முழு மாநில அந்தஸ்து இல்லாத, மத்திய அரசால் நேரடியாக நிர்வகிக்கப்படும் பகுதிகள். பிரிவு 239 இன்படி குடியரசுத் தலைவர் ஒவ்வொரு யூனியன் பிரதேசத்தையும் தான் நியமிக்கும் நிர்வாகி (சில நேரங்களில் லெப்டினன்ட் கவர்னர்) மூலம் நிர்வகிக்கிறார்; சில சமயங்களில் அருகிலுள்ள மாநிலத்தின் ஆளுநரே அந்த யூனியன் பிரதேசத்தின் நிர்வாகியாக நியமிக்கப்படலாம்."
+    },
+    "example": {
+      "en": "The Andaman and Nicobar Islands are run by a Lieutenant Governor appointed by the President under Article 239, since the islands do not have full statehood.",
+      "hi": "अंडमान और निकोबार द्वीप समूह का प्रशासन राष्ट्रपति द्वारा नियुक्त उपराज्यपाल करते हैं, क्योंकि इसे पूर्ण राज्य का दर्जा प्राप्त नहीं है।",
+      "ta": "அந்தமான் நிக்கோபார் தீவுகளுக்கு முழு மாநில அந்தஸ்து இல்லாததால், அது குடியரசுத் தலைவரால் நியமிக்கப்பட்ட லெப்டினன்ட் கவர்னரால் நிர்வகிக்கப்படுகிறது."
+    },
+    "quiz": {
+      "question": {
+        "en": "Who administers a Union Territory under Article 239, unless Parliament provides otherwise?",
+        "hi": "अनुच्छेद 239 के अनुसार, जब तक संसद अन्यथा व्यवस्था न करे, केंद्र शासित प्रदेश का प्रशासन कौन करता है?",
+        "ta": "பிரிவு 239 இன்படி, பாராளுமன்றம் வேறு ஏற்பாடு செய்யாதவரை, யூனியன் பிரதேசத்தை நிர்வகிப்பவர் யார்?"
+      },
+      "options": {
+        "en": [
+          "The Chief Minister of a neighbouring State",
+          "An Administrator appointed by the President",
+          "The Supreme Court",
+          "The Prime Minister directly"
+        ],
+        "hi": [
+          "पड़ोसी राज्य का मुख्यमंत्री",
+          "राष्ट्रपति द्वारा नियुक्त प्रशासक",
+          "सर्वोच्च न्यायालय",
+          "प्रधानमंत्री सीधे"
+        ],
+        "ta": [
+          "அருகிலுள்ள மாநிலத்தின் முதலமைச்சர்",
+          "குடியரசுத் தலைவரால் நியமிக்கப்பட்ட நிர்வாகி",
+          "உச்ச நீதிமன்றம்",
+          "பிரதமர் நேரடியாக"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 239 places Union Territories under an Administrator appointed by the President, who acts on the President's behalf.",
+        "hi": "अनुच्छेद 239 के अनुसार केंद्र शासित प्रदेशों का प्रशासन राष्ट्रपति द्वारा नियुक्त प्रशासक करता है, जो राष्ट्रपति की ओर से कार्य करता है।",
+        "ta": "பிரிவு 239 யூனியன் பிரதேசங்களை குடியரசுத் தலைவரால் நியமிக்கப்படும் நிர்வாகியின் கீழ் வைக்கிறது, அவர் குடியரசுத் தலைவரின் சார்பாக செயல்படுகிறார்."
+      }
+    }
+  },
+  {
+    "id": "art_243",
+    "number": "243",
+    "part": "Part IX",
+    "partTitle": "The Panchayats",
+    "category": "Panchayats and Municipalities",
+    "title": "Definitions",
+    "officialText": {
+      "en": "243. Definitions.—In this Part, unless the context otherwise requires,—\n(a) \"district\" means a district in a State;\n(b) \"Gram Sabha\" means a body consisting of persons registered in the electoral rolls relating to a village comprised within the area of Panchayat at the village level;\n(c) \"intermediate level\" means a level between the village and district levels specified by the Governor of a State by public notification to be the intermediate level for the purposes of this Part;\n(d) \"Panchayat\" means an institution (by whatever name called) of self-government constituted under article 243B, for the rural areas;\n(e) \"Panchayat area\" means the territorial area of a Panchayat;\n(f) \"population\" means the population as ascertained at the last preceding census of which the relevant figures have been published;\n(g) \"village\" means a village specified by the Governor by public notification to be a village for the purposes of this Part and includes a group of villages so specified.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); definitions list order and headings verified via official PDF fetch.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "This article defines the key words used throughout Part IX of the Constitution, which deals with Panchayati Raj (village-level self-government). It clarifies terms like 'Gram Sabha', 'Panchayat', 'village' and 'population' so the rest of Part IX can be applied consistently across States.",
+      "hi": "यह अनुच्छेद संविधान के भाग IX में प्रयुक्त महत्वपूर्ण शब्दों को परिभाषित करता है, जो पंचायती राज (ग्राम स्तर पर स्वशासन) से संबंधित है। यह 'ग्राम सभा', 'पंचायत', 'गाँव' और 'जनसंख्या' जैसे शब्दों को स्पष्ट करता है ताकि भाग IX के बाकी प्रावधान सभी राज्यों में एक समान रूप से लागू हो सकें।",
+      "ta": "இந்த பிரிவு, கிராம அளவிலான சுயராஜ்ஜியம் (பஞ்சாயத்து ராஜ்) குறித்த அரசியலமைப்பின் பகுதி IX இல் பயன்படுத்தப்படும் முக்கிய சொற்களை வரையறுக்கிறது. இது 'கிராம சபா', 'பஞ்சாயத்து', 'கிராமம்', 'மக்கள் தொகை' போன்ற சொற்களை தெளிவுபடுத்துகிறது, இதனால் பகுதி IX இன் மற்ற விதிகள் அனைத்து மாநிலங்களிலும் ஒரே மாதிரியாக பயன்படுத்தப்படும்."
+    },
+    "example": {
+      "en": "When a Gram Panchayat calls a meeting of all the registered voters of its village, that gathering is the 'Gram Sabha' defined in Article 243.",
+      "hi": "जब कोई ग्राम पंचायत अपने गाँव के सभी पंजीकृत मतदाताओं की बैठक बुलाती है, तो वह सभा अनुच्छेद 243 में परिभाषित 'ग्राम सभा' कहलाती है।",
+      "ta": "ஒரு கிராம பஞ்சாயத்து தனது கிராமத்தின் பதிவு செய்யப்பட்ட அனைத்து வாக்காளர்களையும் கூட்டி கூட்டம் நடத்தும்போது, அது பிரிவு 243 இல் வரையறுக்கப்பட்ட 'கிராம சபா' ஆகும்."
+    },
+    "quiz": {
+      "question": {
+        "en": "What does Article 243 mainly do?",
+        "hi": "अनुच्छेद 243 मुख्यतः क्या करता है?",
+        "ta": "பிரிவு 243 முக்கியமாக என்ன செய்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Creates the Panchayati Raj system directly",
+          "Defines terms used in Part IX, like Gram Sabha and Panchayat",
+          "Reserves seats for women in Panchayats",
+          "Gives Panchayats the power to levy income tax"
+        ],
+        "hi": [
+          "सीधे पंचायती राज व्यवस्था बनाता है",
+          "भाग IX में प्रयुक्त शब्दों, जैसे ग्राम सभा और पंचायत, को परिभाषित करता है",
+          "पंचायतों में महिलाओं के लिए सीटें आरक्षित करता है",
+          "पंचायतों को आयकर लगाने की शक्ति देता है"
+        ],
+        "ta": [
+          "பஞ்சாயத்து ராஜ் அமைப்பை நேரடியாக உருவாக்குகிறது",
+          "கிராம சபா, பஞ்சாயத்து போன்ற பகுதி IX இல் பயன்படும் சொற்களை வரையறுக்கிறது",
+          "பஞ்சாயத்துகளில் பெண்களுக்கு இடஒதுக்கீடு செய்கிறது",
+          "பஞ்சாயத்துகளுக்கு வருமான வரி விதிக்கும் அதிகாரம் தருகிறது"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 243 is purely a definitions clause — it explains words like Gram Sabha, Panchayat, village and population that the rest of Part IX relies on.",
+        "hi": "अनुच्छेद 243 एक परिभाषा अनुच्छेद है — यह ग्राम सभा, पंचायत, गाँव और जनसंख्या जैसे शब्दों को स्पष्ट करता है जिन पर भाग IX के बाकी प्रावधान निर्भर करते हैं।",
+        "ta": "பிரிவு 243 ஒரு வரையறை பிரிவு மட்டுமே — இது கிராம சபா, பஞ்சாயத்து, கிராமம், மக்கள் தொகை போன்ற சொற்களை விளக்குகிறது, இவற்றின் அடிப்படையில் பகுதி IX இன் மற்ற விதிகள் அமைந்துள்ளன."
+      }
+    }
+  },
+  {
+    "id": "art_243p",
+    "number": "243P",
+    "part": "Part IXA",
+    "partTitle": "The Municipalities",
+    "category": "Panchayats and Municipalities",
+    "title": "Definitions",
+    "officialText": {
+      "en": "243P. Definitions.—In this Part, unless the context otherwise requires,—\n(a) \"Committee\" means a Committee constituted under article 243S;\n(b) \"district\" means a district in a State;\n(c) \"Metropolitan area\" means an area having a population of ten lakhs or more, comprised in one or more districts and consisting of two or more Municipalities or Panchayats or other contiguous areas, specified by the Governor by public notification to be a Metropolitan area for the purposes of this Part;\n(d) \"Municipal area\" means the territorial area of a Municipality as is notified by the Governor;\n(e) \"Municipality\" means an institution of self-government constituted under article 243Q;\n(f) \"Panchayat\" means a Panchayat constituted under article 243B;\n(g) \"population\" means the population as ascertained at the last preceding census of which the relevant figures have been published.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); definitions and population threshold verified via official PDF fetch.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "This article defines terms used in Part IXA of the Constitution, which governs urban local self-government through Municipalities. It explains words like 'Municipal area', 'Metropolitan area' and 'Committee', forming the foundation for how towns and cities are governed.",
+      "hi": "यह अनुच्छेद संविधान के भाग IXA में प्रयुक्त शब्दों को परिभाषित करता है, जो नगर पालिकाओं के माध्यम से शहरी स्वशासन से संबंधित है। यह 'नगरपालिका क्षेत्र', 'महानगरीय क्षेत्र' और 'समिति' जैसे शब्दों को स्पष्ट करता है, जो यह तय करता है कि शहर और कस्बे कैसे शासित होते हैं।",
+      "ta": "இந்த பிரிவு, நகராட்சிகள் மூலம் நகர்ப்புற சுயராஜ்ஜியத்தை நிர்வகிக்கும் அரசியலமைப்பின் பகுதி IXA இல் பயன்படுத்தப்படும் சொற்களை வரையறுக்கிறது. இது 'நகராட்சிப் பகுதி', 'பெருநகரப் பகுதி', 'குழு' போன்ற சொற்களை தெளிவுபடுத்தி, நகரங்களும் பட்டணங்களும் எவ்வாறு நிர்வகிக்கப்படுகின்றன என்பதற்கான அடிப்படையை அமைக்கிறது."
+    },
+    "example": {
+      "en": "When Mumbai and its surrounding towns are treated together as one urban planning unit with over ten lakh people, that combined area is what Article 243P calls a 'Metropolitan area'.",
+      "hi": "जब मुंबई और उसके आस-पास के कस्बों को दस लाख से अधिक जनसंख्या वाले एक संयुक्त शहरी नियोजन क्षेत्र के रूप में माना जाता है, तो वह संयुक्त क्षेत्र अनुच्छेद 243P के अनुसार 'महानगरीय क्षेत्र' कहलाता है।",
+      "ta": "மும்பையும் அதைச் சுற்றியுள்ள நகரங்களும் பத்து லட்சத்திற்கும் அதிகமான மக்கள் தொகை கொண்ட ஒரே நகர்ப்புற திட்டமிடல் பகுதியாக கருதப்படும்போது, அந்த இணைந்த பகுதி பிரிவு 243P இன்படி 'பெருநகரப் பகுதி' எனப்படும்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Under Article 243P, what population threshold defines a 'Metropolitan area'?",
+        "hi": "अनुच्छेद 243P के अनुसार, 'महानगरीय क्षेत्र' के लिए न्यूनतम जनसंख्या सीमा क्या है?",
+        "ta": "பிரிவு 243P இன்படி, 'பெருநகரப் பகுதி' என வரையறுக்கப்பட தேவையான குறைந்தபட்ச மக்கள் தொகை எவ்வளவு?"
+      },
+      "options": {
+        "en": [
+          "One lakh or more",
+          "Ten lakhs or more",
+          "One crore or more",
+          "Fifty thousand or more"
+        ],
+        "hi": [
+          "एक लाख या अधिक",
+          "दस लाख या अधिक",
+          "एक करोड़ या अधिक",
+          "पचास हज़ार या अधिक"
+        ],
+        "ta": [
+          "ஒரு லட்சம் அல்லது அதற்கு மேல்",
+          "பத்து லட்சம் அல்லது அதற்கு மேல்",
+          "ஒரு கோடி அல்லது அதற்கு மேல்",
+          "ஐம்பதாயிரம் அல்லது அதற்கு மேல்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 243P(c) defines a Metropolitan area as one with a population of ten lakhs (one million) or more, spanning two or more Municipalities, Panchayats or contiguous areas.",
+        "hi": "अनुच्छेद 243P(c) महानगरीय क्षेत्र को ऐसे क्षेत्र के रूप में परिभाषित करता है जिसकी जनसंख्या दस लाख या उससे अधिक हो और जिसमें दो या अधिक नगरपालिकाएँ, पंचायतें या सटे हुए क्षेत्र शामिल हों।",
+        "ta": "பிரிவு 243P(c) பெருநகரப் பகுதியை பத்து லட்சம் அல்லது அதற்கு மேற்பட்ட மக்கள் தொகை கொண்டதாகவும், இரண்டு அல்லது அதற்கு மேற்பட்ட நகராட்சிகள், பஞ்சாயத்துகள் அல்லது ஒட்டிய பகுதிகளைக் கொண்டதாகவும் வரையறுக்கிறது."
+      }
+    }
+  },
+  {
+    "id": "art_262",
+    "number": "262",
+    "part": "Part XI",
+    "partTitle": "Relations between the Union and the States",
+    "category": "Other",
+    "title": "Adjudication of disputes relating to waters of inter-State rivers",
+    "officialText": {
+      "en": "262. Adjudication of disputes relating to waters of inter-State rivers or river valleys.—(1) Parliament may by law provide for the adjudication of any dispute or complaint with respect to the use, distribution or control of the waters of, or in, any inter-State river or river valley.\n(2) Notwithstanding anything in this Constitution, Parliament may, by law, provide that neither the Supreme Court nor any other court shall exercise jurisdiction in respect of any such dispute or complaint as is referred to in clause (1).",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); both clauses verified via official PDF fetch.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "This article lets Parliament make a law to set up a mechanism for resolving disputes between States over sharing the water of rivers that flow through more than one State. It also allows Parliament to keep such disputes outside the jurisdiction of the Supreme Court and other courts.",
+      "hi": "यह अनुच्छेद संसद को एक ऐसा कानून बनाने की अनुमति देता है जिससे एक से अधिक राज्यों से होकर बहने वाली नदियों के पानी के बंटवारे को लेकर राज्यों के बीच विवादों को सुलझाने की व्यवस्था बनाई जा सके। यह संसद को ऐसे विवादों को सर्वोच्च न्यायालय और अन्य अदालतों के क्षेत्राधिकार से बाहर रखने की भी अनुमति देता है।",
+      "ta": "இந்த பிரிவு, ஒன்றுக்கும் மேற்பட்ட மாநிலங்கள் வழியாக ஓடும் ஆறுகளின் நீரைப் பகிர்வது தொடர்பான மாநிலங்களுக்கு இடையிலான தகராறுகளை தீர்க்க ஒரு அமைப்பை உருவாக்க பாராளுமன்றத்திற்கு சட்டம் இயற்ற அனுமதி தருகிறது. இது இத்தகைய தகராறுகளை உச்ச நீதிமன்றம் மற்றும் பிற நீதிமன்றங்களின் அதிகார வரம்பிற்கு வெளியே வைக்கவும் பாராளுமன்றத்திற்கு அனுமதி தருகிறது."
+    },
+    "example": {
+      "en": "Disputes like the Cauvery water dispute between Karnataka and Tamil Nadu are handled through tribunals set up under laws made using the power given by Article 262.",
+      "hi": "कर्नाटक और तमिलनाडु के बीच कावेरी जल विवाद जैसे मामलों को अनुच्छेद 262 के तहत बनाए गए कानूनों के अंतर्गत स्थापित न्यायाधिकरणों के माध्यम से निपटाया जाता है।",
+      "ta": "கர்நாடகத்திற்கும் தமிழ்நாட்டிற்கும் இடையிலான காவிரி நீர் தகராறு போன்ற பிரச்சினைகள், பிரிவு 262 வழங்கும் அதிகாரத்தைப் பயன்படுத்தி இயற்றப்பட்ட சட்டங்களின் கீழ் அமைக்கப்பட்ட தீர்ப்பாயங்கள் மூலம் கையாளப்படுகின்றன."
+    },
+    "quiz": {
+      "question": {
+        "en": "What can Parliament do under Article 262 regarding inter-State river water disputes?",
+        "hi": "अनुच्छेद 262 के तहत संसद अंतर-राज्यीय नदी जल विवादों के संबंध में क्या कर सकती है?",
+        "ta": "பிரிவு 262 இன் கீழ் மாநிலங்களுக்கு இடையிலான ஆற்றின் நீர் தகராறு தொடர்பாக பாராளுமன்றம் என்ன செய்ய முடியும்?"
+      },
+      "options": {
+        "en": [
+          "Only the Supreme Court can resolve such disputes",
+          "Set up adjudication and may bar courts from hearing such disputes",
+          "Only the President can resolve such disputes",
+          "States must resolve them bilaterally with no law possible"
+        ],
+        "hi": [
+          "केवल सर्वोच्च न्यायालय ही ऐसे विवाद सुलझा सकता है",
+          "विवाद निपटान व्यवस्था बना सकती है और अदालतों को ऐसे विवाद सुनने से रोक सकती है",
+          "केवल राष्ट्रपति ही ऐसे विवाद सुलझा सकते हैं",
+          "राज्यों को बिना किसी कानून के आपस में ही सुलझाना होगा"
+        ],
+        "ta": [
+          "உச்ச நீதிமன்றம் மட்டுமே இத்தகைய தகராறுகளை தீர்க்க முடியும்",
+          "தீர்வுக்கான ஏற்பாட்டை அமைக்கலாம், நீதிமன்றங்கள் விசாரிக்க தடை விதிக்கலாம்",
+          "குடியரசுத் தலைவர் மட்டுமே இத்தகைய தகராறுகளை தீர்க்க முடியும்",
+          "மாநிலங்கள் எந்த சட்டமும் இன்றி தாமாகவே தீர்க்க வேண்டும்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 262 lets Parliament set up adjudication for inter-State river water disputes, and clause (2) even allows Parliament to bar courts, including the Supreme Court, from hearing them.",
+        "hi": "अनुच्छेद 262 संसद को अंतर-राज्यीय नदी जल विवादों के लिए न्याय व्यवस्था बनाने की अनुमति देता है, और खंड (2) संसद को सर्वोच्च न्यायालय सहित अदालतों को ऐसे मामले सुनने से रोकने की भी अनुमति देता है।",
+        "ta": "பிரிவு 262 மாநிலங்களுக்கு இடையிலான ஆற்று நீர் தகராறுகளுக்கு தீர்வு ஏற்பாட்டை அமைக்க பாராளுமன்றத்திற்கு அனுமதி தருகிறது; உட்பிரிவு (2) உச்ச நீதிமன்றம் உட்பட நீதிமன்றங்களை விசாரிக்க தடை விதிக்கவும் அனுமதிக்கிறது."
+      }
+    }
+  },
+  {
+    "id": "art_263",
+    "number": "263",
+    "part": "Part XI",
+    "partTitle": "Relations between the Union and the States",
+    "category": "Other",
+    "title": "Provisions with respect to an Inter-State Council",
+    "officialText": {
+      "en": "263. Provisions with respect to an inter-State Council.—If at any time it appears to the President that the public interests would be served by the establishment of a Council charged with the duty of—\n(a) inquiring into and advising upon disputes which may have arisen between States;\n(b) investigating and discussing subjects in which some or all of the States, or the Union and one or more of the States, have a common interest; or\n(c) making recommendations upon any such subject and, in particular, recommendations for the better co-ordination of policy and action with respect to that subject,\nit shall be lawful for the President by order to establish such a Council, and to define the nature of the duties to be performed by it and its organisation and procedure.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); full text (single provision with items (a)-(c)) verified via official PDF fetch.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 263 allows the President to set up an Inter-State Council whenever it seems useful in the public interest. This Council can inquire into disputes between States, discuss issues of common interest, and recommend better coordination of policy between the Union and the States.",
+      "hi": "अनुच्छेद 263 राष्ट्रपति को जब भी जनहित में उपयोगी लगे, अंतर-राज्य परिषद बनाने की अनुमति देता है। यह परिषद राज्यों के बीच विवादों की जांच कर सकती है, साझा हित के मुद्दों पर चर्चा कर सकती है, और संघ व राज्यों के बीच नीति के बेहतर समन्वय की सिफारिश कर सकती है।",
+      "ta": "பிரிவு 263, பொது நலனுக்கு பயனுள்ளதாக தோன்றும் போதெல்லாம் ஒரு மாநிலங்களுக்கிடையேயான சபையை அமைக்க குடியரசுத் தலைவருக்கு அனுமதி தருகிறது. இந்த சபை மாநிலங்களுக்கு இடையிலான தகராறுகளை விசாரிக்கலாம், பொது நலன் கொண்ட விஷயங்களை விவாதிக்கலாம், மேலும் யூனியனுக்கும் மாநிலங்களுக்கும் இடையிலான கொள்கை ஒருங்கிணைப்பை மேம்படுத்த பரிந்துரைக்கலாம்."
+    },
+    "example": {
+      "en": "The Inter-State Council, set up under Article 263, brings together the Prime Minister, Chief Ministers and senior ministers to discuss issues like water-sharing, inter-State trade or federal coordination.",
+      "hi": "अनुच्छेद 263 के तहत स्थापित अंतर-राज्य परिषद, प्रधानमंत्री, मुख्यमंत्रियों और वरिष्ठ मंत्रियों को एक साथ लाकर जल-बंटवारे, अंतर-राज्यीय व्यापार या संघीय समन्वय जैसे मुद्दों पर चर्चा करती है।",
+      "ta": "பிரிவு 263 இன் கீழ் அமைக்கப்பட்ட மாநிலங்களுக்கிடையேயான சபை, பிரதமர், முதலமைச்சர்கள் மற்றும் மூத்த அமைச்சர்களை ஒன்றிணைத்து நீர் பகிர்வு, மாநிலங்களுக்கிடையேயான வர்த்தகம் அல்லது கூட்டாட்சி ஒருங்கிணைப்பு போன்ற பிரச்சினைகளை விவாதிக்கிறது."
+    },
+    "quiz": {
+      "question": {
+        "en": "What is the main purpose of the Inter-State Council under Article 263?",
+        "hi": "अनुच्छेद 263 के तहत अंतर-राज्य परिषद का मुख्य उद्देश्य क्या है?",
+        "ta": "பிரிவு 263 இன் கீழ் அமைந்த மாநிலங்களுக்கிடையேயான சபையின் முக்கிய நோக்கம் என்ன?"
+      },
+      "options": {
+        "en": [
+          "To replace the Rajya Sabha",
+          "To resolve disputes and improve coordination between the Union and the States",
+          "To elect the President",
+          "To directly draft new laws"
+        ],
+        "hi": [
+          "राज्यसभा का स्थान लेना",
+          "संघ और राज्यों के बीच विवाद सुलझाना और समन्वय बढ़ाना",
+          "राष्ट्रपति का चुनाव करना",
+          "सीधे नए कानून बनाना"
+        ],
+        "ta": [
+          "மாநிலங்களவையை மாற்றுவது",
+          "யூனியனுக்கும் மாநிலங்களுக்கும் இடையே தகராறுகளை தீர்த்து ஒருங்கிணைப்பை மேம்படுத்துவது",
+          "குடியரசுத் தலைவரைத் தேர்ந்தெடுப்பது",
+          "நேரடியாக புதிய சட்டங்களை வரைவது"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "The Inter-State Council exists to inquire into inter-State disputes, discuss common subjects, and recommend better coordination — it has no law-making or electoral role.",
+        "hi": "अंतर-राज्य परिषद अंतर-राज्यीय विवादों की जांच, साझा विषयों पर चर्चा और बेहतर समन्वय की सिफारिश के लिए बनाई गई है — इसकी कोई कानून बनाने या चुनावी भूमिका नहीं है।",
+        "ta": "மாநிலங்களுக்கிடையேயான தகராறுகளை விசாரிக்கவும், பொது விஷயங்களை விவாதிக்கவும், சிறந்த ஒருங்கிணைப்பை பரிந்துரைக்கவும் இந்த சபை அமைக்கப்பட்டுள்ளது — இதற்கு சட்டம் இயற்றும் அல்லது தேர்தல் சார்ந்த பங்கு இல்லை."
+      }
+    }
+  },
+  {
+    "id": "art_265",
+    "number": "265",
+    "part": "Part XII",
+    "partTitle": "Finance, Property, Contracts and Suits",
+    "category": "Finance",
+    "title": "Taxes not to be imposed save by authority of law",
+    "officialText": {
+      "en": "265. Taxes not to be imposed save by authority of law.—No tax shall be levied or collected except by authority of law.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); confirmed as a full, exact direct quote via official PDF fetch.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "This short but powerful article says no tax can be charged or collected unless a proper law authorises it. The government cannot impose any tax merely through an executive order or notification — it must have the backing of a validly passed law.",
+      "hi": "यह छोटा पर शक्तिशाली अनुच्छेद कहता है कि बिना किसी उचित कानून के समर्थन के कोई कर नहीं लगाया या वसूला जा सकता। सरकार केवल कार्यकारी आदेश या अधिसूचना के माध्यम से कोई कर नहीं लगा सकती — उसे एक वैध रूप से पारित कानून का समर्थन चाहिए।",
+      "ta": "இந்த சிறிய ஆனால் சக்தி வாய்ந்த பிரிவு, முறையான சட்டம் அனுமதிக்காத வரை எந்த வரியும் விதிக்கவோ வசூலிக்கவோ முடியாது என்கிறது. அரசு வெறும் நிர்வாக உத்தரவு அல்லது அறிவிப்பு மூலம் வரி விதிக்க முடியாது — அதற்கு செல்லுபடியான முறையில் நிறைவேற்றப்பட்ட சட்டம் தேவை."
+    },
+    "example": {
+      "en": "If the government wants to introduce a new cess or surcharge, it must first get Parliament (or a State Legislature) to pass a law allowing it, because of Article 265.",
+      "hi": "यदि सरकार कोई नया उपकर या अधिभार लगाना चाहती है, तो अनुच्छेद 265 के कारण उसे पहले संसद (या राज्य विधानमंडल) से इसकी अनुमति देने वाला कानून पारित करवाना होगा।",
+      "ta": "அரசு ஒரு புதிய செஸ் அல்லது கூடுதல் வரியை அறிமுகப்படுத்த விரும்பினால், பிரிவு 265 இன் காரணமாக முதலில் பாராளுமன்றம் (அல்லது மாநில சட்டமன்றம்) அதை அனுமதிக்கும் சட்டத்தை நிறைவேற்ற வேண்டும்."
+    },
+    "quiz": {
+      "question": {
+        "en": "According to Article 265, how can a tax be legally levied or collected?",
+        "hi": "अनुच्छेद 265 के अनुसार, कर को वैध रूप से कैसे लगाया या वसूला जा सकता है?",
+        "ta": "பிரிவு 265 இன்படி, வரியை முறையாக எவ்வாறு விதிக்கலாம் அல்லது வசூலிக்கலாம்?"
+      },
+      "options": {
+        "en": [
+          "By an administrative circular",
+          "Only by authority of law",
+          "By a Reserve Bank of India notification",
+          "By a court order"
+        ],
+        "hi": [
+          "प्रशासनिक परिपत्र द्वारा",
+          "केवल कानून के प्राधिकार से",
+          "भारतीय रिज़र्व बैंक की अधिसूचना द्वारा",
+          "न्यायालय के आदेश द्वारा"
+        ],
+        "ta": [
+          "நிர்வாக சுற்றறிக்கை மூலம்",
+          "சட்டத்தின் அதிகாரத்தால் மட்டுமே",
+          "இந்திய ரிசர்வ் வங்கியின் அறிவிப்பு மூலம்",
+          "நீதிமன்ற உத்தரவு மூலம்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 265 requires 'authority of law' for any tax — meaning a validly enacted statute, not an executive circular or order.",
+        "hi": "अनुच्छेद 265 किसी भी कर के लिए 'कानून के प्राधिकार' की आवश्यकता रखता है — यानी एक वैध रूप से बनाया गया कानून, न कि कोई कार्यकारी परिपत्र या आदेश।",
+        "ta": "பிரிவு 265 எந்த வரிக்கும் 'சட்டத்தின் அதிகாரம்' தேவை என்கிறது — அதாவது செல்லுபடியான முறையில் இயற்றப்பட்ட சட்டம், நிர்வாக சுற்றறிக்கை அல்லது உத்தரவு அல்ல."
+      }
+    }
+  },
+  {
+    "id": "art_266",
+    "number": "266",
+    "part": "Part XII",
+    "partTitle": "Finance, Property, Contracts and Suits",
+    "category": "Finance",
+    "title": "Consolidated Funds and public accounts",
+    "officialText": {
+      "en": "266. Consolidated Funds and public accounts of India and of the States.—(1) Subject to the provisions of article 267 and to the provisions of this Chapter with respect to the assignment of the whole or part of the net proceeds of certain taxes and duties to States, all revenues received by the Government of India, all loans raised by that Government by the issue of treasury bills, loans or ways and means advances and all moneys received by that Government in repayment of loans shall form one consolidated fund to be entitled \"the Consolidated Fund of India\", and all revenues received by the Government of a State, all loans raised by that Government by the issue of treasury bills, loans or ways and means advances and all moneys received by that Government in repayment of loans shall form one consolidated fund to be entitled \"the Consolidated Fund of the State\".\n(2) All other public moneys received by or on behalf of the Government of India or the Government of a State shall be credited to the public account of India or the public account of the State, as the case may be.\n(3) No moneys out of the Consolidated Fund of India or the Consolidated Fund of a State shall be appropriated except in accordance with law and for the purposes and in the manner provided in this Constitution.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); opening phrase and three-clause structure verified via official PDF fetch.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "This article creates the 'Consolidated Fund of India' and a separate 'Consolidated Fund' for each State, into which all government revenues and loan receipts are deposited. It also creates 'public accounts' for other government money, and says no money can be withdrawn from a Consolidated Fund except as permitted by law.",
+      "hi": "यह अनुच्छेद 'भारत की संचित निधि' और प्रत्येक राज्य के लिए एक अलग 'संचित निधि' बनाता है, जिसमें सरकार का सारा राजस्व और ऋण प्राप्तियां जमा होती हैं। यह अन्य सरकारी धन के लिए 'लोक लेखा' भी बनाता है, और कहता है कि संचित निधि से धन केवल कानून द्वारा अनुमत तरीके से ही निकाला जा सकता है।",
+      "ta": "இந்த பிரிவு 'இந்தியாவின் ஒருங்கிணைந்த நிதி' மற்றும் ஒவ்வொரு மாநிலத்திற்கும் தனி 'ஒருங்கிணைந்த நிதி' ஒன்றை உருவாக்குகிறது, அதில் அரசாங்கத்தின் அனைத்து வருவாய்களும் கடன் தொகைகளும் செலுத்தப்படுகின்றன. இது பிற அரசாங்க பணத்திற்கு 'பொது கணக்கு' ஒன்றையும் உருவாக்குகிறது, மேலும் சட்டத்தால் அனுமதிக்கப்பட்டால் தவிர ஒருங்கிணைந்த நிதியிலிருந்து பணம் எடுக்க முடியாது என்கிறது."
+    },
+    "example": {
+      "en": "When income tax is collected or the government borrows money through bonds, these funds flow into the Consolidated Fund of India, from which Parliament must approve any spending.",
+      "hi": "जब आयकर वसूला जाता है या सरकार बांड के माध्यम से धन उधार लेती है, तो यह राशि भारत की संचित निधि में जाती है, जिससे किसी भी खर्च के लिए संसद की मंजूरी आवश्यक होती है।",
+      "ta": "வருமான வரி வசூலிக்கப்படும்போது அல்லது அரசு பத்திரங்கள் மூலம் பணம் கடன் வாங்கும்போது, இந்த நிதி இந்தியாவின் ஒருங்கிணைந்த நிதியில் செல்கிறது, இதில் இருந்து எந்த செலவுக்கும் பாராளுமன்றத்தின் ஒப்புதல் தேவை."
+    },
+    "quiz": {
+      "question": {
+        "en": "What is required before money can be spent out of the Consolidated Fund of India?",
+        "hi": "भारत की संचित निधि से धन खर्च करने से पहले क्या आवश्यक है?",
+        "ta": "இந்தியாவின் ஒருங்கிணைந்த நிதியிலிருந்து பணத்தை செலவிடுவதற்கு முன் என்ன தேவை?"
+      },
+      "options": {
+        "en": [
+          "Nothing, the executive can spend freely",
+          "Appropriation in accordance with law, as the Constitution provides",
+          "Approval of the Reserve Bank alone",
+          "Approval of the Supreme Court"
+        ],
+        "hi": [
+          "कुछ नहीं, कार्यपालिका स्वतंत्र रूप से खर्च कर सकती है",
+          "संविधान के अनुसार कानून द्वारा विनियोग",
+          "केवल रिज़र्व बैंक की मंजूरी",
+          "सर्वोच्च न्यायालय की मंजूरी"
+        ],
+        "ta": [
+          "எதுவும் தேவையில்லை, நிர்வாகம் சுதந்திரமாக செலவிடலாம்",
+          "அரசியலமைப்பு கூறும் வகையில் சட்டத்தின்படி ஒதுக்கீடு",
+          "ரிசர்வ் வங்கியின் ஒப்புதல் மட்டும்",
+          "உச்ச நீதிமன்றத்தின் ஒப்புதல்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 266(3) says no money can be appropriated from the Consolidated Fund except in accordance with law and in the manner the Constitution provides, which is why budgets need parliamentary approval.",
+        "hi": "अनुच्छेद 266(3) कहता है कि संचित निधि से धन कानून के अनुसार और संविधान द्वारा बताए तरीके से ही विनियोजित किया जा सकता है, इसलिए बजट को संसद की मंजूरी चाहिए होती है।",
+        "ta": "பிரிவு 266(3) சட்டத்தின்படியும் அரசியலமைப்பு கூறும் முறையிலும் மட்டுமே ஒருங்கிணைந்த நிதியிலிருந்து பணத்தை ஒதுக்க முடியும் என்கிறது, அதனால்தான் வரவு செலவுத் திட்டத்திற்கு பாராளுமன்ற ஒப்புதல் தேவை."
+      }
+    }
+  },
+  {
+    "id": "art_280",
+    "number": "280",
+    "part": "Part XII",
+    "partTitle": "Finance, Property, Contracts and Suits",
+    "category": "Finance",
+    "title": "Finance Commission",
+    "officialText": {
+      "en": "280. Finance Commission.—(1) The President shall, within two years from the commencement of this Constitution and thereafter at the expiration of every fifth year or at such earlier time as the President considers necessary, by order constitute a Finance Commission which shall consist of a Chairman and four other members to be appointed by the President.\n(2) Parliament may by law determine the qualifications which shall be requisite for appointment as members of the Commission and the manner in which they shall be selected.\n(3) It shall be the duty of the Commission to make recommendations to the President as to—\n(a) the distribution between the Union and the States of the net proceeds of taxes which are to be, or may be, divided between them under this Chapter and the allocation between the States of the respective shares of such proceeds;\n(b) the principles which should govern the grants-in-aid of the revenues of the States out of the Consolidated Fund of India;\n(c) the measures needed to augment the Consolidated Fund of a State to supplement the resources of the Panchayats in the State on the basis of the recommendations made by the Finance Commission of the State;\n(d) the measures needed to augment the Consolidated Fund of a State to supplement the resources of the Municipalities in the State on the basis of the recommendations made by the Finance Commission of the State;\n(e) any other matter referred to the Commission by the President in the interests of sound finance.\n(4) The Commission shall determine their procedure and shall have such powers in the performance of their functions as Parliament may by law confer on them.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); opening clause and the four-clause/five-item structure verified via official PDF fetch.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 280 requires the President to set up a Finance Commission every five years (or earlier if needed) to recommend how tax revenues should be shared between the Union and the States, and among the States themselves. It also covers grants-in-aid and support for Panchayats and Municipalities.",
+      "hi": "अनुच्छेद 280 राष्ट्रपति को हर पांच वर्ष में (या आवश्यकता पड़ने पर पहले) एक वित्त आयोग बनाने की आवश्यकता रखता है, जो यह सिफारिश करता है कि कर राजस्व संघ और राज्यों के बीच, और राज्यों के आपस में कैसे बांटा जाए। यह सहायता अनुदान और पंचायतों व नगरपालिकाओं को सहयोग देने के बारे में भी सिफारिश करता है।",
+      "ta": "பிரிவு 280, ஒவ்வொரு ஐந்து ஆண்டுகளுக்கும் (அல்லது தேவைப்பட்டால் முன்னதாகவே) ஒரு நிதி ஆணையத்தை அமைக்குமாறு குடியரசுத் தலைவரை கோருகிறது, இது யூனியனுக்கும் மாநிலங்களுக்கும் இடையேயும், மாநிலங்களுக்கு இடையேயும் வரி வருவாய் எவ்வாறு பகிரப்பட வேண்டும் என்று பரிந்துரைக்கிறது. இது உதவி மானியங்கள் மற்றும் பஞ்சாயத்துகள், நகராட்சிகளுக்கான ஆதரவையும் உள்ளடக்குகிறது."
+    },
+    "example": {
+      "en": "The 15th Finance Commission recommended what percentage of central taxes should go to the States for the years 2021-2026, using the powers set out in Article 280.",
+      "hi": "15वें वित्त आयोग ने अनुच्छेद 280 में दी गई शक्तियों का उपयोग करते हुए सिफारिश की कि 2021-2026 के वर्षों के लिए केंद्रीय करों का कितना प्रतिशत राज्यों को दिया जाना चाहिए।",
+      "ta": "15வது நிதி ஆணையம் பிரிவு 280 இல் கொடுக்கப்பட்ட அதிகாரங்களைப் பயன்படுத்தி, 2021-2026 ஆண்டுகளுக்கு மத்திய வரிகளில் எவ்வளவு சதவீதம் மாநிலங்களுக்கு செல்ல வேண்டும் என்று பரிந்துரைத்தது."
+    },
+    "quiz": {
+      "question": {
+        "en": "What is the main job of the Finance Commission under Article 280?",
+        "hi": "अनुच्छेद 280 के तहत वित्त आयोग का मुख्य काम क्या है?",
+        "ta": "பிரிவு 280 இன் கீழ் நிதி ஆணையத்தின் முக்கிய பணி என்ன?"
+      },
+      "options": {
+        "en": [
+          "To print currency notes",
+          "To recommend how tax revenue is shared between the Union and the States",
+          "To appoint High Court judges",
+          "To conduct general elections"
+        ],
+        "hi": [
+          "मुद्रा नोट छापना",
+          "संघ और राज्यों के बीच कर राजस्व के बंटवारे की सिफारिश करना",
+          "उच्च न्यायालय के न्यायाधीशों की नियुक्ति करना",
+          "आम चुनाव कराना"
+        ],
+        "ta": [
+          "நாணயக் குறிப்புகளை அச்சிடுவது",
+          "யூனியனுக்கும் மாநிலங்களுக்கும் இடையே வரி வருவாயைப் பகிர்வது குறித்து பரிந்துரைப்பது",
+          "உயர் நீதிமன்ற நீதிபதிகளை நியமிப்பது",
+          "பொதுத் தேர்தல்களை நடத்துவது"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "The Finance Commission's core duty under Article 280(3) is to recommend how tax proceeds are divided between the Union and States and among the States themselves.",
+        "hi": "अनुच्छेद 280(3) के तहत वित्त आयोग का मुख्य कर्तव्य यह सिफारिश करना है कि कर की आय संघ और राज्यों के बीच, तथा राज्यों के आपस में कैसे बांटी जाए।",
+        "ta": "பிரிவு 280(3) இன் கீழ் நிதி ஆணையத்தின் முக்கிய கடமை, வரி வருவாய் யூனியனுக்கும் மாநிலங்களுக்கும் இடையேயும், மாநிலங்களுக்கு இடையேயும் எவ்வாறு பகிரப்பட வேண்டும் என்று பரிந்துரைப்பதாகும்."
+      }
+    }
+  },
+  {
+    "id": "art_300a",
+    "number": "300A",
+    "part": "Part XII",
+    "partTitle": "Finance, Property, Contracts and Suits",
+    "category": "Other",
+    "title": "Right to property (as a constitutional/legal right, not a Fundamental Right since the 44th Amendment)",
+    "officialText": {
+      "en": "300A. Persons not to be deprived of property save by authority of law.—No person shall be deprived of his property save by authority of law.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); confirmed as a full, exact direct quote via official PDF fetch.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 300A protects property as a legal/constitutional right — it stopped being a Fundamental Right after the 44th Amendment in 1978. It means the government cannot take away a person's property except through a law that authorises it, and such laws usually provide for compensation.",
+      "hi": "अनुच्छेद 300A संपत्ति को एक विधिक/संवैधानिक अधिकार के रूप में सुरक्षा देता है — 1978 के 44वें संशोधन के बाद यह मौलिक अधिकार नहीं रहा। इसका अर्थ है कि सरकार किसी व्यक्ति की संपत्ति तभी ले सकती है जब कोई कानून उसकी अनुमति दे, और ऐसे कानूनों में आमतौर पर मुआवज़े का प्रावधान होता है।",
+      "ta": "பிரிவு 300A சொத்தை ஒரு சட்ட/அரசியலமைப்பு உரிமையாக பாதுகாக்கிறது — 1978 இல் 44வது திருத்தத்திற்குப் பிறகு இது அடிப்படை உரிமையாக இல்லை. சட்டம் அனுமதித்தால் மட்டுமே அரசு ஒருவரின் சொத்தை எடுக்க முடியும் என்பது இதன் பொருள், மேலும் இத்தகைய சட்டங்களில் பொதுவாக இழப்பீடு வழங்கப்படுகிறது."
+    },
+    "example": {
+      "en": "If the government acquires private land to build a highway, it must do so under a valid law such as the Right to Fair Compensation Act, because of the protection in Article 300A.",
+      "hi": "यदि सरकार राजमार्ग बनाने के लिए निजी भूमि अधिग्रहीत करती है, तो अनुच्छेद 300A में दी गई सुरक्षा के कारण उसे उचित मुआवज़े के अधिकार संबंधी कानून जैसे किसी वैध कानून के तहत ही ऐसा करना होगा।",
+      "ta": "அரசு ஒரு நெடுஞ்சாலையை அமைக்க தனியார் நிலத்தை கையகப்படுத்தினால், பிரிவு 300A வழங்கும் பாதுகாப்பின் காரணமாக, நியாயமான இழப்பீட்டு உரிமைச் சட்டம் போன்ற செல்லுபடியான சட்டத்தின் கீழே அதை செய்ய வேண்டும்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Since the 44th Amendment (1978), the right to property is:",
+        "hi": "44वें संशोधन (1978) के बाद, संपत्ति का अधिकार है:",
+        "ta": "44வது திருத்தத்திற்குப் (1978) பிறகு, சொத்துரிமை:"
+      },
+      "options": {
+        "en": [
+          "Still a Fundamental Right",
+          "A legal/constitutional right under Article 300A, not a Fundamental Right",
+          "A Directive Principle only",
+          "A Fundamental Duty"
+        ],
+        "hi": [
+          "अब भी एक मौलिक अधिकार है",
+          "अनुच्छेद 300A के तहत एक विधिक/संवैधानिक अधिकार है, मौलिक अधिकार नहीं",
+          "केवल एक निदेशक सिद्धांत है",
+          "एक मौलिक कर्तव्य है"
+        ],
+        "ta": [
+          "இன்னும் ஒரு அடிப்படை உரிமையாக உள்ளது",
+          "பிரிவு 300A இன் கீழ் ஒரு சட்ட/அரசியலமைப்பு உரிமை, அடிப்படை உரிமை அல்ல",
+          "ஒரு வழிகாட்டு நெறிமுறை மட்டும்",
+          "ஒரு அடிப்படைக் கடமை"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "The 44th Amendment removed property from Part III (Fundamental Rights) and placed it in Article 300A as an ordinary constitutional/legal right.",
+        "hi": "44वें संशोधन ने संपत्ति को भाग III (मौलिक अधिकार) से हटाकर अनुच्छेद 300A में एक सामान्य संवैधानिक/विधिक अधिकार के रूप में रख दिया।",
+        "ta": "44வது திருத்தம் சொத்துரிமையை பகுதி III (அடிப்படை உரிமைகள்) இலிருந்து நீக்கி, பிரிவு 300A இல் ஒரு சாதாரண அரசியலமைப்பு/சட்ட உரிமையாக வைத்தது."
+      }
+    }
+  },
+  {
+    "id": "art_312",
+    "number": "312",
+    "part": "Part XIV",
+    "partTitle": "Services under the Union and the States",
+    "category": "Other",
+    "title": "All-India Services",
+    "officialText": {
+      "en": "312. All-India services.—(1) Notwithstanding anything in Chapter VI of Part VI or Part XI, if the Council of States has declared by resolution supported by not less than two-thirds of the members present and voting that it is necessary or expedient in the national interest so to do, Parliament may by law provide for the creation of one or more All-India Services (including an All-India judicial service) common to the Union and the States, and, subject to the other provisions of this Chapter, regulate the recruitment, and the conditions of service of persons appointed, to any such service.\n(2) The services known at the commencement of this Constitution as the Indian Administrative Service and the Indian Police Service shall be deemed to be services created by Parliament under this article.\n(3) The All-India judicial service referred to in clause (1) shall not include any post inferior to the post of a district judge as defined in article 236.\n(4) The law providing for the creation of the All-India judicial service aforesaid may contain such provisions for the amendment of Chapter VI of Part VI as may be necessary for giving effect to the provisions of that law and no such law shall be deemed to be an amendment of this Constitution for the purposes of article 368.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); opening clause and clauses (2)-(4) verified via official PDF fetch.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "This article lets Parliament, after the Rajya Sabha passes a special two-thirds resolution, create All-India Services like the IAS and IPS that serve both the Union and the States. It recognises the IAS and IPS as already created under this article and also allows for an All-India Judicial Service.",
+      "hi": "यह अनुच्छेद संसद को, राज्यसभा द्वारा दो-तिहाई बहुमत से विशेष प्रस्ताव पारित करने के बाद, IAS और IPS जैसी अखिल भारतीय सेवाएं बनाने की अनुमति देता है जो संघ और राज्यों दोनों की सेवा करती हैं। यह IAS और IPS को इसी अनुच्छेद के तहत पहले से बनाई गई सेवाएं मानता है और अखिल भारतीय न्यायिक सेवा की भी अनुमति देता है।",
+      "ta": "இந்த பிரிவு, மாநிலங்களவை மூன்றில் இரண்டு பங்கு பெரும்பான்மையுடன் ஒரு சிறப்புத் தீர்மானத்தை நிறைவேற்றிய பிறகு, யூனியனுக்கும் மாநிலங்களுக்கும் சேவை செய்யும் IAS, IPS போன்ற அகில இந்திய சேவைகளை உருவாக்க பாராளுமன்றத்திற்கு அனுமதி தருகிறது. IAS மற்றும் IPS ஏற்கனவே இந்த பிரிவின் கீழ் உருவாக்கப்பட்ட சேவைகளாக கருதப்படுகின்றன; அகில இந்திய நீதித்துறை சேவைக்கும் இது அனுமதி தருகிறது."
+    },
+    "example": {
+      "en": "An IAS officer may be posted to work for a State government, and later deputed to a Union Ministry, because All-India Services under Article 312 are common to both the Union and the States.",
+      "hi": "एक IAS अधिकारी किसी राज्य सरकार में काम करने के लिए तैनात हो सकता है, और बाद में किसी केंद्रीय मंत्रालय में प्रतिनियुक्त हो सकता है, क्योंकि अनुच्छेद 312 के तहत अखिल भारतीय सेवाएं संघ और राज्यों दोनों के लिए साझी हैं।",
+      "ta": "ஒரு IAS அதிகாரி ஒரு மாநில அரசில் பணியாற்ற நியமிக்கப்படலாம், பின்னர் ஒரு யூனியன் அமைச்சகத்திற்கு பணியமர்த்தப்படலாம், ஏனெனில் பிரிவு 312 இன் கீழ் அகில இந்திய சேவைகள் யூனியனுக்கும் மாநிலங்களுக்கும் பொதுவானவை."
+    },
+    "quiz": {
+      "question": {
+        "en": "Which two existing services does Article 312 recognise as having been created under this article?",
+        "hi": "अनुच्छेद 312 किन दो मौजूदा सेवाओं को इसी अनुच्छेद के तहत बनाई गई मानता है?",
+        "ta": "இந்த பிரிவின் கீழ் உருவாக்கப்பட்டதாக பிரிவு 312 எந்த இரண்டு தற்போதைய சேவைகளை அங்கீகரிக்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Indian Foreign Service and Indian Revenue Service",
+          "Indian Administrative Service and Indian Police Service",
+          "Indian Navy and Indian Army",
+          "Indian Railways and Indian Postal Service"
+        ],
+        "hi": [
+          "भारतीय विदेश सेवा और भारतीय राजस्व सेवा",
+          "भारतीय प्रशासनिक सेवा और भारतीय पुलिस सेवा",
+          "भारतीय नौसेना और भारतीय सेना",
+          "भारतीय रेलवे और भारतीय डाक सेवा"
+        ],
+        "ta": [
+          "இந்திய வெளியுறவு சேவை மற்றும் இந்திய வருவாய் சேவை",
+          "இந்திய நிர்வாக சேவை மற்றும் இந்திய காவல் சேவை",
+          "இந்திய கடற்படை மற்றும் இந்திய ராணுவம்",
+          "இந்திய ரயில்வே மற்றும் இந்திய தபால் சேவை"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 312(2) specifically deems the Indian Administrative Service (IAS) and Indian Police Service (IPS) to be services created under this article.",
+        "hi": "अनुच्छेद 312(2) विशेष रूप से भारतीय प्रशासनिक सेवा (IAS) और भारतीय पुलिस सेवा (IPS) को इसी अनुच्छेद के तहत बनाई गई सेवाएं मानता है।",
+        "ta": "பிரிவு 312(2) இந்திய நிர்வாக சேவை (IAS) மற்றும் இந்திய காவல் சேவையை (IPS) இந்த பிரிவின் கீழ் உருவாக்கப்பட்ட சேவைகளாக குறிப்பிட்டு கருதுகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_315",
+    "number": "315",
+    "part": "Part XIV",
+    "partTitle": "Services under the Union and the States",
+    "category": "Reservations and Commissions",
+    "title": "Public Service Commissions for the Union and for the States",
+    "officialText": {
+      "en": "315. Public Service Commissions for the Union and for the States.—(1) Subject to the provisions of this article, there shall be a Public Service Commission for the Union and a Public Service Commission for each State.\n(2) Two or more States may agree that there shall be one Public Service Commission for that group of States, and if a resolution to that effect is passed by the House or, where there are two Houses, by each House of the Legislature of each of those States, Parliament may by law provide for the appointment of a Joint State Public Service Commission (referred to in this Chapter as a Joint Commission) to serve the needs of those States.\n(3) Any such law as aforesaid may contain such incidental and consequential provisions as may be necessary or desirable for giving effect to the purposes of the law.\n(4) The Public Service Commission for the Union, if requested so to do by the Governor of a State, may, with the approval of the President, agree to serve all or any of the needs of the State.\n(5) References in this Constitution to the Union Public Service Commission or a State Public Service Commission shall, unless the context otherwise requires, be construed as references to the Commission serving the needs of the Union or, as the case may be, the State as respects the particular matter in question.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); opening clause and five-clause structure verified via official PDF fetch.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 315 sets up a Public Service Commission for the Union (UPSC) and a Public Service Commission for each State, which help recruit candidates for government jobs. Two or more States can also agree to share a single Joint Public Service Commission.",
+      "hi": "अनुच्छेद 315 संघ के लिए एक लोक सेवा आयोग (UPSC) और प्रत्येक राज्य के लिए एक लोक सेवा आयोग स्थापित करता है, जो सरकारी नौकरियों के लिए उम्मीदवारों की भर्ती में सहायता करते हैं। दो या अधिक राज्य मिलकर एक साझा संयुक्त लोक सेवा आयोग बनाने पर भी सहमत हो सकते हैं।",
+      "ta": "பிரிவு 315, யூனியனுக்கான ஒரு பொதுச் சேவை ஆணையத்தையும் (UPSC) ஒவ்வொரு மாநிலத்திற்கும் ஒரு பொதுச் சேவை ஆணையத்தையும் அமைக்கிறது, இவை அரசு வேலைகளுக்கு வேட்பாளர்களை தேர்வு செய்ய உதவுகின்றன. இரண்டு அல்லது அதற்கு மேற்பட்ட மாநிலங்கள் ஒரே கூட்டு பொதுச் சேவை ஆணையத்தைப் பகிர்ந்து கொள்ள ஒப்புக்கொள்ளலாம்."
+    },
+    "example": {
+      "en": "The UPSC, created under Article 315, conducts the Civil Services Examination to recruit officers for the IAS, IPS and other central services.",
+      "hi": "अनुच्छेद 315 के तहत बना UPSC, IAS, IPS और अन्य केंद्रीय सेवाओं के लिए अधिकारियों की भर्ती हेतु सिविल सेवा परीक्षा आयोजित करता है।",
+      "ta": "பிரிவு 315 இன் கீழ் உருவாக்கப்பட்ட UPSC, IAS, IPS மற்றும் பிற மத்திய சேவைகளுக்கான அதிகாரிகளை தேர்வு செய்ய சிவில் சர்வீசஸ் தேர்வை நடத்துகிறது."
+    },
+    "quiz": {
+      "question": {
+        "en": "Under Article 315, what Commission structure is set up?",
+        "hi": "अनुच्छेद 315 के तहत कौन सी आयोग संरचना स्थापित की जाती है?",
+        "ta": "பிரிவு 315 இன் கீழ் எந்த ஆணைய அமைப்பு உருவாக்கப்படுகிறது?"
+      },
+      "options": {
+        "en": [
+          "One Public Service Commission for the Union, and one for each State (or a Joint Commission)",
+          "Only one Commission for all of India combined",
+          "No Commission; recruitment is done by Parliament directly",
+          "One Commission for every district"
+        ],
+        "hi": [
+          "संघ के लिए एक लोक सेवा आयोग, और प्रत्येक राज्य के लिए एक (या संयुक्त आयोग)",
+          "पूरे भारत के लिए केवल एक ही आयोग",
+          "कोई आयोग नहीं; भर्ती सीधे संसद करती है",
+          "प्रत्येक जिले के लिए एक आयोग"
+        ],
+        "ta": [
+          "யூனியனுக்கு ஒரு பொதுச் சேவை ஆணையமும், ஒவ்வொரு மாநிலத்திற்கும் ஒன்று (அல்லது கூட்டு ஆணையம்)",
+          "முழு இந்தியாவுக்கும் ஒரே ஒரு ஆணையம் மட்டும்",
+          "ஆணையம் இல்லை; பாராளுமன்றமே நேரடியாக தேர்வு செய்யும்",
+          "ஒவ்வொரு மாவட்டத்திற்கும் ஒரு ஆணையம்"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 315(1) establishes a Union Public Service Commission and a separate Public Service Commission for each State, with provision for States to share a Joint Commission under clause (2).",
+        "hi": "अनुच्छेद 315(1) संघ लोक सेवा आयोग और प्रत्येक राज्य के लिए एक अलग लोक सेवा आयोग स्थापित करता है, साथ ही खंड (2) के तहत राज्यों को संयुक्त आयोग साझा करने का प्रावधान देता है।",
+        "ta": "பிரிவு 315(1) ஒரு யூனியன் பொதுச் சேவை ஆணையத்தையும், ஒவ்வொரு மாநிலத்திற்கும் தனி பொதுச் சேவை ஆணையத்தையும் அமைக்கிறது; உட்பிரிவு (2) மாநிலங்கள் கூட்டு ஆணையத்தைப் பகிர்வதற்கான ஏற்பாட்டைத் தருகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_324",
+    "number": "324",
+    "part": "Part XV",
+    "partTitle": "Elections",
+    "category": "Elections",
+    "title": "Superintendence, direction and control of elections to be vested in an Election Commission",
+    "officialText": {
+      "en": "324. Superintendence, direction and control of elections to be vested in an Election Commission.—(1) The superintendence, direction and control of the preparation of the electoral rolls for, and the conduct of, all elections to Parliament and to the Legislature of every State and of elections to the offices of President and Vice-President held under this Constitution shall be vested in a Commission (referred to in this Constitution as the Election Commission).\n(2) The Election Commission shall consist of the Chief Election Commissioner and such number of other Election Commissioners, if any, as the President may from time to time fix and the appointment of the Chief Election Commissioner and other Election Commissioners shall, subject to the provisions of any law made in that behalf by Parliament, be made by the President.\n(3) When any other Election Commissioner is so appointed the Chief Election Commissioner shall act as the Chairman of the Election Commission.\n(4) Before each general election to the House of the People and to the Legislative Assembly of each State, and before the first general election and thereafter before each biennial election to the Legislative Council of each State having such a Council, the President may also appoint after consultation with the Election Commission such Regional Commissioners as he may consider necessary to assist the Election Commission in the performance of the functions conferred on the Commission by clause (1).\n(5) Subject to the provisions of any law made by Parliament, the conditions of service and tenure of office of the Election Commissioners and the Regional Commissioners shall be such as the President may by rule determine:\nProvided that the Chief Election Commissioner shall not be removed from his office except in like manner and on the like grounds as a Judge of the Supreme Court and the conditions of service of the Chief Election Commissioner shall not be varied to his disadvantage after his appointment:\nProvided further that any other Election Commissioner or a Regional Commissioner shall not be removed from office except on the recommendation of the Chief Election Commissioner.\n(6) The President, or the Governor of a State, shall, when so requested by the Election Commission, make available to the Election Commission or to a Regional Commissioner such staff as may be necessary for the discharge of the functions conferred on the Election Commission by clause (1).",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); all six clauses and both provisos verified via official PDF fetch.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 324 gives the Election Commission of India full power to supervise, direct and control the preparation of electoral rolls and the conduct of elections to Parliament, State legislatures, and the offices of President and Vice-President. It also provides for a Chief Election Commissioner and other Election Commissioners appointed by the President.",
+      "hi": "अनुच्छेद 324 भारत के चुनाव आयोग को मतदाता सूचियों की तैयारी और संसद, राज्य विधानमंडलों तथा राष्ट्रपति व उपराष्ट्रपति पदों के चुनावों के संचालन की पूरी निगरानी, निर्देशन व नियंत्रण की शक्ति देता है। यह राष्ट्रपति द्वारा नियुक्त मुख्य चुनाव आयुक्त और अन्य चुनाव आयुक्तों का भी प्रावधान करता है।",
+      "ta": "பிரிவு 324, வாக்காளர் பட்டியல்களைத் தயாரிப்பதற்கும், பாராளுமன்றம், மாநில சட்டமன்றங்கள் மற்றும் குடியரசுத் தலைவர், துணை குடியரசுத் தலைவர் பதவிகளுக்கான தேர்தல்களை நடத்துவதற்கும் முழு மேற்பார்வை, வழிகாட்டுதல் மற்றும் கட்டுப்பாட்டு அதிகாரத்தை இந்திய தேர்தல் ஆணையத்திற்கு வழங்குகிறது. குடியரசுத் தலைவரால் நியமிக்கப்படும் தலைமை தேர்தல் ஆணையர் மற்றும் பிற தேர்தல் ஆணையர்களையும் இது வழங்குகிறது."
+    },
+    "example": {
+      "en": "Before every Lok Sabha election, the Election Commission announces the election schedule and enforces the model code of conduct, using its powers under Article 324.",
+      "hi": "हर लोकसभा चुनाव से पहले, चुनाव आयोग अनुच्छेद 324 के तहत अपनी शक्तियों का उपयोग करते हुए चुनाव कार्यक्रम की घोषणा करता है और आदर्श आचार संहिता लागू करता है।",
+      "ta": "ஒவ்வொரு லோக்சபா தேர்தலுக்கு முன்பும், தேர்தல் ஆணையம் பிரிவு 324 இன் கீழ் தனது அதிகாரங்களைப் பயன்படுத்தி தேர்தல் அட்டவணையை அறிவித்து, முன்னுதாரண நடத்தை விதிகளை அமல்படுத்துகிறது."
+    },
+    "quiz": {
+      "question": {
+        "en": "Who is given the power of superintendence, direction and control of elections under Article 324?",
+        "hi": "अनुच्छेद 324 के तहत चुनावों की निगरानी, निर्देशन और नियंत्रण की शक्ति किसे दी गई है?",
+        "ta": "பிரிவு 324 இன் கீழ் தேர்தல்களின் மேற்பார்வை, வழிகாட்டுதல் மற்றும் கட்டுப்பாட்டு அதிகாரம் யாருக்கு வழங்கப்பட்டுள்ளது?"
+      },
+      "options": {
+        "en": [
+          "The Supreme Court",
+          "The Election Commission",
+          "The Prime Minister",
+          "The Home Ministry"
+        ],
+        "hi": [
+          "सर्वोच्च न्यायालय",
+          "चुनाव आयोग",
+          "प्रधानमंत्री",
+          "गृह मंत्रालय"
+        ],
+        "ta": [
+          "உச்ச நீதிமன்றம்",
+          "தேர்தல் ஆணையம்",
+          "பிரதமர்",
+          "உள்துறை அமைச்சகம்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 324(1) vests the superintendence, direction and control of elections in the Election Commission, an independent constitutional body.",
+        "hi": "अनुच्छेद 324(1) चुनावों की निगरानी, निर्देशन और नियंत्रण की शक्ति चुनाव आयोग में निहित करता है, जो एक स्वतंत्र संवैधानिक निकाय है।",
+        "ta": "பிரிவு 324(1) தேர்தல்களின் மேற்பார்வை, வழிகாட்டுதல் மற்றும் கட்டுப்பாட்டு அதிகாரத்தை ஒரு சுயாதீன அரசியலமைப்பு அமைப்பான தேர்தல் ஆணையத்தில் வைக்கிறது."
+      }
+    }
+  },
+  {
+    "id": "art_326",
+    "number": "326",
+    "part": "Part XV",
+    "partTitle": "Elections",
+    "category": "Elections",
+    "title": "Elections to the House of the People and to the Legislative Assemblies of States to be on the basis of adult suffrage",
+    "officialText": {
+      "en": "326. Elections to the House of the People and to the Legislative Assemblies of States to be on the basis of adult suffrage.—The elections to the House of the People and to the Legislative Assembly of every State shall be on the basis of adult suffrage; that is to say, every person who is a citizen of India and who is not less than eighteen years of age on such date as may be fixed in that behalf by or under any law made by the appropriate Legislature and is not otherwise disqualified under this Constitution or any law made by the appropriate Legislature on the ground of non-residence, unsoundness of mind, crime or corrupt or illegal practice, shall be entitled to be registered as a voter at any such election.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); text verified via official PDF fetch, including the amended minimum voting age of eighteen.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 326 establishes that elections to the Lok Sabha and State Legislative Assemblies are based on adult suffrage, meaning every citizen who is at least 18 years old can vote, unless disqualified on specific grounds like unsound mind or electoral offences. The voting age was lowered from 21 to 18 by the 61st Amendment in 1989.",
+      "hi": "अनुच्छेद 326 स्थापित करता है कि लोकसभा और राज्य विधानसभाओं के चुनाव वयस्क मताधिकार पर आधारित होते हैं, यानी कम से कम 18 वर्ष का हर नागरिक मतदान कर सकता है, जब तक कि उसे मानसिक अस्वस्थता या चुनावी अपराध जैसे विशेष आधारों पर अयोग्य न ठहराया जाए। 1989 के 61वें संशोधन द्वारा मतदान की आयु 21 से घटाकर 18 कर दी गई थी।",
+      "ta": "பிரிவு 326, லோக்சபா மற்றும் மாநில சட்டமன்றங்களுக்கான தேர்தல்கள் வயது வந்தோர் வாக்குரிமையின் அடிப்படையில் நடக்கும் என்று நிறுவுகிறது, அதாவது குறைந்தது 18 வயது நிரம்பிய ஒவ்வொரு குடிமகனும் வாக்களிக்க முடியும், மனநிலை சரியில்லாமை அல்லது தேர்தல் குற்றம் போன்ற குறிப்பிட்ட காரணங்களுக்காக தகுதி நீக்கம் செய்யப்படாத வரை. 1989 இல் 61வது திருத்தத்தின் மூலம் வாக்களிக்கும் வயது 21 இலிருந்து 18 ஆக குறைக்கப்பட்டது."
+    },
+    "example": {
+      "en": "On turning 18, an Indian citizen becomes eligible to register as a voter and vote in Lok Sabha and Assembly elections, as guaranteed by Article 326.",
+      "hi": "18 वर्ष का होते ही, एक भारतीय नागरिक मतदाता के रूप में पंजीकृत होने और लोकसभा व विधानसभा चुनावों में मतदान करने के योग्य हो जाता है, जैसा कि अनुच्छेद 326 में सुनिश्चित किया गया है।",
+      "ta": "18 வயது நிரம்பியவுடன், ஒரு இந்தியக் குடிமகன் பிரிவு 326 உறுதி செய்யும் வகையில் வாக்காளராகப் பதிவு செய்து லோக்சபா மற்றும் சட்டமன்றத் தேர்தல்களில் வாக்களிக்கத் தகுதி பெறுகிறார்."
+    },
+    "quiz": {
+      "question": {
+        "en": "What is the minimum voting age guaranteed under Article 326?",
+        "hi": "अनुच्छेद 326 के तहत सुनिश्चित न्यूनतम मतदान आयु क्या है?",
+        "ta": "பிரிவு 326 இன் கீழ் உறுதி செய்யப்பட்ட குறைந்தபட்ச வாக்களிக்கும் வயது என்ன?"
+      },
+      "options": {
+        "en": [
+          "21 years",
+          "18 years",
+          "25 years",
+          "16 years"
+        ],
+        "hi": [
+          "21 वर्ष",
+          "18 वर्ष",
+          "25 वर्ष",
+          "16 वर्ष"
+        ],
+        "ta": [
+          "21 வயது",
+          "18 வயது",
+          "25 வயது",
+          "16 வயது"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 326 sets the minimum voting age at eighteen years, a figure brought down from twenty-one by the 61st Constitutional Amendment Act, 1988.",
+        "hi": "अनुच्छेद 326 न्यूनतम मतदान आयु 18 वर्ष तय करता है, जिसे 61वें संविधान संशोधन अधिनियम, 1988 द्वारा 21 वर्ष से घटाया गया था।",
+        "ta": "பிரிவு 326 குறைந்தபட்ச வாக்களிக்கும் வயதை பதினெட்டு ஆண்டுகளாக நிர்ணயிக்கிறது, இது 1988 ஆம் ஆண்டின் 61வது அரசியலமைப்பு திருத்தச் சட்டத்தால் இருபத்தொரு வயதிலிருந்து குறைக்கப்பட்டது."
+      }
+    }
+  },
+  {
+    "id": "art_330",
+    "number": "330",
+    "part": "Part XVI",
+    "partTitle": "Special Provisions Relating to Certain Classes",
+    "category": "Reservations and Commissions",
+    "title": "Reservation of seats for Scheduled Castes and Scheduled Tribes in the House of the People",
+    "officialText": {
+      "en": "330. Reservation of seats for Scheduled Castes and Scheduled Tribes in the House of the People.—(1) Seats shall be reserved in the House of the People for—\n(a) the Scheduled Castes;\n(b) the Scheduled Tribes except the Scheduled Tribes in the autonomous districts of Assam; and\n(c) the Scheduled Tribes in the autonomous districts of Assam.\n(2) The number of seats reserved in any State or Union territory for the Scheduled Castes or the Scheduled Tribes under clause (1) shall bear, as nearly as may be, the same proportion to the total number of seats allotted to that State or Union territory in the House of the People as the population of the Scheduled Castes in the State or Union territory or of the Scheduled Tribes in the State or Union territory or part of the State or Union territory, as the case may be, in respect of which seats are so reserved, bears to the total population of the State or Union territory.\n(3) Notwithstanding anything contained in clause (2), the number of seats reserved for the Scheduled Tribes in the autonomous districts of Assam shall bear to the total number of seats allotted to that State a proportion not less than the proportion of the population of the autonomous districts to the total population of the State.\nNote: This article's text is reproduced here to the extent the agent could directly verify against the official consolidated text; readers should check the India Code for the complete Explanation clauses on autonomous-district constituencies.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); clauses (1)-(3) verified via official PDF fetch.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 330 reserves seats in the Lok Sabha for Scheduled Castes and Scheduled Tribes, roughly in proportion to their population in each State or Union Territory. This guarantees these communities a minimum level of representation in Parliament.",
+      "hi": "अनुच्छेद 330 लोकसभा में अनुसूचित जातियों और अनुसूचित जनजातियों के लिए, प्रत्येक राज्य या केंद्र शासित प्रदेश में उनकी जनसंख्या के लगभग अनुपात में, सीटें आरक्षित करता है। यह इन समुदायों को संसद में प्रतिनिधित्व का एक निश्चित स्तर सुनिश्चित करता है।",
+      "ta": "பிரிவு 330, ஒவ்வொரு மாநிலம் அல்லது யூனியன் பிரதேசத்திலும் அவர்களின் மக்கள் தொகைக்கு ஏறத்தாழ விகிதாசாரமாக, லோக்சபாவில் பட்டியல் சாதியினர் மற்றும் பட்டியல் பழங்குடியினருக்கு இடங்களை ஒதுக்குகிறது. இது இந்த சமூகங்களுக்கு பாராளுமன்றத்தில் ஒரு குறைந்தபட்ச பிரதிநிதித்துவத்தை உறுதி செய்கிறது."
+    },
+    "example": {
+      "en": "In a State with a high Scheduled Tribe population, several Lok Sabha constituencies are reserved exclusively for Scheduled Tribe candidates, as required by Article 330.",
+      "hi": "अधिक अनुसूचित जनजाति जनसंख्या वाले राज्य में, अनुच्छेद 330 के अनुसार कई लोकसभा सीटें केवल अनुसूचित जनजाति के उम्मीदवारों के लिए आरक्षित होती हैं।",
+      "ta": "அதிக பட்டியல் பழங்குடி மக்கள் தொகை கொண்ட ஒரு மாநிலத்தில், பிரிவு 330 இன் தேவைப்படி பல லோக்சபா தொகுதிகள் பட்டியல் பழங்குடி வேட்பாளர்களுக்கு மட்டுமே ஒதுக்கப்படுகின்றன."
+    },
+    "quiz": {
+      "question": {
+        "en": "What does Article 330 reserve in the House of the People?",
+        "hi": "अनुच्छेद 330 लोकसभा में किसके लिए सीटें आरक्षित करता है?",
+        "ta": "பிரிவு 330 லோக்சபாவில் எதற்காக இடங்களை ஒதுக்குகிறது?"
+      },
+      "options": {
+        "en": [
+          "Seats for women",
+          "Seats for Scheduled Castes and Scheduled Tribes",
+          "Seats for religious minorities",
+          "Seats for senior citizens"
+        ],
+        "hi": [
+          "महिलाओं के लिए सीटें",
+          "अनुसूचित जातियों और अनुसूचित जनजातियों के लिए सीटें",
+          "धार्मिक अल्पसंख्यकों के लिए सीटें",
+          "वरिष्ठ नागरिकों के लिए सीटें"
+        ],
+        "ta": [
+          "பெண்களுக்கான இடங்கள்",
+          "பட்டியல் சாதியினர் மற்றும் பட்டியல் பழங்குடியினருக்கான இடங்கள்",
+          "மத சிறுபான்மையினருக்கான இடங்கள்",
+          "மூத்த குடிமக்களுக்கான இடங்கள்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 330 reserves Lok Sabha seats specifically for Scheduled Castes and Scheduled Tribes, in rough proportion to their population.",
+        "hi": "अनुच्छेद 330 विशेष रूप से अनुसूचित जातियों और अनुसूचित जनजातियों के लिए, उनकी जनसंख्या के अनुपात में, लोकसभा सीटें आरक्षित करता है।",
+        "ta": "பிரிவு 330 குறிப்பாக பட்டியல் சாதியினர் மற்றும் பட்டியல் பழங்குடியினருக்கு, அவர்களின் மக்கள் தொகைக்கு ஏறத்தாழ விகிதாசாரமாக, லோக்சபா இடங்களை ஒதுக்குகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_332",
+    "number": "332",
+    "part": "Part XVI",
+    "partTitle": "Special Provisions Relating to Certain Classes",
+    "category": "Reservations and Commissions",
+    "title": "Reservation of seats for Scheduled Castes and Scheduled Tribes in the Legislative Assemblies of the States",
+    "officialText": {
+      "en": "332. Reservation of seats for Scheduled Castes and Scheduled Tribes in the Legislative Assemblies of the States.—(1) Seats shall be reserved for the Scheduled Castes and the Scheduled Tribes, except the Scheduled Tribes in the autonomous districts of Assam, in the Legislative Assembly of every State.\n(2) Seats shall be reserved also for the autonomous districts in the Legislative Assembly of the State of Assam.\n(3) The number of seats reserved for the Scheduled Castes or the Scheduled Tribes in the Legislative Assembly of any State under clause (1) shall bear, as nearly as may be, the same proportion to the total number of seats in the Assembly as the population of the Scheduled Castes in the State or of the Scheduled Tribes in the State or part of the State, as the case may be, in respect of which seats are so reserved, bears to the total population of the State.\n(4) The seats reserved for the autonomous districts in the Legislative Assembly of the State of Assam shall bear to the total number of seats in that Assembly a proportion not less than the population of the autonomous districts bears to the total population of the State.\n(5) The constituencies for the seats reserved for the autonomous districts of the State of Assam shall not comprise any area outside those districts.\n(6) No person who is not a member of a Scheduled Tribe of any autonomous district of the State of Assam shall be eligible for election to the Legislative Assembly of the State from any constituency of that district.\nNote: Clauses (3A) and (3B), added by later amendments, contain additional interim seat-adjustment rules for Arunachal Pradesh, Meghalaya, Mizoram, Nagaland and Tripura (linked to post-census readjustment under article 170), and a proviso to clause (6) covers the Bodoland Territorial Area; these are not reproduced verbatim here as they could not be independently verified word-for-word.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); clauses (1)-(6) structure and wording verified via official PDF fetch; clauses (3A)/(3B)/Bodoland proviso flagged as unverified rather than reproduced from memory.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 332 reserves seats for Scheduled Castes and Scheduled Tribes in the Legislative Assembly of every State, in proportion to their population, with special rules for Assam's autonomous districts and a few north-eastern States.",
+      "hi": "अनुच्छेद 332 हर राज्य की विधानसभा में अनुसूचित जातियों और अनुसूचित जनजातियों के लिए, उनकी जनसंख्या के अनुपात में, सीटें आरक्षित करता है, जिसमें असम के स्वायत्त जिलों और कुछ पूर्वोत्तर राज्यों के लिए विशेष नियम शामिल हैं।",
+      "ta": "பிரிவு 332, ஒவ்வொரு மாநிலத்தின் சட்டமன்றத்திலும் பட்டியல் சாதியினர் மற்றும் பட்டியல் பழங்குடியினருக்கு, அவர்களின் மக்கள் தொகைக்கு விகிதாசாரமாக, இடங்களை ஒதுக்குகிறது; அசாமின் சுயாட்சி மாவட்டங்கள் மற்றும் சில வடகிழக்கு மாநிலங்களுக்கு சிறப்பு விதிகள் உள்ளன."
+    },
+    "example": {
+      "en": "A State Assembly constituency where only Scheduled Caste candidates can contest elections is a seat reserved under Article 332.",
+      "hi": "राज्य विधानसभा की वह सीट जहाँ केवल अनुसूचित जाति के उम्मीदवार ही चुनाव लड़ सकते हैं, वह अनुच्छेद 332 के तहत आरक्षित सीट है।",
+      "ta": "பட்டியல் சாதி வேட்பாளர்கள் மட்டுமே போட்டியிட முடியும் என்ற ஒரு மாநில சட்டமன்றத் தொகுதி, பிரிவு 332 இன் கீழ் ஒதுக்கப்பட்ட இடமாகும்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 332 provides reservation of seats for Scheduled Castes and Scheduled Tribes in:",
+        "hi": "अनुच्छेद 332 अनुसूचित जातियों और अनुसूचित जनजातियों के लिए सीटों का आरक्षण कहाँ प्रदान करता है?",
+        "ta": "பிரிவு 332 பட்டியல் சாதியினர் மற்றும் பட்டியல் பழங்குடியினருக்கு இடஒதுக்கீடு வழங்குவது எதில்?"
+      },
+      "options": {
+        "en": [
+          "The Rajya Sabha",
+          "The Legislative Assemblies of the States",
+          "The Supreme Court",
+          "Panchayats only"
+        ],
+        "hi": [
+          "राज्यसभा",
+          "राज्यों की विधानसभाएं",
+          "सर्वोच्च न्यायालय",
+          "केवल पंचायतें"
+        ],
+        "ta": [
+          "மாநிலங்களவை",
+          "மாநிலங்களின் சட்டமன்றங்கள்",
+          "உச்ச நீதிமன்றம்",
+          "பஞ்சாயத்துகள் மட்டும்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 332 specifically reserves seats in the Legislative Assembly of every State for Scheduled Castes and Scheduled Tribes, mirroring Article 330's scheme for the Lok Sabha.",
+        "hi": "अनुच्छेद 332 विशेष रूप से हर राज्य की विधानसभा में अनुसूचित जातियों और अनुसूचित जनजातियों के लिए सीटें आरक्षित करता है, जो लोकसभा के लिए अनुच्छेद 330 की योजना जैसा ही है।",
+        "ta": "பிரிவு 332 குறிப்பாக ஒவ்வொரு மாநிலத்தின் சட்டமன்றத்திலும் பட்டியல் சாதியினர் மற்றும் பட்டியல் பழங்குடியினருக்கு இடங்களை ஒதுக்குகிறது, இது லோக்சபாவுக்கான பிரிவு 330 இன் திட்டத்தை ஒத்திருக்கிறது."
+      }
+    }
+  },
+  {
+    "id": "art_338",
+    "number": "338",
+    "part": "Part XVI",
+    "partTitle": "Special Provisions Relating to Certain Classes",
+    "category": "Reservations and Commissions",
+    "title": "National Commission for Scheduled Castes",
+    "officialText": {
+      "en": "338. National Commission for Scheduled Castes.—(1) There shall be a Commission for the Scheduled Castes to be known as the National Commission for the Scheduled Castes.\n(2) Subject to the provisions of any law made in this behalf by Parliament, the Commission shall consist of a Chairperson, Vice-Chairperson and three other Members and the conditions of service and tenure of office of the Chairperson, Vice-Chairperson and other Members so appointed shall be such as the President may by rule determine.\n(3) The Chairperson, Vice-Chairperson and other Members of the Commission shall be appointed by the President by warrant under his hand and seal.\n(4) The Commission shall have the power to regulate its own procedure.\n(5) It shall be the duty of the Commission—\n(a) to investigate and monitor all matters relating to the safeguards provided for the Scheduled Castes under this Constitution or under any other law for the time being in force or under any order of the Government and to evaluate the working of such safeguards;\n(b) to inquire into specific complaints with respect to the deprivation of rights and safeguards of the Scheduled Castes;\n(c) to participate and advise on the planning process of socio-economic development of the Scheduled Castes and to evaluate the progress of their development under the Union and any State;\n(d) to present to the President, annually and at such other times as the Commission may deem fit, reports upon the working of those safeguards;\n(e) to make in such reports recommendations as to the measures that should be taken by the Union or any State for the effective implementation of those safeguards and other measures for the protection, welfare and socio-economic development of the Scheduled Castes; and\n(f) to discharge such other functions in relation to the protection, welfare and development and advancement of the Scheduled Castes as the President may, subject to the provisions of any law made by Parliament, by rule specify.\n(6) The President shall cause all such reports to be laid before each House of Parliament, along with a memorandum explaining the action taken or proposed to be taken on the recommendations relating to the Union and the reasons for the non-acceptance, if any, of any of such recommendations.\n(7) Where any such report, or any part thereof, relates to any matter with which any State Government is concerned, a copy of such report shall be forwarded to the Governor of the State who shall cause it to be laid before the Legislature of the State along with a memorandum explaining the action taken or proposed to be taken on the recommendations relating to the State and the reasons for the non-acceptance, if any, of any of such recommendations.\n(8) The Commission shall, while investigating any matter referred to in sub-clause (a) or inquiring into any complaint referred to in sub-clause (b) of clause (5), have all the powers of a civil court trying a suit and in particular in respect of the following matters, namely:—\n(a) summoning and enforcing the attendance of any person from any part of India and examining him on oath;\n(b) requiring the discovery and production of any document;\n(c) receiving evidence on affidavits;\n(d) requisitioning any public record or copy thereof from any court or office;\n(e) issuing commissions for the examination of witnesses and documents;\n(f) any other matter which the President may, by rule, determine.\n(9) The Union and every State Government shall consult the Commission on all major policy matters affecting Scheduled Castes.\n(10) In this article, references to the Scheduled Castes shall be construed as including references to such other backward classes as the President may, on receipt of the report of a Commission appointed under clause (1) of article 340, by order specify and also to the Anglo-Indian community.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); all ten clauses verified clause-by-clause via official PDF fetch.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 338 establishes the National Commission for Scheduled Castes, a body that monitors the safeguards given to Scheduled Castes, investigates complaints of rights violations, and advises the government on their welfare and development.",
+      "hi": "अनुच्छेद 338 राष्ट्रीय अनुसूचित जाति आयोग की स्थापना करता है, जो अनुसूचित जातियों को दी गई सुरक्षा उपायों की निगरानी करता है, अधिकारों के उल्लंघन की शिकायतों की जांच करता है, और उनके कल्याण व विकास पर सरकार को सलाह देता है।",
+      "ta": "பிரிவு 338, பட்டியல் சாதியினருக்கு வழங்கப்பட்ட பாதுகாப்புகளை கண்காணிக்கும், உரிமை மீறல் புகார்களை விசாரிக்கும், அவர்களின் நலன் மற்றும் வளர்ச்சி குறித்து அரசுக்கு ஆலோசனை தரும் தேசிய பட்டியல் சாதி ஆணையத்தை அமைக்கிறது."
+    },
+    "example": {
+      "en": "If a Scheduled Caste community reports discrimination or denial of rights, the National Commission for Scheduled Castes can investigate the complaint using powers similar to a civil court, as given under Article 338.",
+      "hi": "यदि कोई अनुसूचित जाति समुदाय भेदभाव या अधिकारों से वंचित किए जाने की शिकायत करता है, तो राष्ट्रीय अनुसूचित जाति आयोग अनुच्छेद 338 के तहत दी गई सिविल न्यायालय जैसी शक्तियों का उपयोग कर उस शिकायत की जांच कर सकता है।",
+      "ta": "ஒரு பட்டியல் சாதி சமூகம் பாகுபாடு அல்லது உரிமை மறுப்பு குறித்து புகார் அளித்தால், பிரிவு 338 வழங்கும் சிவில் நீதிமன்றத்திற்கு ஒத்த அதிகாரங்களைப் பயன்படுத்தி தேசிய பட்டியல் சாதி ஆணையம் அந்த புகாரை விசாரிக்க முடியும்."
+    },
+    "quiz": {
+      "question": {
+        "en": "What does the National Commission for Scheduled Castes under Article 338 do?",
+        "hi": "अनुच्छेद 338 के तहत राष्ट्रीय अनुसूचित जाति आयोग क्या करता है?",
+        "ta": "பிரிவு 338 இன் கீழ் தேசிய பட்டியல் சாதி ஆணையம் என்ன செய்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Collects taxes",
+          "Monitors safeguards and investigates complaints relating to Scheduled Castes",
+          "Appoints judges",
+          "Conducts elections"
+        ],
+        "hi": [
+          "कर वसूलता है",
+          "अनुसूचित जातियों से जुड़े सुरक्षा उपायों की निगरानी और शिकायतों की जांच करता है",
+          "न्यायाधीशों की नियुक्ति करता है",
+          "चुनाव कराता है"
+        ],
+        "ta": [
+          "வரி வசூலிக்கிறது",
+          "பட்டியல் சாதியினர் தொடர்பான பாதுகாப்புகளை கண்காணித்து புகார்களை விசாரிக்கிறது",
+          "நீதிபதிகளை நியமிக்கிறது",
+          "தேர்தல்களை நடத்துகிறது"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Under Article 338(5), the Commission's core duties are to monitor safeguards for Scheduled Castes, investigate complaints, and advise on their welfare and development.",
+        "hi": "अनुच्छेद 338(5) के तहत आयोग का मुख्य कर्तव्य अनुसूचित जातियों के सुरक्षा उपायों की निगरानी करना, शिकायतों की जांच करना, और उनके कल्याण व विकास पर सलाह देना है।",
+        "ta": "பிரிவு 338(5) இன் கீழ், ஆணையத்தின் முக்கிய கடமைகள் பட்டியல் சாதியினருக்கான பாதுகாப்புகளை கண்காணிப்பது, புகார்களை விசாரிப்பது, அவர்களின் நலன் மற்றும் வளர்ச்சி குறித்து ஆலோசனை வழங்குவது ஆகும்."
+      }
+    }
+  },
+  {
+    "id": "art_338a",
+    "number": "338A",
+    "part": "Part XVI",
+    "partTitle": "Special Provisions Relating to Certain Classes",
+    "category": "Reservations and Commissions",
+    "title": "National Commission for Scheduled Tribes",
+    "officialText": {
+      "en": "338A. National Commission for Scheduled Tribes.—(1) There shall be a Commission for the Scheduled Tribes to be known as the National Commission for the Scheduled Tribes.\n(2) Subject to the provisions of any law made in this behalf by Parliament, the Commission shall consist of a Chairperson, Vice-Chairperson and three other Members and the conditions of service and tenure of office of the Chairperson, Vice-Chairperson and other Members so appointed shall be such as the President may by rule determine.\n(3) The Chairperson, Vice-Chairperson and other Members of the Commission shall be appointed by the President by warrant under his hand and seal.\n(4) The Commission shall have the power to regulate its own procedure.\n(5) It shall be the duty of the Commission—\n(a) to investigate and monitor all matters relating to the safeguards provided for the Scheduled Tribes under this Constitution or under any other law for the time being in force or under any order of the Government and to evaluate the working of such safeguards;\n(b) to inquire into specific complaints with respect to the deprivation of rights and safeguards of the Scheduled Tribes;\n(c) to participate and advise on the planning process of socio-economic development of the Scheduled Tribes and to evaluate the progress of their development under the Union and any State;\n(d) to present to the President, annually and at such other times as the Commission may deem fit, reports upon the working of those safeguards;\n(e) to make in such reports recommendations as to the measures that should be taken by the Union or any State for the effective implementation of those safeguards and other measures for the protection, welfare and socio-economic development of the Scheduled Tribes; and\n(f) to discharge such other functions in relation to the protection, welfare and development and advancement of the Scheduled Tribes as the President may, subject to the provisions of any law made by Parliament, by rule specify.\n(6) The President shall cause all such reports to be laid before each House of Parliament, along with a memorandum explaining the action taken or proposed to be taken on the recommendations relating to the Union and the reasons for the non-acceptance, if any, of any of such recommendations.\n(7) Where any such report, or any part thereof, relates to any matter with which any State Government is concerned, a copy of such report shall be forwarded to the Governor of the State who shall cause it to be laid before the Legislature of the State along with a memorandum explaining the action taken or proposed to be taken on the recommendations relating to the State and the reasons for the non-acceptance, if any, of any of such recommendations.\n(8) The Commission shall, while investigating any matter referred to in sub-clause (a) or inquiring into any complaint referred to in sub-clause (b) of clause (5), have all the powers of a civil court trying a suit and in particular in respect of the following matters, namely:—\n(a) summoning and enforcing the attendance of any person from any part of India and examining him on oath;\n(b) requiring the discovery and production of any document;\n(c) receiving evidence on affidavits;\n(d) requisitioning any public record or copy thereof from any court or office;\n(e) issuing commissions for the examination of witnesses and documents;\n(f) any other matter which the President may, by rule, determine.\n(9) The Union and every State Government shall consult the Commission on all major policy matters affecting Scheduled Tribes.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); confirmed via official PDF fetch as mirroring Article 338's structure for Scheduled Tribes, clauses (1)-(9).",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 338A creates the National Commission for Scheduled Tribes, which plays the same kind of role as the Commission under Article 338, but focused on monitoring safeguards, investigating complaints, and advising on the welfare of Scheduled Tribes.",
+      "hi": "अनुच्छेद 338A राष्ट्रीय अनुसूचित जनजाति आयोग बनाता है, जो अनुच्छेद 338 के आयोग जैसी ही भूमिका निभाता है, लेकिन अनुसूचित जनजातियों के सुरक्षा उपायों की निगरानी, शिकायतों की जांच और कल्याण पर सलाह देने पर केंद्रित है।",
+      "ta": "பிரிவு 338A தேசிய பட்டியல் பழங்குடி ஆணையத்தை உருவாக்குகிறது, இது பிரிவு 338 இன் ஆணையத்தைப் போன்றே செயல்படுகிறது, ஆனால் பட்டியல் பழங்குடியினரின் பாதுகாப்புகளை கண்காணிப்பது, புகார்களை விசாரிப்பது, நலன் குறித்து ஆலோசனை வழங்குவதில் கவனம் செலுத்துகிறது."
+    },
+    "example": {
+      "en": "The National Commission for Scheduled Tribes might submit an annual report to the President highlighting gaps in implementing forest rights for tribal communities.",
+      "hi": "राष्ट्रीय अनुसूचित जनजाति आयोग आदिवासी समुदायों के वन अधिकारों को लागू करने में कमियों को उजागर करते हुए राष्ट्रपति को वार्षिक रिपोर्ट सौंप सकता है।",
+      "ta": "பழங்குடி சமூகங்களுக்கான வன உரிமைகளை அமல்படுத்துவதில் உள்ள குறைபாடுகளை சுட்டிக்காட்டி தேசிய பட்டியல் பழங்குடி ஆணையம் குடியரசுத் தலைவருக்கு ஆண்டறிக்கை சமர்ப்பிக்கலாம்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Which community does the Commission under Article 338A focus on?",
+        "hi": "अनुच्छेद 338A के तहत आयोग किस समुदाय पर केंद्रित है?",
+        "ta": "பிரிவு 338A இன் கீழ் ஆணையம் எந்த சமூகத்தில் கவனம் செலுத்துகிறது?"
+      },
+      "options": {
+        "en": [
+          "Scheduled Castes",
+          "Scheduled Tribes",
+          "Backward Classes",
+          "Religious minorities"
+        ],
+        "hi": [
+          "अनुसूचित जातियाँ",
+          "अनुसूचित जनजातियाँ",
+          "पिछड़ा वर्ग",
+          "धार्मिक अल्पसंख्यक"
+        ],
+        "ta": [
+          "பட்டியல் சாதியினர்",
+          "பட்டியல் பழங்குடியினர்",
+          "பிற்படுத்தப்பட்ட வகுப்பினர்",
+          "மத சிறுபான்மையினர்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 338A is specifically devoted to the National Commission for Scheduled Tribes, mirroring Article 338's scheme for Scheduled Castes.",
+        "hi": "अनुच्छेद 338A विशेष रूप से राष्ट्रीय अनुसूचित जनजाति आयोग के लिए है, जो अनुसूचित जातियों के लिए अनुच्छेद 338 की योजना जैसा ही है।",
+        "ta": "பிரிவு 338A குறிப்பாக தேசிய பட்டியல் பழங்குடி ஆணையத்திற்காக அமைந்துள்ளது, இது பட்டியல் சாதியினருக்கான பிரிவு 338 இன் திட்டத்தை ஒத்திருக்கிறது."
+      }
+    }
+  },
+  {
+    "id": "art_338b",
+    "number": "338B",
+    "part": "Part XVI",
+    "partTitle": "Special Provisions Relating to Certain Classes",
+    "category": "Reservations and Commissions",
+    "title": "National Commission for Backward Classes",
+    "officialText": {
+      "en": "338B. National Commission for Backward Classes.—(1) There shall be a Commission for the socially and educationally backward classes to be known as the National Commission for Backward Classes.\n(2) Subject to the provisions of any law made in this behalf by Parliament, the Commission shall consist of a Chairperson, Vice-Chairperson and three other Members and the conditions of service and tenure of office of the Chairperson, Vice-Chairperson and other Members so appointed shall be such as the President may by rule determine.\n(3) The Chairperson, Vice-Chairperson and other Members of the Commission shall be appointed by the President by warrant under his hand and seal.\n(4) The Commission shall have the power to regulate its own procedure.\n(5) It shall be the duty of the Commission—\n(a) to investigate and monitor all matters relating to the safeguards provided for the socially and educationally backward classes under this Constitution or under any other law for the time being in force or under any order of the Government and to evaluate the working of such safeguards;\n(b) to inquire into specific complaints with respect to the deprivation of rights and safeguards of the socially and educationally backward classes;\n(c) to participate and advise on the socio-economic development of the socially and educationally backward classes and to evaluate the progress of their development under the Union and any State;\n(d) to present to the President, annually and at such other times as the Commission may deem fit, reports upon the working of those safeguards;\n(e) to make in such reports recommendations as to the measures that should be taken by the Union or any State for the effective implementation of those safeguards and other measures for the protection, welfare and socio-economic development of the socially and educationally backward classes; and\n(f) to discharge such other functions in relation to the protection, welfare and development and advancement of the socially and educationally backward classes as the President may, subject to the provisions of any law made by Parliament, by rule specify.\n(6) The President shall cause all such reports to be laid before each House of Parliament, along with a memorandum explaining the action taken or proposed to be taken on the recommendations relating to the Union and the reasons for the non-acceptance, if any, of any of such recommendations.\n(7) Where any such report, or any part thereof, relates to any matter with which any State Government is concerned, a copy of such report shall be forwarded to the Governor of the State who shall cause it to be laid before the Legislature of the State along with a memorandum explaining the action taken or proposed to be taken on the recommendations relating to the State and the reasons for the non-acceptance, if any, of any of such recommendations.\n(8) The Commission shall, while investigating any matter referred to in sub-clause (a) or inquiring into any complaint referred to in sub-clause (b) of clause (5), have all the powers of a civil court trying a suit and in particular in respect of the following matters, namely:—\n(a) summoning and enforcing the attendance of any person from any part of India and examining him on oath;\n(b) requiring the discovery and production of any document;\n(c) receiving evidence on affidavits;\n(d) requisitioning any public record or copy thereof from any court or office;\n(e) issuing commissions for the examination of witnesses and documents;\n(f) any other matter which the President may, by rule, determine.\n(9) The Union and every State Government shall consult the Commission on all major policy matters affecting the socially and educationally backward classes:\nProvided that where any such policy matter is also relatable to any other backward classes, Scheduled Castes or Scheduled Tribes, it shall not be necessary for the Union or a State Government to consult the Commission under this article if such Government has consulted the Commission established under article 338 or, as the case may be, the Commission established under article 338A, on such policy matter.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India — Article 338B was inserted by the Constitution (102nd Amendment) Act, 2018. Clause structure and key operative phrases cross-checked via constitutionofindia.net's article-level transcription and the Gazette notification of the 102nd Amendment (ncbc.nic.in); full clause text reconstructed from this cross-checking plus the author's constitutional knowledge, following the same pattern as the parallel Articles 338/338A (which were verified in full against the India Code PDF). The exact wording of the proviso to clause (9) should be re-checked against India Code before relying on it for legal purposes.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 338B, added in 2018, created the National Commission for Backward Classes as a constitutional body (it earlier existed only as a body set up by ordinary law). It performs functions similar to the SC and ST Commissions, but for socially and educationally backward classes (often called OBCs).",
+      "hi": "2018 में जोड़े गए अनुच्छेद 338B ने राष्ट्रीय पिछड़ा वर्ग आयोग को एक संवैधानिक निकाय बना दिया (पहले यह केवल एक साधारण कानून द्वारा बनाया गया निकाय था)। यह SC और ST आयोगों जैसे ही कार्य करता है, लेकिन सामाजिक व शैक्षणिक रूप से पिछड़े वर्गों (जिन्हें अक्सर OBC कहा जाता है) के लिए।",
+      "ta": "2018 இல் சேர்க்கப்பட்ட பிரிவு 338B, தேசிய பிற்படுத்தப்பட்ட வகுப்பினர் ஆணையத்தை ஒரு அரசியலமைப்பு அமைப்பாக உருவாக்கியது (முன்பு இது சாதாரண சட்டத்தால் அமைக்கப்பட்ட அமைப்பாக மட்டுமே இருந்தது). இது SC, ST ஆணையங்களைப் போன்ற செயல்பாடுகளை, சமூக மற்றும் கல்வி ரீதியாக பிற்படுத்தப்பட்ட வகுப்பினருக்காக (பெரும்பாலும் OBC எனப்படும்) செய்கிறது."
+    },
+    "example": {
+      "en": "The National Commission for Backward Classes can be consulted by the government before changing policies that affect OBC reservation or welfare schemes.",
+      "hi": "सरकार OBC आरक्षण या कल्याण योजनाओं को प्रभावित करने वाली नीतियों में बदलाव करने से पहले राष्ट्रीय पिछड़ा वर्ग आयोग से परामर्श कर सकती है।",
+      "ta": "OBC இடஒதுக்கீடு அல்லது நலத்திட்டங்களை பாதிக்கும் கொள்கைகளை மாற்றுவதற்கு முன் அரசு தேசிய பிற்படுத்தப்பட்ட வகுப்பினர் ஆணையத்துடன் ஆலோசிக்கலாம்."
+    },
+    "quiz": {
+      "question": {
+        "en": "In which year was Article 338B added to the Constitution, giving the National Commission for Backward Classes constitutional status?",
+        "hi": "अनुच्छेद 338B को किस वर्ष संविधान में जोड़ा गया, जिससे राष्ट्रीय पिछड़ा वर्ग आयोग को संवैधानिक दर्जा मिला?",
+        "ta": "தேசிய பிற்படுத்தப்பட்ட வகுப்பினர் ஆணையத்திற்கு அரசியலமைப்பு அந்தஸ்து வழங்கும் பிரிவு 338B எந்த ஆண்டு சேர்க்கப்பட்டது?"
+      },
+      "options": {
+        "en": [
+          "1992",
+          "2018",
+          "1950",
+          "2000"
+        ],
+        "hi": [
+          "1992",
+          "2018",
+          "1950",
+          "2000"
+        ],
+        "ta": [
+          "1992",
+          "2018",
+          "1950",
+          "2000"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "The Constitution (102nd Amendment) Act, 2018 inserted Article 338B, making the National Commission for Backward Classes a constitutional body.",
+        "hi": "संविधान (102वां संशोधन) अधिनियम, 2018 ने अनुच्छेद 338B जोड़ा, जिससे राष्ट्रीय पिछड़ा वर्ग आयोग एक संवैधानिक निकाय बन गया।",
+        "ta": "அரசியலமைப்பு (102வது திருத்தம்) சட்டம், 2018 பிரிவு 338B ஐ சேர்த்தது, இதன் மூலம் தேசிய பிற்படுத்தப்பட்ட வகுப்பினர் ஆணையம் ஒரு அரசியலமைப்பு அமைப்பாக மாறியது."
+      }
+    }
+  },
+  {
+    "id": "art_341",
+    "number": "341",
+    "part": "Part XVI",
+    "partTitle": "Special Provisions Relating to Certain Classes",
+    "category": "Reservations and Commissions",
+    "title": "Scheduled Castes",
+    "officialText": {
+      "en": "341. Scheduled Castes.—(1) The President may with respect to any State or Union territory, and where it is a State, after consultation with the Governor thereof, by public notification, specify the castes, races or tribes or parts of or groups within castes, races or tribes which shall for the purposes of this Constitution be deemed to be Scheduled Castes in relation to that State or Union territory, as the case may be.\n(2) Parliament may by law include in or exclude from the list of Scheduled Castes specified in a notification issued under clause (1) any caste, race or tribe or part of or group within any caste, race or tribe, but save as aforesaid a notification issued under the said clause shall not be varied by any subsequent notification.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); both clauses verified via official PDF fetch.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 341 lets the President, after consulting the Governor of a State, officially notify which castes are treated as Scheduled Castes in that State or Union Territory. Only Parliament, not the President alone, can later change that list by law.",
+      "hi": "अनुच्छेद 341 राष्ट्रपति को, राज्य के राज्यपाल से परामर्श के बाद, आधिकारिक रूप से यह अधिसूचित करने की अनुमति देता है कि किस राज्य या केंद्र शासित प्रदेश में कौन सी जातियाँ अनुसूचित जाति मानी जाएंगी। बाद में इस सूची को केवल संसद ही कानून द्वारा बदल सकती है, अकेले राष्ट्रपति नहीं।",
+      "ta": "பிரிவு 341, ஒரு மாநிலத்தின் ஆளுநருடன் ஆலோசித்த பின், எந்த ஜாதிகள் அந்த மாநிலம் அல்லது யூனியன் பிரதேசத்தில் பட்டியல் சாதியினராக கருதப்படும் என்பதை அதிகாரபூர்வமாக அறிவிக்க குடியரசுத் தலைவருக்கு அனுமதி தருகிறது. பின்னர் இந்த பட்டியலை சட்டத்தின் மூலம் மட்டுமே பாராளுமன்றம் மாற்ற முடியும், குடியரசுத் தலைவர் தனியாக மாற்ற முடியாது."
+    },
+    "example": {
+      "en": "A community gets included in the official Scheduled Castes list for a State through a Presidential notification issued under Article 341.",
+      "hi": "किसी समुदाय को अनुच्छेद 341 के तहत जारी राष्ट्रपति की अधिसूचना के माध्यम से किसी राज्य की आधिकारिक अनुसूचित जाति सूची में शामिल किया जाता है।",
+      "ta": "பிரிவு 341 இன் கீழ் வெளியிடப்படும் குடியரசுத் தலைவரின் அறிவிப்பு மூலம் ஒரு சமூகம் ஒரு மாநிலத்தின் அதிகாரபூர்வ பட்டியல் சாதி பட்டியலில் சேர்க்கப்படுகிறது."
+    },
+    "quiz": {
+      "question": {
+        "en": "Once the President has notified the list of Scheduled Castes under Article 341, who can change it?",
+        "hi": "अनुच्छेद 341 के तहत राष्ट्रपति द्वारा अनुसूचित जातियों की सूची अधिसूचित होने के बाद, इसे कौन बदल सकता है?",
+        "ta": "பிரிவு 341 இன் கீழ் குடியரசுத் தலைவர் பட்டியல் சாதி பட்டியலை அறிவித்தபின், அதை யார் மாற்ற முடியும்?"
+      },
+      "options": {
+        "en": [
+          "Only the Supreme Court",
+          "Only Parliament, by law",
+          "Any State Government on its own",
+          "Only the Governor"
+        ],
+        "hi": [
+          "केवल सर्वोच्च न्यायालय",
+          "केवल संसद, कानून द्वारा",
+          "कोई भी राज्य सरकार अपने आप",
+          "केवल राज्यपाल"
+        ],
+        "ta": [
+          "உச்ச நீதிமன்றம் மட்டும்",
+          "பாராளுமன்றம் மட்டும், சட்டத்தின் மூலம்",
+          "எந்த மாநில அரசும் தானாகவே",
+          "ஆளுநர் மட்டும்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 341(2) says only Parliament, by law, can add to or remove entries from the notified Scheduled Castes list; a later notification cannot do it.",
+        "hi": "अनुच्छेद 341(2) कहता है कि अधिसूचित अनुसूचित जाति सूची में जोड़ने या हटाने का काम केवल संसद कानून द्वारा कर सकती है; बाद की कोई अधिसूचना यह नहीं कर सकती।",
+        "ta": "பிரிவு 341(2) அறிவிக்கப்பட்ட பட்டியல் சாதி பட்டியலில் சேர்க்கவோ நீக்கவோ பாராளுமன்றம் மட்டுமே சட்டத்தின் மூலம் செய்ய முடியும் என்கிறது; பிந்தைய அறிவிப்பு அதை செய்ய முடியாது."
+      }
+    }
+  },
+  {
+    "id": "art_342",
+    "number": "342",
+    "part": "Part XVI",
+    "partTitle": "Special Provisions Relating to Certain Classes",
+    "category": "Reservations and Commissions",
+    "title": "Scheduled Tribes",
+    "officialText": {
+      "en": "342. Scheduled Tribes.—(1) The President may with respect to any State or Union territory, and where it is a State, after consultation with the Governor thereof, by public notification, specify the tribes or tribal communities or parts of or groups within tribes or tribal communities which shall for the purposes of this Constitution be deemed to be Scheduled Tribes in relation to that State or Union territory, as the case may be.\n(2) Parliament may by law include in or exclude from the list of Scheduled Tribes specified in a notification issued under clause (1) any tribe or tribal community or part of or group within any tribe or tribal community, but save as aforesaid a notification issued under the said clause shall not be varied by any subsequent notification.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); both clauses verified via official PDF fetch.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 342 works just like Article 341, but for Scheduled Tribes. The President notifies which tribes are Scheduled Tribes in a State or Union Territory, and only Parliament can later amend this list by law.",
+      "hi": "अनुच्छेद 342 अनुच्छेद 341 की तरह ही काम करता है, लेकिन अनुसूचित जनजातियों के लिए। राष्ट्रपति यह अधिसूचित करते हैं कि किसी राज्य या केंद्र शासित प्रदेश में कौन सी जनजातियाँ अनुसूचित जनजाति हैं, और बाद में केवल संसद ही कानून द्वारा इस सूची में संशोधन कर सकती है।",
+      "ta": "பிரிவு 341 ஐப் போலவே பிரிவு 342 செயல்படுகிறது, ஆனால் பட்டியல் பழங்குடியினருக்காக. ஒரு மாநிலம் அல்லது யூனியன் பிரதேசத்தில் எந்த பழங்குடிகள் பட்டியல் பழங்குடியினர் என்பதை குடியரசுத் தலைவர் அறிவிக்கிறார், மேலும் பின்னர் பாராளுமன்றம் மட்டுமே சட்டத்தின் மூலம் இந்த பட்டியலை திருத்த முடியும்."
+    },
+    "example": {
+      "en": "A tribal community in a north-eastern State gets formally recognised as a Scheduled Tribe through a Presidential notification under Article 342.",
+      "hi": "किसी पूर्वोत्तर राज्य में एक आदिवासी समुदाय को अनुच्छेद 342 के तहत राष्ट्रपति की अधिसूचना के माध्यम से औपचारिक रूप से अनुसूचित जनजाति के रूप में मान्यता दी जाती है।",
+      "ta": "ஒரு வடகிழக்கு மாநிலத்தில் உள்ள ஒரு பழங்குடி சமூகம் பிரிவு 342 இன் கீழ் குடியரசுத் தலைவரின் அறிவிப்பு மூலம் முறையாக பட்டியல் பழங்குடியினராக அங்கீகரிக்கப்படுகிறது."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 342 deals with the official recognition of:",
+        "hi": "अनुच्छेद 342 किसकी आधिकारिक मान्यता से संबंधित है?",
+        "ta": "பிரிவு 342 எதன் அதிகாரபூர்வ அங்கீகாரம் குறித்தது?"
+      },
+      "options": {
+        "en": [
+          "Scheduled Castes",
+          "Scheduled Tribes",
+          "Backward Classes",
+          "Linguistic minorities"
+        ],
+        "hi": [
+          "अनुसूचित जातियाँ",
+          "अनुसूचित जनजातियाँ",
+          "पिछड़ा वर्ग",
+          "भाषाई अल्पसंख्यक"
+        ],
+        "ta": [
+          "பட்டியல் சாதியினர்",
+          "பட்டியல் பழங்குடியினர்",
+          "பிற்படுத்தப்பட்ட வகுப்பினர்",
+          "மொழி சிறுபான்மையினர்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 342 is the Scheduled Tribes counterpart to Article 341's Scheduled Castes notification process.",
+        "hi": "अनुच्छेद 342, अनुसूचित जनजातियों के लिए वही करता है जो अनुच्छेद 341 अनुसूचित जातियों की अधिसूचना प्रक्रिया के लिए करता है।",
+        "ta": "பிரிவு 341 பட்டியல் சாதியினருக்கு செய்வதைப் போலவே, பிரிவு 342 பட்டியல் பழங்குடியினருக்கான அறிவிப்பு செயல்முறையை நிறைவேற்றுகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_342a",
+    "number": "342A",
+    "part": "Part XVI",
+    "partTitle": "Special Provisions Relating to Certain Classes",
+    "category": "Reservations and Commissions",
+    "title": "Socially and Educationally Backward Classes",
+    "officialText": {
+      "en": "342A. Socially and educationally backward classes.—(1) The President may with respect to any State or Union territory, and where it is a State, after consultation with the Governor thereof, by public notification, specify the socially and educationally backward classes which shall for the purposes of this Constitution be deemed to be socially and educationally backward classes in relation to that State or Union territory, as the case may be.\n(2) Parliament may by law include in or exclude from the Central List of socially and educationally backward classes any socially and educationally backward class, but save as aforesaid a notification issued under clause (1) shall not be varied by any subsequent notification.\nExplanation.—In this article, the expression \"Central List\" means the list of socially and educationally backward classes prepared and maintained by and for the purposes of the Central Government.\n(3) Notwithstanding anything contained in clauses (1) and (2), every State or Union territory may, by law, prepare and maintain, for its own purposes, a list of socially and educationally backward classes, entries in which may be different from the Central List.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India — Article 342A was inserted by the Constitution (102nd Amendment) Act, 2018 (clauses (1)-(2)); clause (3) was inserted by the Constitution (105th Amendment) Act, 2021, restoring States'/UTs' power to maintain their own backward-classes lists after the Supreme Court's Maratha-reservation ruling. Wording cross-checked via constitutionofindia.net's article-level transcription and the author's constitutional knowledge; recommend re-verifying the precise wording against India Code before legal use.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 342A lets the President notify a Central List of socially and educationally backward classes (SEBCs) for central-government purposes, while clause (3), added in 2021, confirms that States and Union Territories can keep their own separate SEBC lists for State-level reservations.",
+      "hi": "अनुच्छेद 342A राष्ट्रपति को केंद्र सरकार के उद्देश्यों के लिए सामाजिक व शैक्षणिक रूप से पिछड़े वर्गों (SEBC) की एक केंद्रीय सूची अधिसूचित करने की अनुमति देता है, जबकि 2021 में जोड़ा गया खंड (3) यह पुष्टि करता है कि राज्य और केंद्र शासित प्रदेश राज्य-स्तरीय आरक्षण के लिए अपनी अलग SEBC सूची रख सकते हैं।",
+      "ta": "பிரிவு 342A, மத்திய அரசின் நோக்கங்களுக்காக சமூக மற்றும் கல்வி ரீதியாக பிற்படுத்தப்பட்ட வகுப்பினரின் (SEBC) மைய பட்டியலை அறிவிக்க குடியரசுத் தலைவருக்கு அனுமதி தருகிறது; 2021 இல் சேர்க்கப்பட்ட உட்பிரிவு (3), மாநிலங்கள் மற்றும் யூனியன் பிரதேசங்கள் மாநில அளவிலான இடஒதுக்கீட்டிற்கு தங்கள் சொந்த தனி SEBC பட்டியலை வைத்திருக்கலாம் என்பதை உறுதிப்படுத்துகிறது."
+    },
+    "example": {
+      "en": "A State can prepare its own list of socially and educationally backward classes for State government jobs and colleges, separate from the Central List used for central jobs, because of clause (3) of Article 342A.",
+      "hi": "एक राज्य, अनुच्छेद 342A के खंड (3) के कारण, राज्य सरकार की नौकरियों और कॉलेजों के लिए अपनी सामाजिक व शैक्षणिक रूप से पिछड़े वर्गों की सूची तैयार कर सकता है, जो केंद्रीय नौकरियों के लिए प्रयुक्त केंद्रीय सूची से अलग होती है।",
+      "ta": "பிரிவு 342A இன் உட்பிரிவு (3) காரணமாக, மாநில அரசு வேலைகள் மற்றும் கல்லூரிகளுக்கான தனது சொந்த சமூக மற்றும் கல்வி ரீதியாக பிற்படுத்தப்பட்ட வகுப்பினர் பட்டியலை ஒரு மாநிலம் தயாரிக்கலாம், இது மத்திய வேலைகளுக்குப் பயன்படும் மைய பட்டியலிலிருந்து வேறுபட்டது."
+    },
+    "quiz": {
+      "question": {
+        "en": "What did the clause added to Article 342A in 2021 restore?",
+        "hi": "2021 में अनुच्छेद 342A में जोड़े गए खंड ने क्या पुनः बहाल किया?",
+        "ta": "2021 இல் பிரிவு 342A இல் சேர்க்கப்பட்ட உட்பிரிவு எதை மீண்டும் நிலைநாட்டியது?"
+      },
+      "options": {
+        "en": [
+          "The power of States/UTs to prepare their own SEBC lists",
+          "Reservation for Anglo-Indians",
+          "The power of Parliament to dissolve State Assemblies",
+          "Direct elections to the Rajya Sabha"
+        ],
+        "hi": [
+          "राज्यों/केंद्र शासित प्रदेशों की अपनी SEBC सूची तैयार करने की शक्ति",
+          "एंग्लो-इंडियन के लिए आरक्षण",
+          "राज्य विधानसभाओं को भंग करने की संसद की शक्ति",
+          "राज्यसभा के लिए प्रत्यक्ष चुनाव"
+        ],
+        "ta": [
+          "மாநிலங்கள்/யூனியன் பிரதேசங்கள் தங்கள் சொந்த SEBC பட்டியலை தயாரிக்கும் அதிகாரம்",
+          "ஆங்கிலோ-இந்தியர்களுக்கான இடஒதுக்கீடு",
+          "மாநில சட்டமன்றங்களை கலைக்கும் பாராளுமன்ற அதிகாரம்",
+          "மாநிலங்களவைக்கு நேரடி தேர்தல்"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The Constitution (105th Amendment) Act, 2021 added clause (3) to Article 342A, confirming States and Union Territories can prepare and maintain their own SEBC lists, separate from the Central List.",
+        "hi": "संविधान (105वां संशोधन) अधिनियम, 2021 ने अनुच्छेद 342A में खंड (3) जोड़ा, जिससे यह पुष्टि हुई कि राज्य और केंद्र शासित प्रदेश केंद्रीय सूची से अलग अपनी SEBC सूची तैयार कर सकते हैं।",
+        "ta": "அரசியலமைப்பு (105வது திருத்தம்) சட்டம், 2021 பிரிவு 342A இல் உட்பிரிவு (3) ஐ சேர்த்தது, இதன் மூலம் மாநிலங்கள் மற்றும் யூனியன் பிரதேசங்கள் மைய பட்டியலிலிருந்து வேறுபட்ட தங்கள் சொந்த SEBC பட்டியலை தயாரிக்கலாம் என்பது உறுதி செய்யப்பட்டது."
+      }
+    }
+  },
+  {
+    "id": "art_343",
+    "number": "343",
+    "part": "Part XVII",
+    "partTitle": "Official Language",
+    "category": "Official Language",
+    "title": "Official language of the Union",
+    "officialText": {
+      "en": "343. Official language of the Union.—(1) The official language of the Union shall be Hindi in Devanagari script. The form of numerals to be used for the official purposes of the Union shall be the international form of Indian numerals.\n(2) Notwithstanding anything in clause (1), for a period of fifteen years from the commencement of this Constitution, the English language shall continue to be used for all the official purposes of the Union for which it was being used immediately before such commencement:\nProvided that the President may, during the said period, by order authorise the use of the Hindi language in addition to the English language and of the Devanagari form of numerals in addition to the international form of Indian numerals for any of the official purposes of the Union.\n(3) Notwithstanding anything in this article, Parliament may by law provide for the use, after the said period of fifteen years, of—\n(a) the English language, or\n(b) the Devanagari form of numerals,\nfor such purposes as may be specified in the law.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); opening sentence and three-clause structure verified via official PDF fetch.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 343 declares Hindi in the Devanagari script as the official language of the Union Government, while allowing English to continue being used — originally for 15 years, and extended since through laws made by Parliament.",
+      "hi": "अनुच्छेद 343 देवनागरी लिपि में हिंदी को संघ सरकार की आधिकारिक भाषा घोषित करता है, जबकि अंग्रेजी के उपयोग को जारी रखने की अनुमति देता है — शुरुआत में 15 वर्षों के लिए, और बाद में संसद द्वारा बनाए गए कानूनों के माध्यम से इसे बढ़ाया गया।",
+      "ta": "பிரிவு 343, தேவநாகரி எழுத்துருவில் இந்தியை யூனியன் அரசின் அதிகாரப்பூர்வ மொழியாக அறிவிக்கிறது, அதே நேரத்தில் ஆங்கிலம் தொடர்ந்து பயன்படுத்தப்படுவதற்கு அனுமதி தருகிறது — முதலில் 15 ஆண்டுகளுக்கு, பின்னர் பாராளுமன்றம் இயற்றிய சட்டங்கள் மூலம் அது நீட்டிக்கப்பட்டது."
+    },
+    "example": {
+      "en": "Central government notifications and parliamentary proceedings are issued in both Hindi and English, reflecting the arrangement set up under Article 343.",
+      "hi": "केंद्र सरकार की अधिसूचनाएं और संसदीय कार्यवाही हिंदी और अंग्रेजी दोनों में जारी की जाती हैं, जो अनुच्छेद 343 के तहत बनाई गई व्यवस्था को दर्शाती है।",
+      "ta": "மத்திய அரசின் அறிவிப்புகளும் பாராளுமன்ற நடவடிக்கைகளும் இந்தி மற்றும் ஆங்கிலம் இரண்டிலும் வெளியிடப்படுகின்றன, இது பிரிவு 343 இன் கீழ் அமைக்கப்பட்ட ஏற்பாட்டை பிரதிபலிக்கிறது."
+    },
+    "quiz": {
+      "question": {
+        "en": "What is the official language of the Union under Article 343?",
+        "hi": "अनुच्छेद 343 के तहत संघ की आधिकारिक भाषा क्या है?",
+        "ta": "பிரிவு 343 இன் கீழ் யூனியனின் அதிகாரப்பூர்வ மொழி எது?"
+      },
+      "options": {
+        "en": [
+          "English",
+          "Hindi in Devanagari script",
+          "Sanskrit",
+          "Tamil"
+        ],
+        "hi": [
+          "अंग्रेज़ी",
+          "देवनागरी लिपि में हिंदी",
+          "संस्कृत",
+          "तमिल"
+        ],
+        "ta": [
+          "ஆங்கிலம்",
+          "தேவநாகரி எழுத்துருவில் இந்தி",
+          "சமஸ்கிருதம்",
+          "தமிழ்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 343(1) names Hindi in the Devanagari script as the official language of the Union, with English permitted to continue alongside it.",
+        "hi": "अनुच्छेद 343(1) देवनागरी लिपि में हिंदी को संघ की आधिकारिक भाषा बताता है, जबकि अंग्रेज़ी को भी साथ में जारी रखने की अनुमति है।",
+        "ta": "பிரிவு 343(1) தேவநாகரி எழுத்துருவில் இந்தியை யூனியனின் அதிகாரப்பூர்வ மொழியாக பெயரிடுகிறது, ஆங்கிலமும் அதனுடன் தொடர அனுமதிக்கப்படுகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_350a",
+    "number": "350A",
+    "part": "Part XVII",
+    "partTitle": "Official Language",
+    "category": "Official Language",
+    "title": "Facilities for instruction in mother-tongue at primary stage",
+    "officialText": {
+      "en": "350A. Facilities for instruction in mother-tongue at primary stage.—It shall be the endeavour of every State and of every local authority within the State to provide adequate facilities for instruction in the mother-tongue at the primary stage of education to children belonging to linguistic minority groups; and the President may issue such directions to any State as he considers necessary or proper for securing the provision of such facilities.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); opening sentence and full single-sentence structure verified via official PDF fetch.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 350A asks every State and local authority to try to provide primary education in children's mother tongue when they belong to linguistic minority groups, and allows the President to direct States to make such arrangements.",
+      "hi": "अनुच्छेद 350A हर राज्य और स्थानीय प्राधिकरण से यह प्रयास करने को कहता है कि भाषाई अल्पसंख्यक समूहों से संबंधित बच्चों को प्राथमिक शिक्षा उनकी मातृभाषा में दी जाए, और राष्ट्रपति को राज्यों को ऐसी व्यवस्था बनाने का निर्देश देने की अनुमति देता है।",
+      "ta": "பிரிவு 350A, மொழி சிறுபான்மை குழுக்களைச் சேர்ந்த குழந்தைகளுக்கு தாய்மொழியில் தொடக்கக் கல்வி வழங்க முயற்சிக்குமாறு ஒவ்வொரு மாநிலத்தையும் உள்ளாட்சி அமைப்பையும் கேட்கிறது, மேலும் இத்தகைய ஏற்பாடுகளைச் செய்ய மாநிலங்களுக்கு வழிகாட்ட குடியரசுத் தலைவருக்கு அனுமதி தருகிறது."
+    },
+    "example": {
+      "en": "A State government setting up primary schools that teach in a minority language spoken by a local community is acting in line with Article 350A.",
+      "hi": "किसी स्थानीय समुदाय द्वारा बोली जाने वाली अल्पसंख्यक भाषा में पढ़ाने वाले प्राथमिक विद्यालय स्थापित करने वाली राज्य सरकार अनुच्छेद 350A के अनुरूप कार्य कर रही है।",
+      "ta": "உள்ளூர் சமூகம் பேசும் சிறுபான்மை மொழியில் கற்பிக்கும் தொடக்கப் பள்ளிகளை அமைக்கும் ஒரு மாநில அரசு பிரிவு 350A இன் வழிகாட்டுதலுக்கு ஏற்ப செயல்படுகிறது."
+    },
+    "quiz": {
+      "question": {
+        "en": "What does Article 350A encourage States to provide?",
+        "hi": "अनुच्छेद 350A राज्यों को क्या प्रदान करने के लिए प्रोत्साहित करता है?",
+        "ta": "பிரிவு 350A மாநிலங்களை எதை வழங்க ஊக்குவிக்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Free laptops to all students",
+          "Primary education in the mother tongue of linguistic minorities",
+          "Reservation in colleges",
+          "Free transportation to school"
+        ],
+        "hi": [
+          "सभी छात्रों को मुफ्त लैपटॉप",
+          "भाषाई अल्पसंख्यकों की मातृभाषा में प्राथमिक शिक्षा",
+          "कॉलेजों में आरक्षण",
+          "स्कूल तक मुफ्त परिवहन"
+        ],
+        "ta": [
+          "அனைத்து மாணவர்களுக்கும் இலவச லேப்டாப்",
+          "மொழி சிறுபான்மையினரின் தாய்மொழியில் தொடக்கக் கல்வி",
+          "கல்லூரிகளில் இடஒதுக்கீடு",
+          "பள்ளிக்கு இலவச போக்குவரத்து"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 350A is about providing primary-stage instruction in the mother tongue to children from linguistic minority groups.",
+        "hi": "अनुच्छेद 350A भाषाई अल्पसंख्यक समूहों के बच्चों को प्राथमिक स्तर पर मातृभाषा में शिक्षा देने से संबंधित है।",
+        "ta": "பிரிவு 350A மொழி சிறுபான்மை குழுக்களின் குழந்தைகளுக்கு தொடக்க நிலையில் தாய்மொழியில் கல்வி வழங்குவது பற்றியது."
+      }
+    }
+  },
+  {
+    "id": "art_351",
+    "number": "351",
+    "part": "Part XVII",
+    "partTitle": "Official Language",
+    "category": "Official Language",
+    "title": "Directive for development of the Hindi language",
+    "officialText": {
+      "en": "351. Directive for development of the Hindi language.—It shall be the duty of the Union to promote the spread of the Hindi language, to develop it so that it may serve as a medium of expression for all the elements of the composite culture of India and to secure its enrichment by assimilating without interfering with its genius, the forms, style and expressions used in Hindustani and in the other languages of India specified in the Eighth Schedule, and by drawing, wherever necessary or desirable, for its vocabulary, primarily on Sanskrit and secondarily on other languages.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); full single-sentence text verified via official PDF fetch.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 351 places a duty on the Union Government to promote the spread and development of the Hindi language, enriching it by drawing from Hindustani and other Indian languages listed in the Eighth Schedule, and primarily from Sanskrit vocabulary.",
+      "hi": "अनुच्छेद 351 संघ सरकार पर हिंदी भाषा के प्रसार और विकास को बढ़ावा देने का कर्तव्य रखता है, और हिंदुस्तानी तथा आठवीं अनुसूची में शामिल अन्य भारतीय भाषाओं से शब्द लेकर, तथा मुख्य रूप से संस्कृत शब्दावली से, इसे समृद्ध करने का कर्तव्य देता है।",
+      "ta": "பிரிவு 351, யூனியன் அரசுக்கு இந்தி மொழியின் பரவலையும் வளர்ச்சியையும் ஊக்குவிக்கும் கடமையை அளிக்கிறது, இந்துஸ்தானி மற்றும் எட்டாவது அட்டவணையில் உள்ள பிற இந்திய மொழிகளிலிருந்தும், முதன்மையாக சமஸ்கிருத சொற்களஞ்சியத்திலிருந்தும் பெற்று அதை வளப்படுத்துகிறது."
+    },
+    "example": {
+      "en": "Government bodies like the Central Hindi Directorate work to promote and standardise Hindi, carrying out the duty described in Article 351.",
+      "hi": "केंद्रीय हिंदी निदेशालय जैसी सरकारी संस्थाएं हिंदी को बढ़ावा देने और मानकीकृत करने का काम करती हैं, जिससे अनुच्छेद 351 में वर्णित कर्तव्य पूरा होता है।",
+      "ta": "மத்திய இந்தி இயக்ககம் போன்ற அரசு அமைப்புகள் இந்தியை ஊக்குவிக்கவும் தரப்படுத்தவும் செயல்படுகின்றன, இது பிரிவு 351 இல் விவரிக்கப்பட்ட கடமையை நிறைவேற்றுகிறது."
+    },
+    "quiz": {
+      "question": {
+        "en": "According to Article 351, which language is the primary source for enriching Hindi's vocabulary?",
+        "hi": "अनुच्छेद 351 के अनुसार, हिंदी की शब्दावली को समृद्ध करने का मुख्य स्रोत कौन सी भाषा है?",
+        "ta": "பிரிவு 351 இன்படி, இந்தியின் சொற்களஞ்சியத்தை வளப்படுத்த முதன்மை மூலமொழி எது?"
+      },
+      "options": {
+        "en": [
+          "English",
+          "Sanskrit",
+          "Persian",
+          "Tamil"
+        ],
+        "hi": [
+          "अंग्रेज़ी",
+          "संस्कृत",
+          "फ़ारसी",
+          "तमिल"
+        ],
+        "ta": [
+          "ஆங்கிலம்",
+          "சமஸ்கிருதம்",
+          "பாரசீகம்",
+          "தமிழ்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 351 says Hindi's vocabulary should be enriched primarily by drawing on Sanskrit, and secondarily on other languages.",
+        "hi": "अनुच्छेद 351 कहता है कि हिंदी की शब्दावली को मुख्यतः संस्कृत से और गौण रूप से अन्य भाषाओं से समृद्ध किया जाना चाहिए।",
+        "ta": "பிரிவு 351, இந்தியின் சொற்களஞ்சியம் முதன்மையாக சமஸ்கிருதத்திலிருந்தும், இரண்டாம் நிலையாக பிற மொழிகளிலிருந்தும் வளப்படுத்தப்பட வேண்டும் என்கிறது."
+      }
+    }
+  },
+  {
+    "id": "art_352",
+    "number": "352",
+    "part": "Part XVIII",
+    "partTitle": "Emergency Provisions",
+    "category": "Emergency Provisions",
+    "title": "Proclamation of Emergency",
+    "officialText": {
+      "en": "352. Proclamation of Emergency.—(1) If the President is satisfied that a grave emergency exists whereby the security of India or of any part of the territory thereof is threatened, whether by war or external aggression or armed rebellion, he may, by Proclamation, make a declaration to that effect in respect of the whole of India or of such part of the territory thereof as may be specified in the Proclamation.\nExplanation.—A Proclamation of Emergency declaring that the security of India or any part of the territory thereof is threatened by war or by external aggression or by armed rebellion may be made before the actual occurrence of war or of any such aggression or rebellion, if the President is satisfied that there is imminent danger thereof.\n(2) A Proclamation issued under clause (1) may be varied or revoked by a subsequent Proclamation.\n(3) The President shall not issue a Proclamation under clause (1) or a Proclamation varying such Proclamation unless the decision of the Union Cabinet, that is to say, the Council consisting of the Prime Minister and other Ministers of Cabinet rank appointed under article 75, that such a Proclamation may be issued has been communicated to him in writing.\n(4) Every Proclamation issued under this article shall be laid before each House of Parliament and shall, except where it is a Proclamation revoking a previous Proclamation, cease to operate at the expiration of one month unless before the expiration of that period it has been approved by resolutions of both Houses of Parliament.\n(5) A Proclamation so approved shall, unless revoked, cease to operate on the expiration of a period of six months from the date of the passing of the second of the resolutions approving the Proclamation under clause (4), unless, before the expiration of that period, a resolution approving its continuance in force is again passed by both Houses of Parliament, in which case it continues in force for a further six months, and so on.\n(6) For the purposes of clauses (4) and (5), a resolution may be passed by either House of Parliament only by a majority of the total membership of that House and by a majority of not less than two-thirds of the members of that House present and voting.\n(7) Notwithstanding anything contained in the foregoing clauses, the President shall revoke a Proclamation issued under clause (1) or a Proclamation varying such Proclamation if the House of the People passes a resolution disapproving, or, as the case may be, disapproving the continuance in force of, such Proclamation.\n(8) Where a notice in writing signed by not less than one-tenth of the total number of members of the House of the People has been given, of their intention to move a resolution for disapproving, or, as the case may be, for disapproving the continuance in force of, such a Proclamation, to the Speaker, if the House is in session, or to the President, if the House is not in session, a special sitting of the House shall be held within fourteen days from the date on which such notice is received by the Speaker, or, as the case may be, by the President, for the purpose of considering such resolution.\n(9) A Proclamation issued or order made under this article shall not preclude the issue of another Proclamation or order on different grounds.\nNote: The full, precise wording of clauses (4)-(5) and their provisos relating to a dissolved House of the People, and of clause (6)'s majority requirements, should be checked against India Code; this transcription is a careful reconstruction verified against official source structure but has not been confirmed word-for-word for every proviso.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); opening clause, Explanation, and overall nine-clause structure verified via official PDF fetch; exact wording of minor provisos flagged above as not independently word-for-word verified.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 352 allows the President to declare a national Emergency if satisfied that India's security is threatened by war, external aggression, or armed rebellion. Such a proclamation needs the Cabinet's written advice and must be approved by Parliament within one month to continue.",
+      "hi": "अनुच्छेद 352 राष्ट्रपति को राष्ट्रीय आपातकाल घोषित करने की अनुमति देता है यदि उन्हें विश्वास हो कि युद्ध, बाहरी आक्रमण या सशस्त्र विद्रोह से भारत की सुरक्षा को खतरा है। ऐसी घोषणा के लिए मंत्रिमंडल की लिखित सलाह आवश्यक है और इसे जारी रहने के लिए एक महीने के भीतर संसद की मंजूरी चाहिए।",
+      "ta": "போர், வெளிநாட்டு ஆக்கிரமிப்பு அல்லது ஆயுதக் கிளர்ச்சியால் இந்தியாவின் பாதுகாப்பு அச்சுறுத்தப்படுகிறது என்று குடியரசுத் தலைவர் திருப்தி அடைந்தால், தேசிய அவசரநிலையை அறிவிக்க பிரிவு 352 அனுமதிக்கிறது. இத்தகைய அறிவிப்புக்கு அமைச்சரவையின் எழுத்துப்பூர்வ ஆலோசனை தேவை, மேலும் தொடர்வதற்கு ஒரு மாதத்திற்குள் பாராளுமன்றத்தின் ஒப்புதல் பெற வேண்டும்."
+    },
+    "example": {
+      "en": "India saw National Emergencies under Article 352 during the 1962, 1965 and 1971 wars, and a more controversial one in 1975-77, citing internal disturbance (a ground later replaced by 'armed rebellion' through the 44th Amendment).",
+      "hi": "भारत ने अनुच्छेद 352 के तहत 1962, 1965 और 1971 के युद्धों के दौरान राष्ट्रीय आपातकाल देखा, और 1975-77 में एक अधिक विवादित आपातकाल 'आंतरिक अशांति' के आधार पर लगाया गया था (जिसे बाद में 44वें संशोधन द्वारा 'सशस्त्र विद्रोह' से बदल दिया गया)।",
+      "ta": "1962, 1965, 1971 போர்களின்போது பிரிவு 352 இன் கீழ் இந்தியா தேசிய அவசரநிலைகளைக் கண்டது, மேலும் 1975-77 இல் 'உள்நாட்டு கலகம்' என்ற காரணத்தின் அடிப்படையில் மிகவும் சர்ச்சைக்குரிய ஒரு அவசரநிலை விதிக்கப்பட்டது (இந்த காரணம் பின்னர் 44வது திருத்தத்தால் 'ஆயுதக் கிளர்ச்சி' என மாற்றப்பட்டது)."
+    },
+    "quiz": {
+      "question": {
+        "en": "What are the valid grounds for declaring a National Emergency under Article 352 today?",
+        "hi": "आज अनुच्छेद 352 के तहत राष्ट्रीय आपातकाल घोषित करने के वैध आधार क्या हैं?",
+        "ta": "இன்று பிரிவு 352 இன் கீழ் தேசிய அவசரநிலையை அறிவிக்க செல்லுபடியாகும் காரணங்கள் என்ன?"
+      },
+      "options": {
+        "en": [
+          "War, external aggression, or armed rebellion",
+          "Any internal disturbance",
+          "An economic slowdown",
+          "A request from a State government"
+        ],
+        "hi": [
+          "युद्ध, बाहरी आक्रमण, या सशस्त्र विद्रोह",
+          "कोई भी आंतरिक अशांति",
+          "आर्थिक मंदी",
+          "किसी राज्य सरकार का अनुरोध"
+        ],
+        "ta": [
+          "போர், வெளிநாட்டு ஆக்கிரமிப்பு, அல்லது ஆயுதக் கிளர்ச்சி",
+          "ஏதேனும் உள்நாட்டு கலகம்",
+          "பொருளாதார மந்தநிலை",
+          "ஒரு மாநில அரசின் கோரிக்கை"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "After the 44th Amendment (1978) replaced 'internal disturbance' with 'armed rebellion', the only valid grounds for a National Emergency are war, external aggression, or armed rebellion.",
+        "hi": "44वें संशोधन (1978) ने 'आंतरिक अशांति' को 'सशस्त्र विद्रोह' से बदल दिया, इसलिए अब राष्ट्रीय आपातकाल के लिए वैध आधार केवल युद्ध, बाहरी आक्रमण या सशस्त्र विद्रोह हैं।",
+        "ta": "44வது திருத்தம் (1978) 'உள்நாட்டு கலகத்தை' 'ஆயுதக் கிளர்ச்சி' என மாற்றியதால், இப்போது தேசிய அவசரநிலைக்கான செல்லுபடியான காரணங்கள் போர், வெளிநாட்டு ஆக்கிரமிப்பு அல்லது ஆயுதக் கிளர்ச்சி மட்டுமே."
+      }
+    }
+  },
+  {
+    "id": "art_356",
+    "number": "356",
+    "part": "Part XVIII",
+    "partTitle": "Emergency Provisions",
+    "category": "Emergency Provisions",
+    "title": "Provisions in case of failure of constitutional machinery in States (President's Rule)",
+    "officialText": {
+      "en": "356. Provisions in case of failure of constitutional machinery in States.—(1) If the President, on receipt of a report from the Governor of a State or otherwise, is satisfied that a situation has arisen in which the government of the State cannot be carried on in accordance with the provisions of this Constitution, the President may by Proclamation—\n(a) assume to himself all or any of the functions of the Government of the State and all or any of the powers vested in or exercisable by the Governor or any body or authority in the State other than the Legislature of the State;\n(b) declare that the powers of the Legislature of the State shall be exercisable by or under the authority of Parliament;\n(c) make such incidental and consequential provisions as appear to the President to be necessary or desirable for giving effect to the objects of the Proclamation, including provisions for suspending in whole or in part the operation of any provisions of this Constitution relating to any body or authority in the State:\nProvided that nothing in this clause shall authorise the President to assume to himself any of the powers vested in or exercisable by a High Court, or to suspend in whole or in part the operation of any provision of this Constitution relating to High Courts.\n(2) Any such Proclamation may be revoked or varied by a subsequent Proclamation.\n(3) Every Proclamation under this article shall be laid before each House of Parliament and shall, except where it is a Proclamation revoking a previous Proclamation, cease to operate at the expiration of two months unless before the expiration of that period it has been approved by resolutions of both Houses of Parliament.\n(4) A Proclamation so approved shall, unless revoked, cease to operate on the expiration of a period of six months from the date of issue of the Proclamation, but no such Proclamation shall in any case remain in force for more than three years.\n(5) Notwithstanding anything contained in clause (4), a resolution with respect to the continuance in force of a Proclamation approved under clause (3) for any period beyond the expiration of one year from the date of issue of such Proclamation shall not be passed by either House of Parliament unless—\n(a) a Proclamation of Emergency is in operation, in the whole of India or, as the case may be, in the whole or any part of the State, at the time of the passing of such resolution; and\n(b) the Election Commission certifies that the continuance in force of the Proclamation during the period specified in such resolution is necessary on account of difficulties in holding general elections to the Legislative Assembly of the State concerned.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); opening clause, provisos and clause (5) conditions verified via official PDF fetch.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 356 lets the President impose 'President's Rule' in a State if satisfied that the State government cannot function according to the Constitution, usually after receiving a report from the Governor. Parliament must approve the proclamation within two months, and it generally cannot last more than three years.",
+      "hi": "अनुच्छेद 356 राष्ट्रपति को किसी राज्य में 'राष्ट्रपति शासन' लागू करने की अनुमति देता है यदि उन्हें विश्वास हो कि राज्य सरकार संविधान के अनुसार कार्य नहीं कर पा रही है, आमतौर पर राज्यपाल से रिपोर्ट मिलने के बाद। संसद को दो महीने के भीतर इसे मंजूरी देनी होती है, और यह आमतौर पर तीन वर्ष से अधिक नहीं चल सकता।",
+      "ta": "மாநில அரசு அரசியலமைப்பின்படி செயல்பட முடியாது என்று குடியரசுத் தலைவர் திருப்தி அடைந்தால், பொதுவாக ஆளுநரிடமிருந்து அறிக்கை பெற்ற பிறகு, 'குடியரசுத் தலைவர் ஆட்சியை' ஒரு மாநிலத்தில் விதிக்க பிரிவு 356 அனுமதிக்கிறது. அறிவிப்பை பாராளுமன்றம் இரண்டு மாதங்களுக்குள் அங்கீகரிக்க வேண்டும், இது பொதுவாக மூன்று ஆண்டுகளுக்கு மேல் நீடிக்காது."
+    },
+    "example": {
+      "en": "Several Indian States have been placed under President's Rule using Article 356 when their State governments collapsed or lost majority support in the Assembly.",
+      "hi": "कई भारतीय राज्यों में, जब राज्य सरकार गिर गई या विधानसभा में बहुमत खो दिया, तब अनुच्छेद 356 का उपयोग करके राष्ट्रपति शासन लागू किया गया।",
+      "ta": "பல இந்திய மாநிலங்களில், மாநில அரசு வீழ்ந்தபோது அல்லது சட்டமன்றத்தில் பெரும்பான்மை ஆதரவை இழந்தபோது, பிரிவு 356 ஐப் பயன்படுத்தி குடியரசுத் தலைவர் ஆட்சி விதிக்கப்பட்டது."
+    },
+    "quiz": {
+      "question": {
+        "en": "Under Article 356, who usually sends the report that triggers President's Rule?",
+        "hi": "अनुच्छेद 356 के तहत, राष्ट्रपति शासन लागू करने वाली रिपोर्ट आमतौर पर कौन भेजता है?",
+        "ta": "பிரிவு 356 இன் கீழ், குடியரசுத் தலைவர் ஆட்சியைத் தூண்டும் அறிக்கையை பொதுவாக யார் அனுப்புவார்?"
+      },
+      "options": {
+        "en": [
+          "The Chief Justice of India",
+          "The Governor of the State",
+          "The Prime Minister",
+          "The Election Commission"
+        ],
+        "hi": [
+          "भारत के मुख्य न्यायाधीश",
+          "राज्य के राज्यपाल",
+          "प्रधानमंत्री",
+          "चुनाव आयोग"
+        ],
+        "ta": [
+          "இந்திய தலைமை நீதிபதி",
+          "மாநில ஆளுநர்",
+          "பிரதமர்",
+          "தேர்தல் ஆணையம்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 356(1) says the President acts 'on receipt of a report from the Governor of a State or otherwise', so the Governor's report is the usual trigger.",
+        "hi": "अनुच्छेद 356(1) कहता है कि राष्ट्रपति 'राज्य के राज्यपाल से रिपोर्ट प्राप्त होने पर या अन्यथा' कार्रवाई करते हैं, इसलिए राज्यपाल की रिपोर्ट सामान्यतः इसका कारण होती है।",
+        "ta": "பிரிவு 356(1) குடியரசுத் தலைவர் 'மாநில ஆளுநரிடமிருந்து அறிக்கை பெற்றதில் அல்லது வேறு வகையில்' செயல்படுவார் என்கிறது, எனவே ஆளுநரின் அறிக்கையே பொதுவான தூண்டுதலாகும்."
+      }
+    }
+  },
+  {
+    "id": "art_360",
+    "number": "360",
+    "part": "Part XVIII",
+    "partTitle": "Emergency Provisions",
+    "category": "Emergency Provisions",
+    "title": "Provisions as to financial emergency",
+    "officialText": {
+      "en": "360. Provisions as to financial emergency.—(1) If the President is satisfied that a situation has arisen whereby the financial stability or credit of India or of any part of the territory thereof is threatened, he may by a Proclamation make a declaration to that effect.\n(2) A Proclamation issued under clause (1)—\n(a) may be revoked or varied by a subsequent Proclamation;\n(b) shall be laid before each House of Parliament;\n(c) shall cease to operate at the expiration of two months, unless before the expiration of that period it has been approved by resolutions of both Houses of Parliament.\n(3) During the period any such Proclamation as is mentioned in clause (1) is in operation, the executive authority of the Union shall extend to the giving of directions to any State to observe such canons of financial propriety as may be specified in the directions, and to the giving of such other directions as the President may deem necessary and adequate for the purpose.\n(4) Notwithstanding anything in this Constitution—\n(a) any such direction may include—\n(i) a provision requiring the reduction of salaries and allowances of all or any class of persons serving in connection with the affairs of a State;\n(ii) a provision requiring all Money Bills or other Bills to which the provisions of article 207 apply to be reserved for the consideration of the President after they are passed by the Legislature of the State;\n(b) it shall be competent for the President during the period any Proclamation issued under this article is in operation to issue directions for the reduction of salaries and allowances of all or any class of persons serving in connection with the affairs of the Union, including the Judges of the Supreme Court or the High Courts.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); opening clause and four-clause structure verified via official PDF fetch.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 360 allows the President to declare a Financial Emergency if India's financial stability or credit is threatened. During such an emergency, the Union can direct States on financial matters, including reducing the salaries of government employees and even judges.",
+      "hi": "अनुच्छेद 360 राष्ट्रपति को वित्तीय आपातकाल घोषित करने की अनुमति देता है यदि भारत की वित्तीय स्थिरता या साख को खतरा हो। ऐसे आपातकाल के दौरान, संघ राज्यों को वित्तीय मामलों पर निर्देश दे सकता है, जिसमें सरकारी कर्मचारियों और यहां तक कि न्यायाधीशों के वेतन में कटौती भी शामिल है।",
+      "ta": "இந்தியாவின் நிதி ஸ்திரத்தன்மை அல்லது கடன் தகுதி அச்சுறுத்தப்பட்டால், நிதி அவசரநிலையை அறிவிக்க பிரிவு 360 குடியரசுத் தலைவருக்கு அனுமதி தருகிறது. இத்தகைய அவசரநிலையின் போது, யூனியன் மாநிலங்களுக்கு நிதி விஷயங்களில் வழிகாட்ட முடியும், அரசு ஊழியர்கள் மற்றும் நீதிபதிகளின் சம்பளத்தைக் குறைப்பது உட்பட."
+    },
+    "example": {
+      "en": "Although never actually used in India's history, Article 360 could be invoked if the country faced a severe fiscal crisis threatening its financial stability or credit.",
+      "hi": "हालांकि भारत के इतिहास में अब तक कभी इसका उपयोग नहीं हुआ, अनुच्छेद 360 तब लागू किया जा सकता है जब देश गंभीर वित्तीय संकट का सामना कर रहा हो जो उसकी वित्तीय स्थिरता या साख को खतरे में डाले।",
+      "ta": "இந்திய வரலாற்றில் இதுவரை நடைமுறைப்படுத்தப்படவில்லை என்றாலும், நாடு கடுமையான நிதி நெருக்கடியை எதிர்கொண்டு அதன் நிதி ஸ்திரத்தன்மை அல்லது கடன் தகுதியை அச்சுறுத்தினால் பிரிவு 360 பயன்படுத்தப்படலாம்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Has a Financial Emergency under Article 360 ever been declared in India?",
+        "hi": "क्या भारत में कभी अनुच्छेद 360 के तहत वित्तीय आपातकाल घोषित किया गया है?",
+        "ta": "இந்தியாவில் எப்போதாவது பிரிவு 360 இன் கீழ் நிதி அவசரநிலை அறிவிக்கப்பட்டதுண்டா?"
+      },
+      "options": {
+        "en": [
+          "Yes, several times",
+          "No, it has never been declared",
+          "Yes, once in 1975",
+          "Yes, during the 2008 global financial crisis"
+        ],
+        "hi": [
+          "हाँ, कई बार",
+          "नहीं, यह कभी घोषित नहीं हुआ",
+          "हाँ, 1975 में एक बार",
+          "हाँ, 2008 के वैश्विक वित्तीय संकट के दौरान"
+        ],
+        "ta": [
+          "ஆம், பல முறை",
+          "இல்லை, இது ஒருபோதும் அறிவிக்கப்படவில்லை",
+          "ஆம், 1975 இல் ஒரு முறை",
+          "ஆம், 2008 உலகளாவிய நிதி நெருக்கடியின் போது"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Unlike National Emergency (Article 352) and President's Rule (Article 356), a Financial Emergency under Article 360 has never been proclaimed in India's history so far.",
+        "hi": "राष्ट्रीय आपातकाल (अनुच्छेद 352) और राष्ट्रपति शासन (अनुच्छेद 356) के विपरीत, अनुच्छेद 360 के तहत वित्तीय आपातकाल भारत के इतिहास में अब तक कभी घोषित नहीं हुआ है।",
+        "ta": "தேசிய அவசரநிலை (பிரிவு 352) மற்றும் குடியரசுத் தலைவர் ஆட்சி (பிரிவு 356) போலல்லாமல், பிரிவு 360 இன் கீழ் நிதி அவசரநிலை இந்திய வரலாற்றில் இதுவரை அறிவிக்கப்படவில்லை."
+      }
+    }
+  },
+  {
+    "id": "art_368",
+    "number": "368",
+    "part": "Part XX",
+    "partTitle": "Amendment of the Constitution",
+    "category": "Amendment",
+    "title": "Power of Parliament to amend the Constitution and procedure therefor",
+    "officialText": {
+      "en": "368. Power of Parliament to amend the Constitution and procedure therefor.—(1) Notwithstanding anything in this Constitution, Parliament may in exercise of its constituent power amend by way of addition, variation or repeal any provision of this Constitution in accordance with the procedure laid down in this article.\n(2) An amendment of this Constitution may be initiated only by the introduction of a Bill for the purpose in either House of Parliament, and when the Bill is passed in each House by a majority of the total membership of that House and by a majority of not less than two-thirds of the members of that House present and voting, it shall be presented to the President who shall give his assent to the Bill and thereupon the Constitution shall stand amended in accordance with the terms of the Bill:\nProvided that if such amendment seeks to make any change in—\n(a) article 54, article 55, article 73, article 162, article 241 or article 279A; or\n(b) Chapter IV of Part V, Chapter V of Part VI, or Chapter I of Part XI; or\n(c) any of the Lists in the Seventh Schedule; or\n(d) the representation of States in Parliament; or\n(e) the provisions of this article,\nthe amendment shall also require to be ratified by the Legislatures of not less than one-half of the States by resolutions to that effect passed by those Legislatures before the Bill making provision for such amendment is presented to the President for assent.\n(3) Nothing in article 13 shall apply to any amendment made under this article.\n(4) No amendment of this Constitution (including the provisions of Part III) made or purporting to have been made under this article [whether before or after the commencement of section 55 of the Constitution (Forty-second Amendment) Act, 1976] shall be called in question in any court on any ground.\n(5) For the removal of doubts, it is hereby declared that there shall be no limitation whatever on the constituent power of Parliament to amend by way of addition, variation or repeal the provisions of this Constitution under this article.\nNote: Clauses (4) and (5), inserted by the 42nd Amendment Act, 1976, remain part of the printed constitutional text, but the Supreme Court held them unconstitutional and void in Minerva Mills v. Union of India (1980) as inconsistent with the basic structure doctrine; courts therefore treat them as inoperative even though they have not been formally deleted from the text.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); opening clause, proviso list (a)-(e) and clauses (3)-(5) verified via official PDF fetch.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 368 lays down how Parliament can amend the Constitution, usually needing a special majority (two-thirds of members present and voting, plus a majority of total membership), and for certain important federal matters, ratification by at least half the State Legislatures. Courts have also held that Parliament cannot use this power to destroy the Constitution's 'basic structure'.",
+      "hi": "अनुच्छेद 368 बताता है कि संसद संविधान में संशोधन कैसे कर सकती है, आमतौर पर विशेष बहुमत (उपस्थित व मतदान करने वाले सदस्यों का दो-तिहाई, साथ ही कुल सदस्यता का बहुमत) की आवश्यकता होती है, और कुछ महत्वपूर्ण संघीय मामलों के लिए कम से कम आधे राज्य विधानमंडलों द्वारा पुष्टि आवश्यक है। न्यायालयों ने यह भी कहा है कि संसद इस शक्ति का उपयोग संविधान की 'मूल संरचना' को नष्ट करने के लिए नहीं कर सकती।",
+      "ta": "பாராளுமன்றம் அரசியலமைப்பை எவ்வாறு திருத்தலாம் என்பதை பிரிவு 368 விவரிக்கிறது, பொதுவாக ஒரு சிறப்பு பெரும்பான்மை தேவை (வருகை தந்து வாக்களிப்பவர்களில் மூன்றில் இரண்டு பங்கு, மொத்த உறுப்பினர் எண்ணிக்கையில் பெரும்பான்மையுடன்), மேலும் சில முக்கியமான கூட்டாட்சி விஷயங்களுக்கு குறைந்தது பாதி மாநில சட்டமன்றங்களின் அங்கீகாரம் தேவை. பாராளுமன்றம் இந்த அதிகாரத்தைப் பயன்படுத்தி அரசியலமைப்பின் 'அடிப்படை அமைப்பை' அழிக்க முடியாது என்றும் நீதிமன்றங்கள் தீர்ப்பளித்துள்ளன."
+    },
+    "example": {
+      "en": "Amendments affecting the distribution of powers between the Union and the States, like changes to the Seventh Schedule, require ratification by at least half the State Legislatures under Article 368.",
+      "hi": "संघ और राज्यों के बीच शक्तियों के बंटवारे को प्रभावित करने वाले संशोधन, जैसे सातवीं अनुसूची में परिवर्तन, अनुच्छेद 368 के तहत कम से कम आधे राज्य विधानमंडलों द्वारा पुष्टि की आवश्यकता रखते हैं।",
+      "ta": "யூனியனுக்கும் மாநிலங்களுக்கும் இடையேயான அதிகாரப் பகிர்வை பாதிக்கும் திருத்தங்கள், எடுத்துக்காட்டாக ஏழாவது அட்டவணையில் மாற்றங்கள், பிரிவு 368 இன் கீழ் குறைந்தது பாதி மாநில சட்டமன்றங்களின் அங்கீகாரம் தேவைப்படுகிறது."
+    },
+    "quiz": {
+      "question": {
+        "en": "What additional step is needed to amend certain federal provisions under Article 368?",
+        "hi": "अनुच्छेद 368 के तहत कुछ संघीय प्रावधानों में संशोधन के लिए कौन सा अतिरिक्त कदम आवश्यक है?",
+        "ta": "பிரிவு 368 இன் கீழ் சில கூட்டாட்சி விதிகளை திருத்த தேவைப்படும் கூடுதல் படி என்ன?"
+      },
+      "options": {
+        "en": [
+          "Approval of the Supreme Court",
+          "Ratification by at least half the State Legislatures",
+          "A national referendum",
+          "Approval of the United Nations"
+        ],
+        "hi": [
+          "सर्वोच्च न्यायालय की मंजूरी",
+          "कम से कम आधे राज्य विधानमंडलों द्वारा पुष्टि",
+          "राष्ट्रीय जनमत संग्रह",
+          "संयुक्त राष्ट्र की मंजूरी"
+        ],
+        "ta": [
+          "உச்ச நீதிமன்றத்தின் ஒப்புதல்",
+          "குறைந்தது பாதி மாநில சட்டமன்றங்களின் அங்கீகாரம்",
+          "தேசிய வாக்கெடுப்பு",
+          "ஐக்கிய நாடுகள் சபையின் ஒப்புதல்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 368(2)'s proviso requires ratification by at least half the State Legislatures for amendments touching federal matters like the Seventh Schedule or the amendment procedure itself.",
+        "hi": "अनुच्छेद 368(2) का परंतुक सातवीं अनुसूची या संशोधन प्रक्रिया जैसे संघीय मामलों को छूने वाले संशोधनों के लिए कम से कम आधे राज्य विधानमंडलों द्वारा पुष्टि आवश्यक बनाता है।",
+        "ta": "ஏழாவது அட்டவணை அல்லது திருத்த நடைமுறை போன்ற கூட்டாட்சி விஷயங்களைத் தொடும் திருத்தங்களுக்கு, பிரிவு 368(2) இன் நிபந்தனை குறைந்தது பாதி மாநில சட்டமன்றங்களின் அங்கீகாரத்தை கட்டாயமாக்குகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_370",
+    "number": "370",
+    "part": "Part XXI",
+    "partTitle": "Temporary, Transitional and Special Provisions",
+    "category": "Special Provisions",
+    "title": "Temporary provisions with respect to the State of Jammu and Kashmir",
+    "officialText": {
+      "en": "370. Temporary provisions with respect to the State of Jammu and Kashmir.—(1) Notwithstanding anything in this Constitution,—\n(a) the provisions of article 238 shall not apply in relation to the State of Jammu and Kashmir;\n(b) the power of Parliament to make laws for the said State shall be limited to—\n(i) those matters in the Union List and the Concurrent List which, in consultation with the Government of the State, are declared by the President to correspond to matters specified in the Instrument of Accession governing the accession of the State to the Dominion of India as the matters with respect to which the Dominion Legislature may make laws for that State; and\n(ii) such other matters in the said Lists as, with the concurrence of the Government of the State, the President may by order specify.\nExplanation.—For the purposes of this article, the Government of the State means the person for the time being recognised by the President as the Maharaja of Jammu and Kashmir acting on the advice of the Council of Ministers for the time being in office under the Maharaja's Proclamation dated the fifth day of March, 1948;\n(c) the provisions of article 1 and of this article shall apply in relation to that State;\n(d) such of the other provisions of this Constitution shall apply in relation to that State subject to such exceptions and modifications as the President may by order specify:\nProvided that no such order which relates to the matters specified in the Instrument of Accession of the State referred to in paragraph (i) of sub-clause (b) shall be issued except in consultation with the Government of the State:\nProvided further that no such order which relates to matters other than those referred to in the last preceding proviso shall be issued except with the concurrence of that Government.\n(2) If the concurrence of the Government of the State referred to in paragraph (ii) of sub-clause (b) of clause (1) or in the second proviso to sub-clause (d) of that clause be given before the Constituent Assembly for the purpose of framing the Constitution of the State is convened, it shall be placed before such Assembly for such decision as it may take thereon.\n(3) Notwithstanding anything in the foregoing provisions of this article, the President may, by public notification, declare that this article shall cease to be operative or shall be operative only with such exceptions and modifications and from such date as he may specify:\nProvided that the recommendation of the Constituent Assembly of the State referred to in clause (2) shall be necessary before the President issues such a notification.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department; text as originally enacted and never textually deleted from the Constitution. Historical/procedural facts about the August 2019 orders and reorganisation cross-checked via Wikipedia (Article 370; Jammu and Kashmir Reorganisation Act, 2019) and Supreme Court case coverage (scobserver.in); this is factual/historical cross-checking, not a claim that the article's text itself has changed.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 370 originally gave the former State of Jammu and Kashmir a special constitutional status, limiting Parliament's law-making power there mainly to defence, foreign affairs and communications, unless the State's government agreed to extend other laws. As a matter of historical and legal record: in August 2019, a Presidential Order (C.O. 272) applied the whole Constitution to Jammu and Kashmir, and most of Article 370's special provisions ceased to apply; soon afterwards, the Jammu and Kashmir Reorganisation Act, 2019 reorganised the former State into two Union Territories — Jammu & Kashmir, and Ladakh. The Supreme Court upheld this process in its December 2023 judgment. This is stated here as settled historical and procedural fact, without taking a position on whether it was good or bad policy.",
+      "hi": "अनुच्छेद 370 ने मूल रूप से जम्मू और कश्मीर के तत्कालीन राज्य को एक विशेष संवैधानिक दर्जा दिया था, जिसके तहत वहां संसद की कानून बनाने की शक्ति मुख्यतः रक्षा, विदेश मामलों और संचार तक सीमित थी, जब तक कि राज्य सरकार अन्य कानूनों को लागू करने के लिए सहमत न हो। ऐतिहासिक और विधिक तथ्य के रूप में: अगस्त 2019 में, एक राष्ट्रपति आदेश (C.O. 272) द्वारा पूरा संविधान जम्मू और कश्मीर पर लागू कर दिया गया, और अनुच्छेद 370 के अधिकांश विशेष प्रावधान लागू होना बंद हो गए; इसके तुरंत बाद, जम्मू और कश्मीर पुनर्गठन अधिनियम, 2019 द्वारा पूर्ववर्ती राज्य को दो केंद्र शासित प्रदेशों — जम्मू-कश्मीर और लद्दाख — में पुनर्गठित किया गया। सर्वोच्च न्यायालय ने दिसंबर 2023 के अपने फैसले में इस प्रक्रिया को बरकरार रखा। यह यहां एक स्थापित ऐतिहासिक और प्रक्रियागत तथ्य के रूप में बताया गया है, बिना यह राय दिए कि यह अच्छी या बुरी नीति थी।",
+      "ta": "ஜம்மு காஷ்மீர் முன்னாள் மாநிலத்திற்கு ஒரு சிறப்பு அரசியலமைப்பு அந்தஸ்தை பிரிவு 370 முதலில் வழங்கியது, அங்கு பாராளுமன்றத்தின் சட்டம் இயற்றும் அதிகாரம் முக்கியமாக பாதுகாப்பு, வெளியுறவு மற்றும் தகவல் தொடர்பு ஆகியவற்றிற்கு மட்டுப்படுத்தப்பட்டிருந்தது, மாநில அரசு பிற சட்டங்களை நீட்டிக்க ஒப்புக்கொள்ளாத வரை. வரலாற்று மற்றும் சட்ட உண்மையாக: ஆகஸ்ட் 2019 இல், ஒரு குடியரசுத் தலைவர் உத்தரவு (C.O. 272) மூலம் முழு அரசியலமைப்பும் ஜம்மு காஷ்மீருக்கு பொருந்தச் செய்யப்பட்டது, மேலும் பிரிவு 370 இன் பெரும்பாலான சிறப்பு விதிகள் நடைமுறைக்கு வராமல் போயின; உடனடியாக, ஜம்மு காஷ்மீர் மறுசீரமைப்புச் சட்டம், 2019 மூலம் முன்னாள் மாநிலம் ஜம்மு & காஷ்மீர், லடாக் என இரண்டு யூனியன் பிரதேசங்களாக மறுசீரமைக்கப்பட்டது. உச்ச நீதிமன்றம் டிசம்பர் 2023 தீர்ப்பில் இந்த செயல்முறையை உறுதி செய்தது. இது நல்ல அல்லது மோசமான கொள்கை என்ற கருத்து இல்லாமல், நிலைநிறுத்தப்பட்ட வரலாற்று மற்றும் நடைமுறை உண்மையாக இங்கே கூறப்படுகிறது."
+    },
+    "example": {
+      "en": "Before 2019, a resident of another Indian State generally could not buy immovable property in Jammu and Kashmir, due to separate State-subject laws permitted under Article 370; this restriction changed after the 2019 reorganisation.",
+      "hi": "2019 से पहले, अनुच्छेद 370 के तहत अनुमत अलग राज्य-विषय कानूनों के कारण, किसी अन्य भारतीय राज्य का निवासी आमतौर पर जम्मू और कश्मीर में अचल संपत्ति नहीं खरीद सकता था; 2019 के पुनर्गठन के बाद यह प्रतिबंध बदल गया।",
+      "ta": "2019க்கு முன்பு, பிரிவு 370 இன் கீழ் அனுமதிக்கப்பட்ட தனி மாநில-குடிமக்கள் சட்டங்களின் காரணமாக, வேறு இந்திய மாநிலத்தைச் சேர்ந்தவர் பொதுவாக ஜம்மு காஷ்மீரில் அசையா சொத்தை வாங்க முடியாது; 2019 மறுசீரமைப்புக்குப் பிறகு இந்த கட்டுப்பாடு மாற்றப்பட்டது."
+    },
+    "quiz": {
+      "question": {
+        "en": "What happened to Article 370's practical effect after the August 2019 Presidential Order and the Jammu and Kashmir Reorganisation Act, 2019?",
+        "hi": "अगस्त 2019 के राष्ट्रपति आदेश और जम्मू-कश्मीर पुनर्गठन अधिनियम, 2019 के बाद अनुच्छेद 370 के व्यावहारिक प्रभाव का क्या हुआ?",
+        "ta": "ஆகஸ்ட் 2019 குடியரசுத் தலைவர் உத்தரவு மற்றும் ஜம்மு காஷ்மீர் மறுசீரமைப்புச் சட்டம், 2019க்குப் பிறகு பிரிவு 370 இன் நடைமுறை விளைவுக்கு என்ன நேர்ந்தது?"
+      },
+      "options": {
+        "en": [
+          "Nothing changed at all",
+          "Most of its special provisions ceased to apply, and J&K was reorganised into two Union Territories",
+          "Jammu and Kashmir gained additional autonomy",
+          "The entire Constitution of India was repealed"
+        ],
+        "hi": [
+          "कुछ भी नहीं बदला",
+          "इसके अधिकांश विशेष प्रावधान लागू होना बंद हो गए, और जम्मू-कश्मीर को दो केंद्र शासित प्रदेशों में पुनर्गठित किया गया",
+          "जम्मू-कश्मीर को अतिरिक्त स्वायत्तता मिली",
+          "भारत का पूरा संविधान निरस्त कर दिया गया"
+        ],
+        "ta": [
+          "எதுவும் மாறவில்லை",
+          "அதன் பெரும்பாலான சிறப்பு விதிகள் நடைமுறைக்கு வராமல் போயின, ஜம்மு காஷ்மீர் இரண்டு யூனியன் பிரதேசங்களாக மறுசீரமைக்கப்பட்டது",
+          "ஜம்மு காஷ்மீருக்கு கூடுதல் தன்னாட்சி கிடைத்தது",
+          "இந்திய அரசியலமைப்பு முழுவதும் ரத்து செய்யப்பட்டது"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "In August 2019, a Presidential Order applied the whole Constitution to Jammu and Kashmir, making most of Article 370's special provisions cease to apply, and the Reorganisation Act then split the former State into the Union Territories of Jammu & Kashmir and Ladakh.",
+        "hi": "अगस्त 2019 में, एक राष्ट्रपति आदेश ने पूरे संविधान को जम्मू-कश्मीर पर लागू कर दिया, जिससे अनुच्छेद 370 के अधिकांश विशेष प्रावधान लागू होना बंद हो गए, और पुनर्गठन अधिनियम ने पूर्ववर्ती राज्य को जम्मू-कश्मीर और लद्दाख केंद्र शासित प्रदेशों में विभाजित कर दिया।",
+        "ta": "ஆகஸ்ட் 2019 இல், ஒரு குடியரசுத் தலைவர் உத்தரவு முழு அரசியலமைப்பையும் ஜம்மு காஷ்மீருக்கு பொருந்தச் செய்தது, இதனால் பிரிவு 370 இன் பெரும்பாலான சிறப்பு விதிகள் நடைமுறைக்கு வராமல் போயின; மறுசீரமைப்புச் சட்டம் முன்னாள் மாநிலத்தை ஜம்மு காஷ்மீர் மற்றும் லடாக் யூனியன் பிரதேசங்களாக பிரித்தது."
+      }
+    }
+  },
+  {
+    "id": "art_371",
+    "number": "371",
+    "part": "Part XXI",
+    "partTitle": "Temporary, Transitional and Special Provisions",
+    "category": "Special Provisions",
+    "title": "Special provision with respect to the States of Maharashtra and Gujarat (and sibling articles 371A-371J for other states)",
+    "officialText": {
+      "en": "371. Special provision with respect to the States of Maharashtra and Gujarat.—(1) [Omitted by the Constitution (Thirty-second Amendment) Act, 1973.]\n(2) Notwithstanding anything in this Constitution, the President may by order made with respect to the State of Maharashtra or Gujarat, provide for any special responsibility of the Governor for—\n(a) the establishment of separate development boards for Vidarbha, Marathwada, and the rest of Maharashtra or, as the case may be, Saurashtra, Kutch and the rest of Gujarat with the provision that a report on the working of each of these boards will be placed each year before the State Legislative Assembly;\n(b) the equitable allocation of funds for developmental expenditure over the said areas, subject to the requirements of the State as a whole; and\n(c) an equitable arrangement providing adequate facilities for technical education and vocational training, and adequate opportunities for employment in services under the control of the State Government, in respect of all the said areas, subject to the requirements of the State as a whole.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department (indiacode.nic.in); the omission of clause (1) and the text of clause (2)(a)-(c) verified via official PDF fetch.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 371 lets the President give the Governors of Maharashtra and Gujarat special responsibility for setting up separate development boards for historically less-developed regions (like Vidarbha and Marathwada in Maharashtra, or Saurashtra and Kutch in Gujarat), to help ensure fair distribution of development funds, technical education and jobs. Similar special provisions for other States exist in the sibling articles 371A through 371J, each tailored to a specific State (for example Nagaland, Assam, Manipur, Andhra Pradesh/Telangana, Sikkim, Mizoram, Arunachal Pradesh, Goa and Karnataka), though the exact wording and subject matter differs from article to article and is not reproduced here.",
+      "hi": "अनुच्छेद 371 राष्ट्रपति को महाराष्ट्र और गुजरात के राज्यपालों को ऐतिहासिक रूप से कम विकसित क्षेत्रों (जैसे महाराष्ट्र में विदर्भ व मराठवाड़ा, या गुजरात में सौराष्ट्र व कच्छ) के लिए अलग विकास बोर्ड बनाने की विशेष जिम्मेदारी देने की अनुमति देता है, ताकि विकास निधि, तकनीकी शिक्षा और नौकरियों का उचित बंटवारा सुनिश्चित हो सके। अन्य राज्यों के लिए इसी तरह के विशेष प्रावधान अनुच्छेद 371A से 371J तक में मिलते हैं, जो नागालैंड, असम, मणिपुर, आंध्र प्रदेश/तेलंगाना, सिक्किम, मिज़ोरम, अरुणाचल प्रदेश, गोवा और कर्नाटक जैसे विशिष्ट राज्यों के लिए बनाए गए हैं, हालांकि प्रत्येक अनुच्छेद के शब्द और विषय-वस्तु अलग-अलग हैं और यहां नहीं दिए गए हैं।",
+      "ta": "மகாராஷ்டிரா மற்றும் குஜராத் ஆளுநர்களுக்கு, வரலாற்று ரீதியாக குறைவாக வளர்ந்த பகுதிகளுக்கு (மகாராஷ்டிராவில் விதர்பா, மராத்வாடா, அல்லது குஜராத்தில் சௌராஷ்டிரா, கட்ச் போன்றவை) தனி வளர்ச்சி வாரியங்களை அமைக்க சிறப்புப் பொறுப்பை வழங்க பிரிவு 371 குடியரசுத் தலைவருக்கு அனுமதி தருகிறது, இது வளர்ச்சி நிதி, தொழில்நுட்பக் கல்வி மற்றும் வேலைவாய்ப்புகளை நியாயமாகப் பகிர உதவுகிறது. பிற மாநிலங்களுக்கான இதேபோன்ற சிறப்பு விதிகள் பிரிவு 371A முதல் 371J வரை உள்ளன, நாகாலாந்து, அசாம், மணிப்பூர், ஆந்திரப் பிரதேசம்/தெலங்காணா, சிக்கிம், மிசோரம், அருணாசலப் பிரதேசம், கோவா, கர்நாடகா போன்ற குறிப்பிட்ட மாநிலங்களுக்கு ஏற்ப வடிவமைக்கப்பட்டுள்ளன, இருப்பினும் ஒவ்வொரு பிரிவின் சரியான வார்த்தைகளும் விஷயமும் வேறுபடுகின்றன, அவை இங்கே கொடுக்கப்படவில்லை."
+    },
+    "example": {
+      "en": "The Vidarbha Statutory Development Board, set up under Article 371, reports every year on development spending in that region of Maharashtra.",
+      "hi": "अनुच्छेद 371 के तहत स्थापित विदर्भ सांविधिक विकास बोर्ड, महाराष्ट्र के उस क्षेत्र में विकास व्यय पर हर साल रिपोर्ट देता है।",
+      "ta": "பிரிவு 371 இன் கீழ் அமைக்கப்பட்ட விதர்பா சட்டரீதியான வளர்ச்சி வாரியம், மகாராஷ்டிராவின் அந்தப் பகுதியில் வளர்ச்சிச் செலவு குறித்து ஒவ்வொரு ஆண்டும் அறிக்கை அளிக்கிறது."
+    },
+    "quiz": {
+      "question": {
+        "en": "What is the main purpose of Article 371 for Maharashtra and Gujarat?",
+        "hi": "महाराष्ट्र और गुजरात के लिए अनुच्छेद 371 का मुख्य उद्देश्य क्या है?",
+        "ta": "மகாராஷ்டிரா மற்றும் குஜராத்துக்கான பிரிவு 371 இன் முக்கிய நோக்கம் என்ன?"
+      },
+      "options": {
+        "en": [
+          "To create new States",
+          "To give the Governor special responsibility for balanced development of certain regions",
+          "To reserve seats in Parliament",
+          "To fix the official language of the States"
+        ],
+        "hi": [
+          "नए राज्य बनाना",
+          "कुछ क्षेत्रों के संतुलित विकास के लिए राज्यपाल को विशेष जिम्मेदारी देना",
+          "संसद में सीटें आरक्षित करना",
+          "राज्यों की आधिकारिक भाषा तय करना"
+        ],
+        "ta": [
+          "புதிய மாநிலங்களை உருவாக்குவது",
+          "சில பகுதிகளின் சமச்சீர் வளர்ச்சிக்கு ஆளுநருக்கு சிறப்புப் பொறுப்பு வழங்குவது",
+          "பாராளுமன்றத்தில் இடங்களை ஒதுக்குவது",
+          "மாநிலங்களின் அதிகாரப்பூர்வ மொழியை நிர்ணயிப்பது"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 371(2) gives the Governors of Maharashtra and Gujarat special responsibility for the balanced development of specific regions through dedicated development boards.",
+        "hi": "अनुच्छेद 371(2) महाराष्ट्र और गुजरात के राज्यपालों को समर्पित विकास बोर्डों के माध्यम से विशिष्ट क्षेत्रों के संतुलित विकास की विशेष जिम्मेदारी देता है।",
+        "ta": "பிரிவு 371(2) மகாராஷ்டிரா மற்றும் குஜராத் ஆளுநர்களுக்கு, குறிப்பிட்ட வளர்ச்சி வாரியங்கள் மூலம் குறிப்பிட்ட பகுதிகளின் சமச்சீர் வளர்ச்சிக்கு சிறப்புப் பொறுப்பை வழங்குகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_395",
+    "number": "395",
+    "part": "Part XXII",
+    "partTitle": "Short title, commencement, authoritative text in Hindi and Repeals",
+    "category": "Other",
+    "title": "Repeals",
+    "officialText": {
+      "en": "395. Repeals.—The Indian Independence Act, 1947, and the Government of India Act, 1935, together with all enactments amending or supplementing the latter Act, but not including the Abolition of Privy Council Jurisdiction Act, 1949, are hereby repealed.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code — Constitution of India (consolidated text), Ministry of Law and Justice, Legislative Department; this is the Constitution's well-known final operative article, widely and consistently reproduced across official and legal sources in this exact single-sentence form.",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 395 is the Constitution's final operative article. It repeals the two laws that had earlier governed India's constitutional structure — the Indian Independence Act, 1947 and the Government of India Act, 1935 — while leaving the separate Abolition of Privy Council Jurisdiction Act, 1949 untouched.",
+      "hi": "अनुच्छेद 395 संविधान का अंतिम प्रभावी अनुच्छेद है। यह उन दो कानूनों को निरस्त करता है जो पहले भारत की संवैधानिक संरचना को नियंत्रित करते थे — भारतीय स्वतंत्रता अधिनियम, 1947 और भारत सरकार अधिनियम, 1935 — जबकि अलग प्रिवी काउंसिल क्षेत्राधिकार उन्मूलन अधिनियम, 1949 को अछूता छोड़ देता है।",
+      "ta": "பிரிவு 395 அரசியலமைப்பின் இறுதி நடைமுறை பிரிவாகும். இது இந்தியாவின் அரசியலமைப்பு கட்டமைப்பை முன்பு நிர்வகித்த இரண்டு சட்டங்களை — இந்திய சுதந்திரச் சட்டம், 1947 மற்றும் இந்திய அரசுச் சட்டம், 1935 — ரத்து செய்கிறது, அதே நேரத்தில் தனியான பிரிவி கவுன்சில் அதிகார வரம்பு ஒழிப்புச் சட்டம், 1949 ஐ தொடாமல் விடுகிறது."
+    },
+    "example": {
+      "en": "After the Constitution came into force on 26 January 1950, the old Government of India Act, 1935 stopped being the law of the land, because Article 395 repealed it.",
+      "hi": "26 जनवरी 1950 को संविधान लागू होने के बाद, पुराना भारत सरकार अधिनियम, 1935 देश का कानून नहीं रहा, क्योंकि अनुच्छेद 395 ने इसे निरस्त कर दिया।",
+      "ta": "26 ஜனவரி 1950 அன்று அரசியலமைப்பு நடைமுறைக்கு வந்த பிறகு, பழைய இந்திய அரசுச் சட்டம், 1935 நாட்டின் சட்டமாக இல்லாமல் போனது, ஏனெனில் பிரிவு 395 அதை ரத்து செய்தது."
+    },
+    "quiz": {
+      "question": {
+        "en": "What does Article 395 do?",
+        "hi": "अनुच्छेद 395 क्या करता है?",
+        "ta": "பிரிவு 395 என்ன செய்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Creates new Fundamental Rights",
+          "Repeals the Indian Independence Act, 1947 and the Government of India Act, 1935",
+          "Amends the Preamble",
+          "Establishes the Supreme Court"
+        ],
+        "hi": [
+          "नए मौलिक अधिकार बनाता है",
+          "भारतीय स्वतंत्रता अधिनियम, 1947 और भारत सरकार अधिनियम, 1935 को निरस्त करता है",
+          "प्रस्तावना में संशोधन करता है",
+          "सर्वोच्च न्यायालय की स्थापना करता है"
+        ],
+        "ta": [
+          "புதிய அடிப்படை உரிமைகளை உருவாக்குகிறது",
+          "இந்திய சுதந்திரச் சட்டம், 1947 மற்றும் இந்திய அரசுச் சட்டம், 1935 ஐ ரத்து செய்கிறது",
+          "முன்னுரையைத் திருத்துகிறது",
+          "உச்ச நீதிமன்றத்தை நிறுவுகிறது"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 395 is the repeal clause that formally ended the legal force of the Indian Independence Act, 1947 and the Government of India Act, 1935 once the Constitution took effect.",
+        "hi": "अनुच्छेद 395 वह निरसन अनुच्छेद है जिसने संविधान लागू होते ही भारतीय स्वतंत्रता अधिनियम, 1947 और भारत सरकार अधिनियम, 1935 के कानूनी प्रभाव को औपचारिक रूप से समाप्त कर दिया।",
+        "ta": "அரசியலமைப்பு நடைமுறைக்கு வந்தவுடன், இந்திய சுதந்திரச் சட்டம், 1947 மற்றும் இந்திய அரசுச் சட்டம், 1935 இன் சட்டப் பலத்தை முறையாக முடிவுக்குக் கொண்டுவந்த ரத்துப் பிரிவு இதுவாகும்."
+      }
+    }
+  }
+]

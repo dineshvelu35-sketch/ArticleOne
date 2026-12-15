@@ -8,8 +8,9 @@ plain language — fully offline.
 A native Android app (Kotlin + Jetpack Compose + Material 3) that surfaces one
 new constitutional article per calendar day, with:
 
-- Official text, a simple-language explanation, and a real-life example for
-  each article, in **English, Hindi and Tamil**.
+- Official article text (English, Government of India source), plus a
+  simple-language explanation and a real-life example, each authored directly
+  in **English, Hindi and Tamil**.
 - A daily multiple-choice quiz with an explanation of the right answer.
 - A searchable, filterable article library; bookmarks; a learning streak and
   completion percentage.
@@ -33,15 +34,23 @@ labels it "official." Explanations, examples and quiz questions are original
 educational content written for this app, not official text, and are
 authored directly in all three languages.
 
-The article library is a curated set of the Constitution's most-studied
-provisions — the Preamble, the complete Fundamental Rights (Part III),
-complete Directive Principles (Part IV), all eleven Fundamental Duties
-(Article 51A, one per clause), and landmark articles from the rest of the
-Constitution (the Union Executive, Parliament, Judiciary, States, Panchayats,
-Finance, Elections, Emergency Provisions, Amendment, and more) — rather than
-a mechanically "complete" list padded with empty entries. See
+The article library is a curated set of **119 entries** covering the
+Constitution's most-studied provisions — the Preamble, the complete
+Fundamental Rights (Part III), complete Directive Principles (Part IV), all
+eleven Fundamental Duties (Article 51A, one per clause), and landmark
+articles from the rest of the Constitution (the Union Executive, Parliament,
+Judiciary, States, Panchayats, Finance, Elections, Emergency Provisions,
+Amendment, and more) — rather than a mechanically "complete" list padded with
+empty entries. All 119 have full, verified English official text; a
+high-confidence verbatim Hindi or Tamil official transcription could not be
+independently obtained for any of them in this pass (source PDFs were either
+unreachable, size-limited, or used legacy non-Unicode fonts that garble on
+extraction) — so the app falls back to the English official text with an
+in-app notice in those two languages, exactly as the no-fabrication policy
+requires. The explanation, example and quiz for every article are authored
+natively in all three languages regardless. See
 `docs/content_report_part_*.md` for exactly which articles were sourced and
-from where, and which translations are and aren't independently verified yet.
+from where, and the exact sources attempted for Hindi/Tamil.
 
 A full disclaimer is shown in-app (Settings → About): this is an educational
 app, not an official government publication or a substitute for legal advice.

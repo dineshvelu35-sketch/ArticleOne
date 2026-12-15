@@ -1,0 +1,2048 @@
+[
+  {
+    "id": "art_36",
+    "number": "36",
+    "part": "Part IV",
+    "partTitle": "Directive Principles of State Policy",
+    "category": "Directive Principles",
+    "title": "Definition",
+    "officialText": {
+      "en": "36. Definition.—In this Part, unless the context otherwise requires, \"the State\" has the same meaning as in Part III.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "This article simply tells us how to read the rest of Part IV. Whenever the word \"the State\" appears in the Directive Principles, it means the same wide group of bodies defined in Article 12 for Fundamental Rights - the Union and State governments, Parliament, state legislatures, local bodies like municipalities and panchayats, and other public authorities. It does not create any new right or duty by itself; it is a definition clause.",
+      "hi": "यह अनुच्छेद केवल यह स्पष्ट करता है कि भाग IV को किस तरह पढ़ा जाए। जब भी नीति निदेशक तत्वों में 'राज्य' शब्द आता है, तो उसका वही व्यापक अर्थ होता है जो अनुच्छेद 12 में मौलिक अधिकारों के लिए दिया गया है - यानी संघ और राज्य सरकारें, संसद, राज्य विधानमंडल, नगरपालिका व पंचायत जैसे स्थानीय निकाय, और अन्य सार्वजनिक प्राधिकरण। यह अनुच्छेद स्वयं कोई नया अधिकार या कर्तव्य नहीं बनाता, यह केवल एक परिभाषा है।",
+      "ta": "இந்தப் பிரிவு பகுதி IV-ஐ எப்படிப் படிக்க வேண்டும் என்பதை மட்டும் தெளிவுபடுத்துகிறது. வழிகாட்டுதல் நெறிமுறைகளில் 'அரசு' என்ற சொல் வரும்போது, அது அடிப்படை உரிமைகளுக்கான பிரிவு 12-இல் கொடுக்கப்பட்ட அதே பரந்த பொருளையே குறிக்கும் - அதாவது யூனியன் மற்றும் மாநில அரசுகள், பாராளுமன்றம், மாநில சட்டமன்றங்கள், நகராட்சி/பஞ்சாயத்து போன்ற உள்ளூர் அமைப்புகள், மற்றும் பிற பொது அதிகாரிகள். இது புதிய உரிமையையோ கடமையையோ உருவாக்காமல், ஒரு வரையறையை மட்டுமே தருகிறது."
+    },
+    "example": {
+      "en": "When Article 39 says \"the State\" must secure equal pay for equal work, Article 36 clarifies that this duty applies not just to the central government but also to state governments, municipal corporations, and government-run companies and boards.",
+      "hi": "जब अनुच्छेद 39 कहता है कि 'राज्य' को समान कार्य के लिए समान वेतन सुनिश्चित करना चाहिए, तो अनुच्छेद 36 यह स्पष्ट करता है कि यह कर्तव्य केवल केंद्र सरकार पर ही नहीं, बल्कि राज्य सरकारों, नगर निगमों और सरकारी कंपनियों पर भी लागू होता है।",
+      "ta": "பிரிவு 39, சம வேலைக்கு சம ஊதியம் அளிக்க வேண்டும் என 'அரசுக்கு' கூறும்போது, பிரிவு 36 இந்தக் கடமை மத்திய அரசுக்கு மட்டுமல்ல, மாநில அரசுகள், நகராட்சிகள், அரசு நிறுவனங்களுக்கும் பொருந்தும் என்பதைத் தெளிவுபடுத்துகிறது."
+    },
+    "quiz": {
+      "question": {
+        "en": "What does Article 36 of the Constitution do?",
+        "hi": "अनुच्छेद 36 संविधान में क्या करता है?",
+        "ta": "பிரிவு 36 அரசியலமைப்பில் என்ன செய்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Creates a new fundamental right",
+          "Defines what 'the State' means for Part IV, same as in Part III",
+          "Lists the fundamental duties of citizens",
+          "Bans child labour"
+        ],
+        "hi": [
+          "एक नया मौलिक अधिकार बनाता है",
+          "भाग IV के लिए 'राज्य' शब्द को परिभाषित करता है, ठीक वैसे ही जैसे भाग III में है",
+          "नागरिकों के मौलिक कर्तव्यों की सूची देता है",
+          "बाल श्रम पर प्रतिबंध लगाता है"
+        ],
+        "ta": [
+          "புதிய அடிப்படை உரிமையை உருவாக்குகிறது",
+          "பகுதி IV-க்கு 'அரசு' என்பதை பகுதி III-ல் உள்ளது போலவே வரையறுக்கிறது",
+          "குடிமக்களின் அடிப்படைக் கடமைகளை பட்டியலிடுகிறது",
+          "குழந்தைத் தொழிலாளர் முறையைத் தடை செய்கிறது"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 36 is a definition clause - it says 'the State' in Part IV has the same meaning as in Article 12 (Part III), covering governments, legislatures and local/public authorities.",
+        "hi": "अनुच्छेद 36 एक परिभाषा खंड है - यह कहता है कि भाग IV में 'राज्य' का वही अर्थ है जो अनुच्छेद 12 (भाग III) में है, जिसमें सरकारें, विधानमंडल और स्थानीय/सार्वजनिक प्राधिकरण शामिल हैं।",
+        "ta": "பிரிவு 36 ஒரு வரையறைப் பிரிவு - பகுதி IV-ல் 'அரசு' என்பதற்கு பிரிவு 12 (பகுதி III)-ல் உள்ள அதே பொருள் உண்டு என்று கூறுகிறது, அரசுகள், சட்டமன்றங்கள் மற்றும் உள்ளூர்/பொது அதிகாரிகளை உள்ளடக்கியது."
+      }
+    }
+  },
+  {
+    "id": "art_37",
+    "number": "37",
+    "part": "Part IV",
+    "partTitle": "Directive Principles of State Policy",
+    "category": "Directive Principles",
+    "title": "Application of the principles contained in this Part",
+    "officialText": {
+      "en": "37. Application of the principles contained in this Part.—The provisions contained in this Part shall not be enforceable by any court, but the principles therein laid down are nevertheless fundamental in the governance of the country and it shall be the duty of the State to apply these principles in making laws.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 37 is the key to understanding the whole of Part IV. It says the Directive Principles cannot be enforced in any court - you cannot sue the government for not following them. But it also says they are \"fundamental in the governance of the country\", meaning the State is duty-bound to keep them in mind while making laws and policies.",
+      "hi": "अनुच्छेद 37 पूरे भाग IV को समझने की कुंजी है। यह कहता है कि नीति निदेशक तत्वों को किसी भी न्यायालय में लागू नहीं कराया जा सकता - यानी सरकार के इन्हें न मानने पर कोई अदालत में मुकदमा नहीं कर सकता। लेकिन यह भी कहता है कि ये सिद्धांत 'देश के शासन में मौलिक' हैं, यानी कानून व नीतियां बनाते समय राज्य का कर्तव्य है कि वह इन्हें ध्यान में रखे।",
+      "ta": "பகுதி IV முழுவதையும் புரிந்துகொள்ள பிரிவு 37 முக்கியமானது. வழிகாட்டுதல் நெறிமுறைகளை எந்த நீதிமன்றத்திலும் அமல்படுத்த முடியாது என்று இது கூறுகிறது - அரசு இவற்றைப் பின்பற்றவில்லை என்று நீதிமன்றத்தில் வழக்குத் தொடர முடியாது. ஆனால் இவை 'நாட்டின் ஆட்சியில் அடிப்படையானவை' என்றும், சட்டங்களை இயற்றும்போது அரசு இவற்றை கவனத்தில் கொள்ள வேண்டிய கடமை உள்ளது என்றும் கூறுகிறது."
+    },
+    "example": {
+      "en": "If a state government fails to set up enough village panchayats as suggested by Article 40, a citizen cannot go to court and get an order forcing the government to do so, because Article 37 makes these principles non-justiciable.",
+      "hi": "यदि कोई राज्य सरकार अनुच्छेद 40 में सुझाए अनुसार पर्याप्त ग्राम पंचायतें स्थापित नहीं करती, तो कोई नागरिक अदालत जाकर सरकार को ऐसा करने का आदेश नहीं दिलवा सकता, क्योंकि अनुच्छेद 37 इन सिद्धांतों को गैर-न्यायसंगत बनाता है।",
+      "ta": "பிரிவு 40-ல் பரிந்துரைக்கப்பட்டவாறு ஒரு மாநில அரசு போதுமான கிராம பஞ்சாயத்துகளை அமைக்கவில்லை எனில், அரசை அவ்வாறு செய்யக் கட்டாயப்படுத்த ஒரு குடிமகன் நீதிமன்றம் செல்ல முடியாது, ஏனெனில் பிரிவு 37 இந்த நெறிமுறைகளை நீதிமன்றத்தால் அமல்படுத்த முடியாதவையாக ஆக்குகிறது."
+    },
+    "quiz": {
+      "question": {
+        "en": "According to Article 37, the Directive Principles of State Policy are—",
+        "hi": "अनुच्छेद 37 के अनुसार, राज्य की नीति के निदेशक तत्व—",
+        "ta": "பிரிவு 37-ன் படி, அரசு கொள்கை வழிகாட்டுதல் நெறிமுறைகள்—"
+      },
+      "options": {
+        "en": [
+          "Enforceable in any court like Fundamental Rights",
+          "Not enforceable by courts, but fundamental in governance",
+          "Binding only on the Supreme Court",
+          "Applicable only to Union Territories"
+        ],
+        "hi": [
+          "मौलिक अधिकारों की तरह किसी भी अदालत में लागू कराए जा सकते हैं",
+          "अदालतों द्वारा लागू नहीं कराए जा सकते, लेकिन शासन में मौलिक हैं",
+          "केवल सर्वोच्च न्यायालय पर बाध्यकारी हैं",
+          "केवल केंद्र शासित प्रदेशों पर लागू होते हैं"
+        ],
+        "ta": [
+          "அடிப்படை உரிமைகள் போல எந்த நீதிமன்றத்திலும் அமல்படுத்தக்கூடியவை",
+          "நீதிமன்றங்களால் அமல்படுத்த முடியாதவை, ஆனால் ஆட்சியில் அடிப்படையானவை",
+          "உச்ச நீதிமன்றத்திற்கு மட்டுமே கட்டுப்படுத்தக்கூடியவை",
+          "யூனியன் பிரதேசங்களுக்கு மட்டுமே பொருந்தும்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 37 makes the Directive Principles non-justiciable (not enforceable by courts) while still calling them fundamental to governance and law-making.",
+        "hi": "अनुच्छेद 37 नीति निदेशक तत्वों को गैर-न्यायसंगत बनाता है (अदालतों द्वारा लागू नहीं कराए जा सकते), फिर भी इन्हें शासन और कानून-निर्माण के लिए मौलिक मानता है।",
+        "ta": "பிரிவு 37 வழிகாட்டுதல் நெறிமுறைகளை நீதிமன்றத்தால் அமல்படுத்த முடியாதவையாக ஆக்கினாலும், ஆட்சி மற்றும் சட்ட உருவாக்கத்திற்கு அவற்றை அடிப்படையானவையாகக் கருதுகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_38",
+    "number": "38",
+    "part": "Part IV",
+    "partTitle": "Directive Principles of State Policy",
+    "category": "Directive Principles",
+    "title": "State to secure a social order for the promotion of welfare of the people",
+    "officialText": {
+      "en": "38. State to secure a social order for the promotion of welfare of the people.—(1) The State shall strive to promote the welfare of the people by securing and protecting as effectively as it may a social order in which justice, social, economic and political, shall inform all the institutions of the national life. (2) The State shall, in particular, strive to minimise the inequalities in income, and endeavour to eliminate inequalities in status, facilities and opportunities, not only amongst individuals but also amongst groups of people residing in different areas or engaged in different vocations.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 38 directs the State to promote the welfare of people by building a social order based on social, economic, and political justice. It specifically asks the State to reduce income inequality and to remove inequality of status and opportunity between individuals and between groups living in different regions or doing different kinds of work.",
+      "hi": "अनुच्छेद 38 राज्य को निर्देश देता है कि वह सामाजिक, आर्थिक और राजनीतिक न्याय पर आधारित सामाजिक व्यवस्था बनाकर लोगों के कल्याण को बढ़ावा दे। यह विशेष रूप से राज्य से कहता है कि वह आय की असमानता को कम करे और अलग-अलग क्षेत्रों या व्यवसायों में रहने वाले व्यक्तियों व समूहों के बीच दर्जे और अवसर की असमानता को दूर करे।",
+      "ta": "சமூக, பொருளாதார, அரசியல் நீதியை அடிப்படையாகக் கொண்ட சமூக ஒழுங்கை உருவாக்கி மக்களின் நலனை மேம்படுத்த வேண்டும் என்று பிரிவு 38 அரசுக்கு வழிகாட்டுகிறது. வருமான ஏற்றத்தாழ்வைக் குறைக்கவும், வெவ்வேறு பகுதிகளில் வாழும் அல்லது வெவ்வேறு தொழில்களில் ஈடுபடும் தனிநபர்கள் மற்றும் குழுக்களிடையே அந்தஸ்து, வசதிகள், வாய்ப்புகளில் உள்ள ஏற்றத்தாழ்வை நீக்கவும் இது குறிப்பாகக் கூறுகிறது."
+    },
+    "example": {
+      "en": "Progressive income tax, which charges a higher tax rate on people who earn more, and welfare schemes for people in backward regions are steps inspired by the goal in Article 38 of reducing income and opportunity inequality.",
+      "hi": "प्रगतिशील आयकर प्रणाली, जिसमें अधिक कमाने वालों से अधिक दर से कर लिया जाता है, और पिछड़े क्षेत्रों के लिए कल्याणकारी योजनाएं, अनुच्छेद 38 के आय व अवसर की असमानता घटाने के लक्ष्य से प्रेरित कदम हैं।",
+      "ta": "அதிகம் சம்பாதிப்பவர்களிடமிருந்து அதிக வரி வசூலிக்கும் முற்போக்கு வருமான வரி முறையும், பின்தங்கிய பகுதிகளுக்கான நலத் திட்டங்களும் பிரிவு 38-ன் வருமான, வாய்ப்பு ஏற்றத்தாழ்வைக் குறைக்கும் இலக்கிலிருந்து தூண்டப்பட்ட நடவடிக்கைகள்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 38(2) specifically directs the State to minimise inequalities in—",
+        "hi": "अनुच्छेद 38(2) विशेष रूप से राज्य को किसमें असमानता घटाने का निर्देश देता है?",
+        "ta": "பிரிவு 38(2) குறிப்பாக எதில் ஏற்றத்தாழ்வைக் குறைக்க அரசுக்கு வழிகாட்டுகிறது?"
+      },
+      "options": {
+        "en": [
+          "Religion and language",
+          "Income, status, facilities and opportunities",
+          "Number of political parties",
+          "Length of court cases"
+        ],
+        "hi": [
+          "धर्म और भाषा में",
+          "आय, दर्जे, सुविधाओं और अवसरों में",
+          "राजनीतिक दलों की संख्या में",
+          "अदालती मामलों की लंबाई में"
+        ],
+        "ta": [
+          "மதம் மற்றும் மொழியில்",
+          "வருமானம், அந்தஸ்து, வசதிகள் மற்றும் வாய்ப்புகளில்",
+          "அரசியல் கட்சிகளின் எண்ணிக்கையில்",
+          "நீதிமன்ற வழக்குகளின் கால அளவில்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 38(2) asks the State to minimise inequalities in income and to eliminate inequalities in status, facilities and opportunities among individuals and groups.",
+        "hi": "अनुच्छेद 38(2) राज्य से कहता है कि वह आय की असमानता कम करे और व्यक्तियों व समूहों के बीच दर्जे, सुविधाओं और अवसरों की असमानता समाप्त करे।",
+        "ta": "பிரிவு 38(2), வருமான ஏற்றத்தாழ்வைக் குறைக்கவும், தனிநபர்கள் மற்றும் குழுக்களிடையே அந்தஸ்து, வசதிகள், வாய்ப்புகளில் உள்ள ஏற்றத்தாழ்வை நீக்கவும் அரசிடம் கேட்கிறது."
+      }
+    }
+  },
+  {
+    "id": "art_39",
+    "number": "39",
+    "part": "Part IV",
+    "partTitle": "Directive Principles of State Policy",
+    "category": "Directive Principles",
+    "title": "Certain principles of policy to be followed by the State",
+    "officialText": {
+      "en": "39. Certain principles of policy to be followed by the State.—The State shall, in particular, direct its policy towards securing— (a) that the citizens, men and women equally, have the right to an adequate means of livelihood; (b) that the ownership and control of the material resources of the community are so distributed as best to subserve the common good; (c) that the operation of the economic system does not result in the concentration of wealth and means of production to the common detriment; (d) that there is equal pay for equal work for both men and women; (e) that the health and strength of workers, men and women, and the tender age of children are not abused and that citizens are not forced by economic necessity to enter avocations unsuited to their age or strength; (f) that children are given opportunities and facilities to develop in a healthy manner and in conditions of freedom and dignity and that childhood and youth are protected against exploitation and against moral and material abandonment.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 39 lists several economic and social goals the State must pursue: an adequate livelihood for all citizens, fair distribution of resources for the common good, preventing wealth from concentrating in a few hands, equal pay for equal work for men and women, protecting workers and children from being exploited, and letting children grow up with dignity and freedom.",
+      "hi": "अनुच्छेद 39 राज्य के लिए कई आर्थिक व सामाजिक लक्ष्य तय करता है: सभी नागरिकों के लिए पर्याप्त आजीविका, सामूहिक भलाई के लिए संसाधनों का उचित बंटवारा, धन का कुछ हाथों में केंद्रीकरण रोकना, स्त्री-पुरुष दोनों के लिए समान काम का समान वेतन, श्रमिकों व बच्चों का शोषण से बचाव, और बच्चों को स्वतंत्रता व सम्मान के साथ विकसित होने का अवसर।",
+      "ta": "பிரிவு 39, அரசு பின்பற்ற வேண்டிய பல பொருளாதார, சமூக இலக்குகளைப் பட்டியலிடுகிறது: அனைத்துக் குடிமக்களுக்கும் போதுமான வாழ்வாதாரம், பொதுநலனுக்காக வளங்களின் நியாயமான பங்கீடு, சில கைகளில் செல்வம் குவிவதைத் தடுப்பது, ஆண்-பெண் இருவருக்கும் சம வேலைக்கு சம ஊதியம், தொழிலாளர்கள் மற்றும் குழந்தைகளைச் சுரண்டலில் இருந்து பாதுகாத்தல், மற்றும் குழந்தைகள் சுதந்திரத்துடனும் கண்ணியத்துடனும் வளர வாய்ப்பளித்தல்."
+    },
+    "example": {
+      "en": "The principle of \"equal pay for equal work\" in Article 39(d) has been used by courts to strike down rules that paid temporary or contract workers less than regular employees for doing the same job.",
+      "hi": "‘समान काम के लिए समान वेतन’ का सिद्धांत [अनुच्छेद 39(घ)] अदालतों द्वारा उन नियमों को रद्द करने में प्रयोग किया गया है जिनमें अस्थायी या ठेका कर्मचारियों को समान काम के लिए नियमित कर्मचारियों से कम वेतन दिया जाता था।",
+      "ta": "‘சம வேலைக்கு சம ஊதியம்’ எனும் கொள்கையை [பிரிவு 39(d)] பயன்படுத்தி, தற்காலிக அல்லது ஒப்பந்த ஊழியர்களுக்கு அதே வேலைக்கு நிரந்தர ஊழியர்களை விட குறைவான ஊதியம் அளிக்கும் விதிகளை நீதிமன்றங்கள் ரத்து செய்துள்ளன."
+    },
+    "quiz": {
+      "question": {
+        "en": "Which of these is NOT a goal listed in Article 39?",
+        "hi": "निम्न में से कौन सा अनुच्छेद 39 में दिया गया लक्ष्य नहीं है?",
+        "ta": "பின்வருவனவற்றில் பிரிவு 39-ல் இல்லாத இலக்கு எது?"
+      },
+      "options": {
+        "en": [
+          "Equal pay for equal work for men and women",
+          "Preventing concentration of wealth in a few hands",
+          "Reservation of seats in Parliament for women",
+          "Protecting children from exploitation"
+        ],
+        "hi": [
+          "स्त्री-पुरुष के लिए समान काम का समान वेतन",
+          "कुछ हाथों में धन के केंद्रीकरण को रोकना",
+          "संसद में महिलाओं के लिए सीटों का आरक्षण",
+          "बच्चों को शोषण से बचाना"
+        ],
+        "ta": [
+          "ஆண், பெண் இருவருக்கும் சம வேலைக்கு சம ஊதியம்",
+          "சில கைகளில் செல்வம் குவிவதைத் தடுப்பது",
+          "பாராளுமன்றத்தில் பெண்களுக்கான இட ஒதுக்கீடு",
+          "குழந்தைகளைச் சுரண்டலில் இருந்து பாதுகாத்தல்"
+        ]
+      },
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Article 39 covers livelihood, fair distribution of resources, preventing concentration of wealth, equal pay, and protecting workers and children - not reservation of seats in Parliament, which is dealt with elsewhere.",
+        "hi": "अनुच्छेद 39 आजीविका, संसाधनों के उचित बंटवारे, धन के केंद्रीकरण रोकने, समान वेतन, और श्रमिकों व बच्चों की सुरक्षा की बात करता है - संसद में महिला आरक्षण का विषय अलग प्रावधान से जुड़ा है।",
+        "ta": "பிரிவு 39 வாழ்வாதாரம், வளப் பங்கீடு, செல்வக் குவிப்பைத் தடுத்தல், சம ஊதியம், தொழிலாளர்/குழந்தைகள் பாதுகாப்பு ஆகியவற்றைக் குறிப்பிடுகிறது - பாராளுமன்ற பெண்கள் இட ஒதுக்கீடு வேறு விதியில் உள்ளது."
+      }
+    }
+  },
+  {
+    "id": "art_39a",
+    "number": "39A",
+    "part": "Part IV",
+    "partTitle": "Directive Principles of State Policy",
+    "category": "Directive Principles",
+    "title": "Equal justice and free legal aid",
+    "officialText": {
+      "en": "39A. Equal justice and free legal aid.—The State shall secure that the operation of the legal system promotes justice, on a basis of equal opportunity, and shall, in particular, provide free legal aid, by suitable legislation or schemes or in any other way, to ensure that opportunities for securing justice are not denied to any citizen by reason of economic or other disabilities.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 39A asks the State to make sure the justice system is fair and gives everyone an equal opportunity to seek justice. It specifically directs the State to provide free legal aid so that poor or disadvantaged people are not denied justice simply because they cannot afford a lawyer.",
+      "hi": "अनुच्छेद 39A राज्य से कहता है कि वह सुनिश्चित करे कि कानूनी व्यवस्था न्यायसंगत हो और सभी को न्याय पाने का समान अवसर मिले। यह विशेष रूप से निर्देश देता है कि राज्य मुफ्त कानूनी सहायता प्रदान करे ताकि कोई भी व्यक्ति केवल आर्थिक तंगी के कारण न्याय से वंचित न रह जाए।",
+      "ta": "சட்ட அமைப்பு நீதியை மேம்படுத்தும் வகையிலும், அனைவருக்கும் சம வாய்ப்புடனும் இருக்க வேண்டும் என்று பிரிவு 39A அரசுக்குக் கூறுகிறது. பொருளாதார நெருக்கடி காரணமாக யாரும் நீதியை இழக்காமல் இருக்க இலவச சட்ட உதவி வழங்க வேண்டும் என்று இது குறிப்பாக வழிகாட்டுகிறது."
+    },
+    "example": {
+      "en": "Government-run Legal Services Authorities (like NALSA and State Legal Services Authorities) that provide free lawyers to poor litigants and undertrial prisoners exist because of the directive in Article 39A.",
+      "hi": "राष्ट्रीय विधिक सेवा प्राधिकरण (NALSA) और राज्य विधिक सेवा प्राधिकरण, जो गरीब मुकदमेदारों व विचाराधीन कैदियों को मुफ्त वकील उपलब्ध कराते हैं, अनुच्छेद 39A के निर्देश के कारण ही अस्तित्व में हैं।",
+      "ta": "ஏழை வழக்காடுபவர்கள் மற்றும் விசாரணைக் கைதிகளுக்கு இலவச வழக்கறிஞர்களை வழங்கும் தேசிய சட்ட சேவைகள் ஆணையம் (NALSA) மற்றும் மாநில சட்ட சேவைகள் ஆணையங்கள், பிரிவு 39A-ன் வழிகாட்டுதலால் உருவானவை."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 39A is mainly about—",
+        "hi": "अनुच्छेद 39A मुख्य रूप से किस बारे में है?",
+        "ta": "பிரிவு 39A முக்கியமாக எதைப் பற்றியது?"
+      },
+      "options": {
+        "en": [
+          "Free education for all children",
+          "Equal justice and free legal aid to the poor",
+          "Uniform civil code",
+          "Protection of forests"
+        ],
+        "hi": [
+          "सभी बच्चों के लिए मुफ्त शिक्षा",
+          "समान न्याय और गरीबों के लिए मुफ्त कानूनी सहायता",
+          "समान नागरिक संहिता",
+          "वनों की सुरक्षा"
+        ],
+        "ta": [
+          "அனைத்துக் குழந்தைகளுக்கும் இலவசக் கல்வி",
+          "சம நீதி மற்றும் ஏழைகளுக்கு இலவச சட்ட உதவி",
+          "ஒரே சிவில் சட்டம்",
+          "காடுகளைப் பாதுகாத்தல்"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Article 39A directs the State to secure equal justice and provide free legal aid so that economic hardship never denies someone access to justice.",
+        "hi": "अनुच्छेद 39A राज्य को समान न्याय सुनिश्चित करने और मुफ्त कानूनी सहायता देने का निर्देश देता है, ताकि आर्थिक तंगी किसी को न्याय से वंचित न करे।",
+        "ta": "பிரிவு 39A, சம நீதியை உறுதிசெய்யவும், பொருளாதார நெருக்கடி காரணமாக யாரும் நீதியை இழக்காமல் இருக்க இலவச சட்ட உதவி வழங்கவும் அரசுக்கு வழிகாட்டுகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_40",
+    "number": "40",
+    "part": "Part IV",
+    "partTitle": "Directive Principles of State Policy",
+    "category": "Directive Principles",
+    "title": "Organisation of village panchayats",
+    "officialText": {
+      "en": "40. Organisation of village panchayats.—The State shall take steps to organise village panchayats and endow them with such powers and authority as may be necessary to enable them to function as units of self-government.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 40 directs the State to set up village panchayats and give them enough powers so they can function as real units of local self-government, letting villagers manage local affairs themselves rather than having everything decided from a distant capital.",
+      "hi": "अनुच्छेद 40 राज्य को निर्देश देता है कि वह ग्राम पंचायतें स्थापित करे और उन्हें इतनी शक्तियां दे कि वे स्व-शासन की इकाइयों के रूप में काम कर सकें, जिससे गांव वाले दूर बैठी राजधानी के बजाय अपने स्थानीय मामलों का प्रबंधन स्वयं कर सकें।",
+      "ta": "கிராம பஞ்சாயத்துகளை அமைத்து, அவை சுயராஜ்ய அலகுகளாகச் செயல்பட போதுமான அதிகாரங்களை வழங்க வேண்டும் என்று பிரிவு 40 அரசுக்கு வழிகாட்டுகிறது, இதனால் கிராமவாசிகள் தொலைதூர தலைநகரத்தை நம்பாமல் தங்கள் உள்ளூர் விஷயங்களை தாங்களே நிர்வகிக்க முடியும்."
+    },
+    "example": {
+      "en": "This directive principle inspired the 73rd Constitutional Amendment (1992), which gave Gram Panchayats constitutional status and powers over local matters like roads, drinking water, and sanitation.",
+      "hi": "73वां संविधान संशोधन (1992), जिसने ग्राम पंचायतों को संवैधानिक दर्जा और सड़क, पेयजल, स्वच्छता जैसे स्थानीय मामलों पर अधिकार दिया, इसी निदेशक तत्व से प्रेरित है।",
+      "ta": "கிராம பஞ்சாயத்துகளுக்கு அரசியலமைப்பு அந்தஸ்தையும், சாலை, குடிநீர், சுகாதாரம் போன்ற உள்ளூர் விஷயங்களில் அதிகாரத்தையும் வழங்கிய 73வது அரசியலமைப்புத் திருத்தம் (1992), இந்த நெறிமுறையால் தூண்டப்பட்டது."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 40 encourages the State to organise—",
+        "hi": "अनुच्छेद 40 राज्य को किसे संगठित करने के लिए प्रोत्साहित करता है?",
+        "ta": "பிரிவு 40, அரசை எதை ஒழுங்கமைக்க ஊக்குவிக்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Village panchayats as units of self-government",
+          "Private companies",
+          "Political parties",
+          "Armed forces cantonments"
+        ],
+        "hi": [
+          "स्व-शासन की इकाइयों के रूप में ग्राम पंचायतें",
+          "निजी कंपनियां",
+          "राजनीतिक दल",
+          "सेना की छावनियां"
+        ],
+        "ta": [
+          "சுயராஜ்ய அலகுகளாக கிராம பஞ்சாயத்துகள்",
+          "தனியார் நிறுவனங்கள்",
+          "அரசியல் கட்சிகள்",
+          "இராணுவ முகாம்கள்"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 40 asks the State to organise village panchayats and give them powers to function as units of self-government.",
+        "hi": "अनुच्छेद 40 राज्य से ग्राम पंचायतें संगठित करने और उन्हें स्व-शासन की इकाइयों के रूप में काम करने की शक्तियां देने को कहता है।",
+        "ta": "பிரிவு 40, கிராம பஞ்சாயத்துகளை ஒழுங்கமைத்து, அவை சுயராஜ்ய அலகுகளாகச் செயல்பட அதிகாரங்களை வழங்குமாறு அரசிடம் கேட்கிறது."
+      }
+    }
+  },
+  {
+    "id": "art_41",
+    "number": "41",
+    "part": "Part IV",
+    "partTitle": "Directive Principles of State Policy",
+    "category": "Directive Principles",
+    "title": "Right to work, to education and to public assistance in certain cases",
+    "officialText": {
+      "en": "41. Right to work, to education and to public assistance in certain cases.—The State shall, within the limits of its economic capacity and development, make effective provision for securing the right to work, to education and to public assistance in cases of unemployment, old age, sickness and disablement, and in other cases of undeserved want.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 41 says that, as far as the State's economic resources allow, it should try to secure the right to work, the right to education, and public assistance for people facing unemployment, old age, sickness, or disability, or other situations of genuine hardship.",
+      "hi": "अनुच्छेद 41 कहता है कि राज्य, अपनी आर्थिक क्षमता की सीमा के भीतर, बेरोजगारी, वृद्धावस्था, बीमारी, या अशक्तता या अन्य वास्तविक कठिनाई की स्थितियों में काम का अधिकार, शिक्षा का अधिकार और सार्वजनिक सहायता सुनिश्चित करने का प्रयास करे।",
+      "ta": "அரசின் பொருளாதார வசதிக்கு உட்பட்டு, வேலையில்லாமை, முதுமை, நோய் அல்லது இயலாமை, அல்லது பிற தகுதியற்ற வறுமை சூழல்களில் வேலை உரிமை, கல்வி உரிமை மற்றும் பொது உதவியை உறுதி செய்ய முயற்சிக்க வேண்டும் என்று பிரிவு 41 கூறுகிறது."
+    },
+    "example": {
+      "en": "Government job guarantee schemes like MGNREGA (which guarantees 100 days of paid rural work) and old-age pension schemes are modern examples of the State trying to fulfil the promise in Article 41.",
+      "hi": "मनरेगा (MGNREGA) जैसी रोजगार गारंटी योजनाएं, जो ग्रामीण क्षेत्रों में 100 दिन का सवेतन काम सुनिश्चित करती हैं, और वृद्धावस्था पेंशन योजनाएं अनुच्छेद 41 के वादे को पूरा करने के आधुनिक उदाहरण हैं।",
+      "ta": "கிராமப்புறங்களில் 100 நாட்கள் ஊதியத் தொழில் உத்தரவாதம் அளிக்கும் மகாத்மா காந்தி தேசிய ஊரக வேலைவாய்ப்பு உத்தரவாதத் திட்டம் (MGNREGA) போன்ற திட்டங்களும், முதுமை ஓய்வூதியத் திட்டங்களும் பிரிவு 41-ன் வாக்குறுதியை நிறைவேற்றும் நவீன உதாரணங்கள்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 41 asks the State to secure public assistance in cases of—",
+        "hi": "अनुच्छेद 41 राज्य से किन स्थितियों में सार्वजनिक सहायता सुनिश्चित करने को कहता है?",
+        "ta": "பிரிவு 41, எந்த சூழல்களில் பொது உதவியை உறுதி செய்ய அரசைக் கேட்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Unemployment, old age, sickness and disablement",
+          "Winning elections",
+          "Buying property",
+          "Starting a business"
+        ],
+        "hi": [
+          "बेरोजगारी, वृद्धावस्था, बीमारी और अशक्तता",
+          "चुनाव जीतने पर",
+          "संपत्ति खरीदने पर",
+          "व्यापार शुरू करने पर"
+        ],
+        "ta": [
+          "வேலையில்லாமை, முதுமை, நோய் மற்றும் இயலாமை",
+          "தேர்தலில் வெற்றி பெறும்போது",
+          "சொத்து வாங்கும்போது",
+          "தொழில் தொடங்கும்போது"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 41 directs the State, within its economic capacity, to secure the right to work, education, and public assistance in cases like unemployment, old age, sickness, and disablement.",
+        "hi": "अनुच्छेद 41 राज्य को, उसकी आर्थिक क्षमता के भीतर, बेरोजगारी, वृद्धावस्था, बीमारी और अशक्तता जैसी स्थितियों में काम, शिक्षा और सार्वजनिक सहायता का अधिकार सुनिश्चित करने का निर्देश देता है।",
+        "ta": "பிரிவு 41, அரசின் பொருளாதார வசதிக்குட்பட்டு, வேலையில்லாமை, முதுமை, நோய், இயலாமை போன்ற சூழல்களில் வேலை, கல்வி, பொது உதவிக்கான உரிமையை உறுதி செய்யுமாறு வழிகாட்டுகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_42",
+    "number": "42",
+    "part": "Part IV",
+    "partTitle": "Directive Principles of State Policy",
+    "category": "Directive Principles",
+    "title": "Provision for just and humane conditions of work and maternity relief",
+    "officialText": {
+      "en": "42. Provision for just and humane conditions of work and maternity relief.—The State shall make provision for securing just and humane conditions of work and for maternity relief.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 42 directs the State to make sure workplaces have fair and humane working conditions, and to provide maternity relief so that women workers are supported before and after childbirth.",
+      "hi": "अनुच्छेद 42 राज्य को निर्देश देता है कि वह कार्यस्थलों पर उचित और मानवीय कार्य-स्थितियां सुनिश्चित करे, और महिला श्रमिकों को प्रसव के पहले व बाद सहायता देने के लिए मातृत्व राहत उपलब्ध कराए।",
+      "ta": "பணியிடங்களில் நியாயமான, மனிதாபிமான வேலைச் சூழலை உறுதி செய்யவும், பிரசவத்திற்கு முன்பும் பின்பும் பெண் தொழிலாளர்களுக்கு ஆதரவாக மகப்பேறு நிவாரணம் வழங்கவும் பிரிவு 42 அரசுக்கு வழிகாட்டுகிறது."
+    },
+    "example": {
+      "en": "Laws like the Maternity Benefit Act, which gives working women paid leave around childbirth, and factory safety rules are direct responses to the directive in Article 42.",
+      "hi": "मातृत्व लाभ अधिनियम जैसे कानून, जो कामकाजी महिलाओं को प्रसव के आसपास सवेतन अवकाश देते हैं, और कारखानों में सुरक्षा नियम, अनुच्छेद 42 के निर्देश के सीधे जवाब हैं।",
+      "ta": "பணிபுரியும் பெண்களுக்கு பிரசவத்தை ஒட்டி ஊதியத்துடன் கூடிய விடுப்பு அளிக்கும் மகப்பேறு சலுகைச் சட்டமும், தொழிற்சாலை பாதுகாப்பு விதிகளும் பிரிவு 42-ன் நேரடி விளைவுகள்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 42 specifically mentions provision for—",
+        "hi": "अनुच्छेद 42 विशेष रूप से किसके प्रावधान का उल्लेख करता है?",
+        "ta": "பிரிவு 42 குறிப்பாக எதற்கான ஏற்பாட்டைக் குறிப்பிடுகிறது?"
+      },
+      "options": {
+        "en": [
+          "Maternity relief and humane working conditions",
+          "Free legal aid",
+          "Uniform civil code",
+          "Village panchayats"
+        ],
+        "hi": [
+          "मातृत्व राहत और मानवीय कार्य-स्थितियां",
+          "मुफ्त कानूनी सहायता",
+          "समान नागरिक संहिता",
+          "ग्राम पंचायतें"
+        ],
+        "ta": [
+          "மகப்பேறு நிவாரணம் மற்றும் மனிதாபிமான வேலைச் சூழல்",
+          "இலவச சட்ட உதவி",
+          "ஒரே சிவில் சட்டம்",
+          "கிராம பஞ்சாயத்துகள்"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 42 directs the State to secure just and humane conditions of work and maternity relief for workers.",
+        "hi": "अनुच्छेद 42 राज्य को श्रमिकों के लिए न्यायसंगत व मानवीय कार्य-स्थितियां और मातृत्व राहत सुनिश्चित करने का निर्देश देता है।",
+        "ta": "பிரிவு 42, தொழிலாளர்களுக்கு நியாயமான, மனிதாபிமான வேலைச் சூழலையும் மகப்பேறு நிவாரணத்தையும் உறுதி செய்ய அரசுக்கு வழிகாட்டுகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_43",
+    "number": "43",
+    "part": "Part IV",
+    "partTitle": "Directive Principles of State Policy",
+    "category": "Directive Principles",
+    "title": "Living wage, etc., for workers",
+    "officialText": {
+      "en": "43. Living wage, etc., for workers.—The State shall endeavour to secure, by suitable legislation or economic organisation or in any other way, to all workers, agricultural, industrial or otherwise, work, a living wage, conditions of work ensuring a decent standard of life and full enjoyment of leisure and social and cultural opportunities and, in particular, the State shall endeavour to promote cottage industries on an individual or co-operative basis in rural areas.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 43 asks the State to try to ensure all workers, whether in farming, industry, or other jobs, get a living wage, decent working conditions, and enough leisure and social and cultural opportunities. It also tells the State to encourage cottage industries in villages.",
+      "hi": "अनुच्छेद 43 राज्य से कहता है कि वह कृषि, औद्योगिक या अन्य सभी श्रमिकों को जीवन-यापन योग्य वेतन, सम्मानजनक कार्य-स्थितियां, और पर्याप्त अवकाश व सामाजिक-सांस्कृतिक अवसर दिलाने का प्रयास करे। यह राज्य को ग्रामीण क्षेत्रों में कुटीर उद्योगों को बढ़ावा देने के लिए भी कहता है।",
+      "ta": "விவசாயம், தொழில் அல்லது பிற எந்தத் துறையிலும் உள்ள அனைத்துத் தொழிலாளர்களுக்கும் வாழ்வாதார ஊதியம், கண்ணியமான வேலைச் சூழல், மற்றும் போதுமான ஓய்வு, சமூக-கலாச்சார வாய்ப்புகளை உறுதி செய்ய முயற்சிக்க வேண்டும் என்று பிரிவு 43 அரசுக்குக் கூறுகிறது. கிராமப்புறங்களில் குடிசைத் தொழில்களை ஊக்குவிக்கவும் இது அரசிடம் கேட்கிறது."
+    },
+    "example": {
+      "en": "Minimum wage laws, which set a floor on how little workers can be paid, and government schemes supporting handicraft and handloom cottage industries in rural areas reflect the goals of Article 43.",
+      "hi": "न्यूनतम वेतन कानून, जो तय करते हैं कि श्रमिकों को इससे कम वेतन नहीं दिया जा सकता, और ग्रामीण इलाकों में हस्तशिल्प व हथकरघा कुटीर उद्योगों को समर्थन देने वाली सरकारी योजनाएं अनुच्छेद 43 के लक्ष्यों को दर्शाती हैं।",
+      "ta": "தொழிலாளர்களுக்கு இதற்குக் குறைவாக ஊதியம் அளிக்கக்கூடாது என நிர்ணயிக்கும் குறைந்தபட்ச ஊதியச் சட்டங்களும், கிராமப்புற கைவினை, கைத்தறி குடிசைத் தொழில்களுக்கு ஆதரவளிக்கும் அரசுத் திட்டங்களும் பிரிவு 43-ன் இலக்குகளை பிரதிபலிக்கின்றன."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 43 encourages the State to promote, among other things—",
+        "hi": "अनुच्छेद 43 अन्य बातों के साथ राज्य को किसे बढ़ावा देने के लिए प्रोत्साहित करता है?",
+        "ta": "பிரிவு 43, மற்றவற்றுடன் எதை ஊக்குவிக்க அரசை தூண்டுகிறது?"
+      },
+      "options": {
+        "en": [
+          "Cottage industries in rural areas",
+          "Foreign trade only",
+          "Political party funding",
+          "Private banking monopolies"
+        ],
+        "hi": [
+          "ग्रामीण क्षेत्रों में कुटीर उद्योग",
+          "केवल विदेशी व्यापार",
+          "राजनीतिक दलों का वित्तपोषण",
+          "निजी बैंकिंग एकाधिकार"
+        ],
+        "ta": [
+          "கிராமப்புறங்களில் குடிசைத் தொழில்கள்",
+          "வெளிநாட்டு வர்த்தகம் மட்டும்",
+          "அரசியல் கட்சி நிதி",
+          "தனியார் வங்கி ஏகபோகம்"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Along with a living wage and decent work conditions for all workers, Article 43 specifically asks the State to promote cottage industries on an individual or co-operative basis in rural areas.",
+        "hi": "सभी श्रमिकों के लिए जीवन-यापन योग्य वेतन व सम्मानजनक कार्य-स्थितियों के साथ-साथ, अनुच्छेद 43 विशेष रूप से राज्य से ग्रामीण क्षेत्रों में व्यक्तिगत या सहकारी आधार पर कुटीर उद्योगों को बढ़ावा देने को कहता है।",
+        "ta": "அனைத்துத் தொழிலாளர்களுக்கும் வாழ்வாதார ஊதியம், கண்ணியமான வேலைச் சூழலுடன், கிராமப்புறங்களில் தனிநபர் அல்லது கூட்டுறவு அடிப்படையில் குடிசைத் தொழில்களை ஊக்குவிக்குமாறும் பிரிவு 43 அரசிடம் கேட்கிறது."
+      }
+    }
+  },
+  {
+    "id": "art_43a",
+    "number": "43A",
+    "part": "Part IV",
+    "partTitle": "Directive Principles of State Policy",
+    "category": "Directive Principles",
+    "title": "Participation of workers in management of industries",
+    "officialText": {
+      "en": "43A. Participation of workers in management of industries.—The State shall take steps, by suitable legislation or in any other way, to secure the participation of workers in the management of undertakings, establishments or other organisations engaged in any industry.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 43A, added in 1976, directs the State to take steps so that workers get some say in how the industries they work for are managed, rather than decisions being made only by owners or managers.",
+      "hi": "1976 में जोड़ा गया अनुच्छेद 43A राज्य को निर्देश देता है कि वह ऐसे कदम उठाए जिससे श्रमिकों को उन उद्योगों के प्रबंधन में कुछ भागीदारी मिले जहां वे काम करते हैं, न कि निर्णय केवल मालिकों या प्रबंधकों द्वारा ही लिए जाएं।",
+      "ta": "1976-ல் சேர்க்கப்பட்ட பிரிவு 43A, தொழிலாளர்கள் பணிபுரியும் தொழில்களின் நிர்வாகத்தில் ஓரளவு பங்களிப்பு பெற வேண்டும் என்று, உரிமையாளர்கள் அல்லது நிர்வாகிகள் மட்டும் முடிவெடுக்காமல், நடவடிக்கை எடுக்குமாறு அரசுக்கு வழிகாட்டுகிறது."
+    },
+    "example": {
+      "en": "Schemes that place worker representatives on the boards of some public sector companies, or works committees where employees discuss management decisions, reflect the spirit of Article 43A.",
+      "hi": "कुछ सार्वजनिक क्षेत्र की कंपनियों के बोर्ड में श्रमिक प्रतिनिधियों को शामिल करने वाली योजनाएं, या कार्य समितियां जहां कर्मचारी प्रबंधन के निर्णयों पर चर्चा करते हैं, अनुच्छेद 43A की भावना को दर्शाती हैं।",
+      "ta": "சில அரசுத்துறை நிறுவனங்களின் இயக்குநர் குழுக்களில் தொழிலாளர் பிரதிநிதிகளை சேர்க்கும் திட்டங்களும், நிர்வாக முடிவுகளை ஊழியர்கள் விவாதிக்கும் பணிக் குழுக்களும் பிரிவு 43A-ன் உணர்வைப் பிரதிபலிக்கின்றன."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 43A deals with—",
+        "hi": "अनुच्छेद 43A किस विषय से संबंधित है?",
+        "ta": "பிரிவு 43A எதைப் பற்றியது?"
+      },
+      "options": {
+        "en": [
+          "Participation of workers in management of industries",
+          "Right to property",
+          "Uniform civil code",
+          "Free legal aid"
+        ],
+        "hi": [
+          "उद्योगों के प्रबंधन में श्रमिकों की भागीदारी",
+          "संपत्ति का अधिकार",
+          "समान नागरिक संहिता",
+          "मुफ्त कानूनी सहायता"
+        ],
+        "ta": [
+          "தொழில் நிர்வாகத்தில் தொழிலாளர் பங்களிப்பு",
+          "சொத்து உரிமை",
+          "ஒரே சிவில் சட்டம்",
+          "இலவச சட்ட உதவி"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 43A directs the State to secure workers' participation in the management of industrial undertakings.",
+        "hi": "अनुच्छेद 43A राज्य को औद्योगिक उपक्रमों के प्रबंधन में श्रमिकों की भागीदारी सुनिश्चित करने का निर्देश देता है।",
+        "ta": "பிரிவு 43A, தொழில் நிறுவனங்களின் நிர்வாகத்தில் தொழிலாளர் பங்களிப்பை உறுதி செய்ய அரசுக்கு வழிகாட்டுகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_43b",
+    "number": "43B",
+    "part": "Part IV",
+    "partTitle": "Directive Principles of State Policy",
+    "category": "Directive Principles",
+    "title": "Promotion of co-operative societies",
+    "officialText": {
+      "en": "43B. Promotion of co-operative societies.—The State shall endeavour to promote voluntary formation, autonomous functioning, democratic control and professional management of co-operative societies.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 43B, added in 2011, directs the State to encourage cooperative societies - organisations owned and run by their members - to form voluntarily, work independently, be governed democratically, and be managed professionally.",
+      "hi": "2011 में जोड़ा गया अनुच्छेद 43B राज्य को निर्देश देता है कि वह सहकारी समितियों - यानी सदस्यों द्वारा स्वयं के स्वामित्व व संचालन वाली संस्थाओं - के स्वैच्छिक गठन, स्वायत्त कार्यप्रणाली, लोकतांत्रिक नियंत्रण, और व्यावसायिक प्रबंधन को प्रोत्साहित करे।",
+      "ta": "2011-ல் சேர்க்கப்பட்ட பிரிவு 43B, உறுப்பினர்களாலேயே சொந்தமாகவும் நடத்தப்படும் அமைப்புகளான கூட்டுறவுச் சங்கங்களின் தன்னார்வ உருவாக்கம், சுயாட்சி செயல்பாடு, ஜனநாயக கட்டுப்பாடு, மற்றும் தொழில்முறை நிர்வாகத்தை ஊக்குவிக்குமாறு அரசுக்கு வழிகாட்டுகிறது."
+    },
+    "example": {
+      "en": "Milk cooperatives like Amul, where thousands of farmers jointly own and democratically run the organisation that collects and sells their milk, are a well-known example of the kind of cooperative society Article 43B wants the State to promote.",
+      "hi": "अमूल जैसी दूध सहकारी समितियां, जहां हजारों किसान मिलकर दूध इकट्ठा करने व बेचने वाली संस्था के मालिक होते हैं और उसे लोकतांत्रिक ढंग से चलाते हैं, अनुच्छेद 43B में वर्णित सहकारी समितियों का जाना-पहचाना उदाहरण हैं।",
+      "ta": "ஆயிரக்கணக்கான விவசாயிகள் கூட்டாக உடைமையாக்கி, ஜனநாயக முறையில் நடத்தும் அமுல் போன்ற பால் கூட்டுறவுச் சங்கங்கள், பிரிவு 43B குறிப்பிடும் கூட்டுறவு வகைக்கு நன்கு அறியப்பட்ட உதாரணம்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 43B asks the State to promote—",
+        "hi": "अनुच्छेद 43B राज्य से किसे बढ़ावा देने को कहता है?",
+        "ta": "பிரிவு 43B எதை ஊக்குவிக்க அரசிடம் கேட்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Voluntary, democratic and professionally managed co-operative societies",
+          "Private monopolies",
+          "Only government-owned factories",
+          "Foreign direct investment"
+        ],
+        "hi": [
+          "स्वैच्छिक, लोकतांत्रिक और व्यावसायिक रूप से प्रबंधित सहकारी समितियां",
+          "निजी एकाधिकार",
+          "केवल सरकारी स्वामित्व वाले कारखाने",
+          "प्रत्यक्ष विदेशी निवेश"
+        ],
+        "ta": [
+          "தன்னார்வ, ஜனநாயக, தொழில்முறை நிர்வாகம் கொண்ட கூட்டுறவுச் சங்கங்கள்",
+          "தனியார் ஏகபோகங்கள்",
+          "அரசுக்கு மட்டும் சொந்தமான தொழிற்சாலைகள்",
+          "நேரடி வெளிநாட்டு முதலீடு"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 43B directs the State to promote voluntary formation, autonomous functioning, democratic control, and professional management of co-operative societies.",
+        "hi": "अनुच्छेद 43B राज्य को सहकारी समितियों के स्वैच्छिक गठन, स्वायत्त कार्यप्रणाली, लोकतांत्रिक नियंत्रण और व्यावसायिक प्रबंधन को बढ़ावा देने का निर्देश देता है।",
+        "ta": "பிரிவு 43B, கூட்டுறவுச் சங்கங்களின் தன்னார்வ உருவாக்கம், சுயாட்சி செயல்பாடு, ஜனநாயக கட்டுப்பாடு, தொழில்முறை நிர்வாகத்தை ஊக்குவிக்குமாறு அரசுக்கு வழிகாட்டுகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_44",
+    "number": "44",
+    "part": "Part IV",
+    "partTitle": "Directive Principles of State Policy",
+    "category": "Directive Principles",
+    "title": "Uniform civil code for the citizens",
+    "officialText": {
+      "en": "44. Uniform civil code for the citizens.—The State shall endeavour to secure for the citizens a uniform civil code throughout the territory of India.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 44 directs the State to work towards a uniform civil code - one common set of laws for all citizens on matters like marriage, divorce, inheritance, and adoption - instead of different personal laws based on religion. It remains a directive, not yet implemented as a single nationwide code.",
+      "hi": "अनुच्छेद 44 राज्य को निर्देश देता है कि वह एक समान नागरिक संहिता की दिशा में काम करे - यानी विवाह, तलाक, उत्तराधिकार और गोद लेने जैसे मामलों में धर्म-आधारित अलग-अलग व्यक्तिगत कानूनों के बजाय सभी नागरिकों के लिए एक समान कानून। यह अभी भी एक निदेशक सिद्धांत है, पूरे देश के लिए एक समान संहिता के रूप में लागू नहीं हुआ है।",
+      "ta": "மதத்தின் அடிப்படையிலான தனித்தனி தனிநபர் சட்டங்களுக்குப் பதிலாக, திருமணம், விவாகரத்து, வாரிசுரிமை, தத்தெடுப்பு போன்ற விஷயங்களில் அனைத்து குடிமக்களுக்கும் ஒரே பொதுவான சட்டங்களை - ஒரே சிவில் சட்டத்தை - நோக்கி செயல்பட வேண்டும் என்று பிரிவு 44 அரசுக்கு வழிகாட்டுகிறது. இது இன்னும் ஒரு நெறிமுறையாகவே உள்ளது, நாடு முழுவதும் ஒரே சட்டமாக இன்னும் நடைமுறைப்படுத்தப்படவில்லை."
+    },
+    "example": {
+      "en": "Debates around a Uniform Civil Code, and states like Uttarakhand enacting their own Uniform Civil Code laws in recent years, are examples of this directive principle being discussed and acted upon.",
+      "hi": "समान नागरिक संहिता को लेकर चल रही बहसें, और उत्तराखंड जैसे राज्यों द्वारा हाल के वर्षों में अपना समान नागरिक संहिता कानून लागू करना, इस निदेशक सिद्धांत पर चर्चा व कार्रवाई के उदाहरण हैं।",
+      "ta": "ஒரே சிவில் சட்டம் குறித்த விவாதங்களும், உத்தரகண்ட் போன்ற மாநிலங்கள் சமீப ஆண்டுகளில் தங்கள் சொந்த ஒரே சிவில் சட்டத்தை இயற்றியதும் இந்த நெறிமுறை விவாதிக்கப்பட்டு செயல்படுத்தப்படும் விதத்திற்கு உதாரணங்கள்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 44 directs the State to endeavour to secure for citizens—",
+        "hi": "अनुच्छेद 44 राज्य को नागरिकों के लिए क्या सुरक्षित करने का प्रयास करने को कहता है?",
+        "ta": "பிரிவு 44, குடிமக்களுக்காக எதைப் பாதுகாக்க முயற்சிக்குமாறு அரசுக்கு வழிகாட்டுகிறது?"
+      },
+      "options": {
+        "en": [
+          "A uniform civil code throughout India",
+          "Free school uniforms",
+          "A single national language",
+          "One political party system"
+        ],
+        "hi": [
+          "पूरे भारत में एक समान नागरिक संहिता",
+          "मुफ्त स्कूल यूनिफॉर्म",
+          "एक राष्ट्रीय भाषा",
+          "एक दलीय राजनीतिक व्यवस्था"
+        ],
+        "ta": [
+          "இந்தியா முழுவதும் ஒரே சிவில் சட்டம்",
+          "இலவச பள்ளி சீருடைகள்",
+          "ஒரே தேசிய மொழி",
+          "ஒரே கட்சி அரசியல் முறை"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 44 says the State shall endeavour to secure for citizens a uniform civil code throughout the territory of India.",
+        "hi": "अनुच्छेद 44 कहता है कि राज्य नागरिकों के लिए पूरे भारत में एक समान नागरिक संहिता सुरक्षित करने का प्रयास करेगा।",
+        "ta": "பிரிவு 44, இந்தியா முழுவதும் குடிமக்களுக்கு ஒரே சிவில் சட்டத்தைப் பாதுகாக்க அரசு முயற்சிக்க வேண்டும் எனக் கூறுகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_45",
+    "number": "45",
+    "part": "Part IV",
+    "partTitle": "Directive Principles of State Policy",
+    "category": "Directive Principles",
+    "title": "Provision for early childhood care and education to children below the age of six years",
+    "officialText": {
+      "en": "45. Provision for early childhood care and education to children below the age of six years.—The State shall endeavour to provide early childhood care and education for all children until they complete the age of six years.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 45 now directs the State to provide early childhood care and education to all children until they turn six. Originally this article promised free and compulsory education for children up to age 14, but after the 86th Amendment made that a Fundamental Right under Article 21A, Article 45 was changed to focus on younger children.",
+      "hi": "अनुच्छेद 45 अब राज्य को निर्देश देता है कि वह सभी बच्चों को छह वर्ष की आयु पूरी होने तक प्रारंभिक बाल्यावस्था देखभाल व शिक्षा प्रदान करे। मूल रूप से यह अनुच्छेद 14 वर्ष तक के बच्चों के लिए मुफ्त व अनिवार्य शिक्षा का वादा करता था, लेकिन 86वें संशोधन ने उसे अनुच्छेद 21A के तहत मौलिक अधिकार बना दिया, जिसके बाद अनुच्छेद 45 को छोटे बच्चों पर केंद्रित कर दिया गया।",
+      "ta": "ஆறு வயது நிறைவடையும் வரை அனைத்துக் குழந்தைகளுக்கும் ஆரம்பகால குழந்தை பராமரிப்பும் கல்வியும் வழங்க வேண்டும் என்று இப்போது பிரிவு 45 அரசுக்கு வழிகாட்டுகிறது. முதலில் இந்தப் பிரிவு 14 வயது வரை குழந்தைகளுக்கு இலவச, கட்டாயக் கல்வி அளிப்பதாக வாக்களித்தது, ஆனால் 86வது திருத்தம் அதை பிரிவு 21A கீழ் அடிப்படை உரிமையாக ஆக்கிய பிறகு, பிரிவு 45 சிறு குழந்தைகளில் கவனம் செலுத்தும் வகையில் மாற்றப்பட்டது."
+    },
+    "example": {
+      "en": "Government-run Anganwadi centres, which provide pre-school learning and nutrition support to children below six, are built to fulfil the promise in Article 45.",
+      "hi": "सरकारी आंगनवाड़ी केंद्र, जो छह वर्ष से कम आयु के बच्चों को पूर्व-स्कूली शिक्षा व पोषण सहायता देते हैं, अनुच्छेद 45 के वादे को पूरा करने के लिए बनाए गए हैं।",
+      "ta": "ஆறு வயதுக்குக் கீழுள்ள குழந்தைகளுக்கு முன்பள்ளிக் கல்வியும் ஊட்டச்சத்து ஆதரவும் வழங்கும் அரசு அங்கன்வாடி மையங்கள், பிரிவு 45-ன் வாக்குறுதியை நிறைவேற்ற அமைக்கப்பட்டவை."
+    },
+    "quiz": {
+      "question": {
+        "en": "After the 86th Amendment, Article 45 focuses on—",
+        "hi": "86वें संशोधन के बाद, अनुच्छेद 45 किस पर केंद्रित है?",
+        "ta": "86வது திருத்தத்திற்குப் பிறகு, பிரிவு 45 எதில் கவனம் செலுத்துகிறது?"
+      },
+      "options": {
+        "en": [
+          "Early childhood care and education for children below six years",
+          "Pension for senior citizens",
+          "Free legal aid",
+          "Uniform civil code"
+        ],
+        "hi": [
+          "छह वर्ष से कम आयु के बच्चों के लिए प्रारंभिक बाल्यावस्था देखभाल व शिक्षा",
+          "वरिष्ठ नागरिकों के लिए पेंशन",
+          "मुफ्त कानूनी सहायता",
+          "समान नागरिक संहिता"
+        ],
+        "ta": [
+          "ஆறு வயதுக்குக் கீழுள்ள குழந்தைகளுக்கான ஆரம்பகால பராமரிப்பு மற்றும் கல்வி",
+          "மூத்த குடிமக்களுக்கான ஓய்வூதியம்",
+          "இலவச சட்ட உதவி",
+          "ஒரே சிவில் சட்டம்"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 45 now directs the State to provide early childhood care and education until children complete six years of age, since compulsory education for ages 6-14 became a Fundamental Right under Article 21A.",
+        "hi": "अनुच्छेद 45 अब छह वर्ष की आयु पूरी होने तक प्रारंभिक बाल्यावस्था देखभाल व शिक्षा प्रदान करने पर केंद्रित है, क्योंकि 6-14 वर्ष के बच्चों के लिए अनिवार्य शिक्षा अनुच्छेद 21A के तहत मौलिक अधिकार बन चुकी है।",
+        "ta": "6-14 வயதுடைய குழந்தைகளுக்கான கட்டாயக் கல்வி பிரிவு 21A கீழ் அடிப்படை உரிமையானதால், பிரிவு 45 இப்போது ஆறு வயது நிறைவடையும் வரை ஆரம்பகால பராமரிப்பு மற்றும் கல்வி வழங்குவதில் கவனம் செலுத்துகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_46",
+    "number": "46",
+    "part": "Part IV",
+    "partTitle": "Directive Principles of State Policy",
+    "category": "Directive Principles",
+    "title": "Promotion of educational and economic interests of Scheduled Castes, Scheduled Tribes and other weaker sections",
+    "officialText": {
+      "en": "46. Promotion of educational and economic interests of Scheduled Castes, Scheduled Tribes and other weaker sections.—The State shall promote with special care the educational and economic interests of the weaker sections of the people, and, in particular, of the Scheduled Castes and the Scheduled Tribes, and shall protect them from social injustice and all forms of exploitation.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 46 directs the State to specially promote the educational and economic interests of weaker sections of society, especially Scheduled Castes and Scheduled Tribes, and to protect them from social injustice and all kinds of exploitation.",
+      "hi": "अनुच्छेद 46 राज्य को निर्देश देता है कि वह समाज के कमजोर वर्गों, विशेष रूप से अनुसूचित जातियों व अनुसूचित जनजातियों, के शैक्षिक व आर्थिक हितों को विशेष ध्यान से बढ़ावा दे, और उन्हें सामाजिक अन्याय व हर प्रकार के शोषण से बचाए।",
+      "ta": "குறிப்பாக பட்டியல் சாதியினர் மற்றும் பட்டியல் பழங்குடியினர் உள்ளிட்ட சமூகத்தின் பலவீனமான பிரிவினரின் கல்வி மற்றும் பொருளாதார நலன்களை சிறப்புக் கவனத்துடன் மேம்படுத்தவும், அவர்களை சமூக அநீதி மற்றும் அனைத்து வகையான சுரண்டலில் இருந்து பாதுகாக்கவும் பிரிவு 46 அரசுக்கு வழிகாட்டுகிறது."
+    },
+    "example": {
+      "en": "Scholarships reserved for Scheduled Caste and Scheduled Tribe students, and reservation in government jobs and educational institutions, are policies rooted in the directive given by Article 46.",
+      "hi": "अनुसूचित जाति व अनुसूचित जनजाति के छात्रों के लिए आरक्षित छात्रवृत्तियां, और सरकारी नौकरियों व शिक्षण संस्थानों में आरक्षण, अनुच्छेद 46 के निर्देश पर आधारित नीतियां हैं।",
+      "ta": "பட்டியல் சாதி, பட்டியல் பழங்குடி மாணவர்களுக்கான உதவித்தொகைகளும், அரசு வேலைகள் மற்றும் கல்வி நிறுவனங்களில் இட ஒதுக்கீடும் பிரிவு 46-ன் வழிகாட்டுதலை அடிப்படையாகக் கொண்ட கொள்கைகள்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 46 specifically asks the State to promote the interests of—",
+        "hi": "अनुच्छेद 46 विशेष रूप से राज्य से किसके हितों को बढ़ावा देने को कहता है?",
+        "ta": "பிரிவு 46 குறிப்பாக யாருடைய நலன்களை மேம்படுத்த அரசிடம் கேட்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Scheduled Castes, Scheduled Tribes and other weaker sections",
+          "Only government employees",
+          "Only urban residents",
+          "Foreign investors"
+        ],
+        "hi": [
+          "अनुसूचित जातियां, अनुसूचित जनजातियां और अन्य कमजोर वर्ग",
+          "केवल सरकारी कर्मचारी",
+          "केवल शहरी निवासी",
+          "विदेशी निवेशक"
+        ],
+        "ta": [
+          "பட்டியல் சாதியினர், பட்டியல் பழங்குடியினர் மற்றும் பிற பலவீனமான பிரிவினர்",
+          "அரசு ஊழியர்கள் மட்டும்",
+          "நகர்ப்புற மக்கள் மட்டும்",
+          "வெளிநாட்டு முதலீட்டாளர்கள்"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 46 directs the State to promote, with special care, the educational and economic interests of weaker sections, particularly Scheduled Castes and Scheduled Tribes, and protect them from exploitation.",
+        "hi": "अनुच्छेद 46 राज्य को विशेष देखभाल के साथ कमजोर वर्गों, विशेषकर अनुसूचित जातियों व जनजातियों, के शैक्षिक व आर्थिक हितों को बढ़ावा देने और उन्हें शोषण से बचाने का निर्देश देता है।",
+        "ta": "பிரிவு 46, பலவீனமான பிரிவினரின், குறிப்பாக பட்டியல் சாதி, பழங்குடியினரின் கல்வி, பொருளாதார நலன்களை சிறப்புக் கவனத்துடன் மேம்படுத்தவும், சுரண்டலில் இருந்து பாதுகாக்கவும் அரசுக்கு வழிகாட்டுகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_47",
+    "number": "47",
+    "part": "Part IV",
+    "partTitle": "Directive Principles of State Policy",
+    "category": "Directive Principles",
+    "title": "Duty of the State to raise the level of nutrition and the standard of living and to improve public health",
+    "officialText": {
+      "en": "47. Duty of the State to raise the level of nutrition and the standard of living and to improve public health.—The State shall regard the raising of the level of nutrition and the standard of living of its people and the improvement of public health as among its primary duties and, in particular, the State shall endeavour to bring about prohibition of the consumption except for medicinal purposes of intoxicating drinks and of drugs which are injurious to health.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 47 makes raising the level of nutrition, improving the standard of living, and improving public health one of the State's primary duties. It also directs the State to try to prohibit the consumption of intoxicating drinks and harmful drugs, except when used for medicine.",
+      "hi": "अनुच्छेद 47 पोषण स्तर बढ़ाने, जीवन-स्तर सुधारने, और सार्वजनिक स्वास्थ्य में सुधार लाने को राज्य के प्रमुख कर्तव्यों में से एक बनाता है। यह राज्य को यह भी निर्देश देता है कि वह नशीले पेयों व हानिकारक नशीले पदार्थों के सेवन को प्रतिबंधित करने का प्रयास करे, सिवाय तब जब वे दवा के रूप में इस्तेमाल हों।",
+      "ta": "ஊட்டச்சத்து அளவை உயர்த்துவதும், வாழ்க்கைத் தரத்தை மேம்படுத்துவதும், பொது சுகாதாரத்தை மேம்படுத்துவதும் அரசின் முதன்மைக் கடமைகளில் ஒன்றாக பிரிவு 47 ஆக்குகிறது. மருத்துவ நோக்கத்திற்காக தவிர, போதை தரும் பானங்கள் மற்றும் தீங்கு விளைவிக்கும் போதைப்பொருட்களின் பயன்பாட்டைத் தடை செய்ய முயற்சிக்க வேண்டும் என்றும் இது அரசுக்கு வழிகாட்டுகிறது."
+    },
+    "example": {
+      "en": "Government mid-day meal schemes in schools, public health campaigns, and restrictions or bans on the sale of liquor in some states are all connected to the directive in Article 47.",
+      "hi": "सरकारी मध्याह्न भोजन योजनाएं, सार्वजनिक स्वास्थ्य अभियान, और कुछ राज्यों में शराब की बिक्री पर प्रतिबंध या रोक, अनुच्छेद 47 के निर्देश से जुड़े हुए हैं।",
+      "ta": "பள்ளிகளில் மதிய உணவுத் திட்டங்களும், பொது சுகாதார பிரச்சாரங்களும், சில மாநிலங்களில் மதுவிற்பனைக்கான கட்டுப்பாடுகள் அல்லது தடைகளும் பிரிவு 47-ன் வழிகாட்டுதலுடன் தொடர்புடையவை."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 47 asks the State to work towards prohibiting the consumption of intoxicating drinks and drugs EXCEPT—",
+        "hi": "अनुच्छेद 47 राज्य से नशीले पेयों व नशीले पदार्थों के सेवन को प्रतिबंधित करने की कोशिश करने को कहता है, सिवाय—",
+        "ta": "மருத்துவ நோக்கத்திற்காகத் தவிர, பிரிவு 47 எதன் பயன்பாட்டைத் தடுக்க அரசை முயற்சிக்கச் சொல்கிறது?"
+      },
+      "options": {
+        "en": [
+          "When used for medicinal purposes",
+          "On weekends",
+          "In rural areas",
+          "During elections"
+        ],
+        "hi": [
+          "जब वे औषधीय प्रयोजनों के लिए उपयोग किए जाएं",
+          "सप्ताहांत में",
+          "ग्रामीण क्षेत्रों में",
+          "चुनावों के दौरान"
+        ],
+        "ta": [
+          "போதை தரும் பானங்கள் மற்றும் போதைப்பொருட்கள்",
+          "வார இறுதி நாட்களில் வேலை",
+          "கிராமப்புற பயணம்",
+          "தேர்தல் பிரச்சாரம்"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 47 directs the State to endeavour to bring about prohibition of intoxicating drinks and harmful drugs, except when they are used for medicinal purposes.",
+        "hi": "अनुच्छेद 47 राज्य को नशीले पेयों व स्वास्थ्य के लिए हानिकारक नशीले पदार्थों के सेवन पर प्रतिबंध लाने का प्रयास करने का निर्देश देता है, सिवाय तब जब उनका उपयोग औषधीय प्रयोजनों के लिए हो।",
+        "ta": "பிரிவு 47, மருத்துவ நோக்கத்திற்காகப் பயன்படுத்தப்படும்போது தவிர, போதை தரும் பானங்கள் மற்றும் உடல்நலத்திற்குத் தீங்கு விளைவிக்கும் போதைப்பொருட்களின் பயன்பாட்டைத் தடை செய்ய அரசு முயற்சிக்க வேண்டும் எனக் கூறுகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_48",
+    "number": "48",
+    "part": "Part IV",
+    "partTitle": "Directive Principles of State Policy",
+    "category": "Directive Principles",
+    "title": "Organisation of agriculture and animal husbandry",
+    "officialText": {
+      "en": "48. Organisation of agriculture and animal husbandry.—The State shall endeavour to organise agriculture and animal husbandry on modern and scientific lines and shall, in particular, take steps for preserving and improving the breeds, and prohibiting the slaughter, of cows and calves and other milch and draught cattle.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 48 directs the State to organise agriculture and animal husbandry using modern and scientific methods, and specifically to take steps to preserve and improve cattle breeds while prohibiting the slaughter of cows, calves, and other milch and draught cattle.",
+      "hi": "अनुच्छेद 48 राज्य को निर्देश देता है कि वह कृषि व पशुपालन को आधुनिक व वैज्ञानिक तरीकों से संगठित करे, और विशेष रूप से गायों व बछड़ों तथा अन्य दुधारू व जुताई में काम आने वाले पशुओं की नस्लों के संरक्षण व सुधार तथा उनके वध पर प्रतिबंध के लिए कदम उठाए।",
+      "ta": "விவசாயம் மற்றும் கால்நடை வளர்ப்பை நவீன, அறிவியல்பூர்வமான முறையில் ஒழுங்கமைக்கவும், குறிப்பாக பசுக்கள், கன்றுகள் மற்றும் பிற பால் தரும், உழவு வேலை செய்யும் கால்நடைகளின் இனங்களைப் பாதுகாத்து மேம்படுத்தவும், அவற்றின் படுகொலையைத் தடை செய்யவும் நடவடிக்கை எடுக்க வேண்டும் என்று பிரிவு 48 அரசுக்கு வழிகாட்டுகிறது."
+    },
+    "example": {
+      "en": "Several Indian states have passed laws banning or restricting cow slaughter, citing Article 48 as their constitutional basis, and government cattle-breeding programmes aim to fulfil the same directive.",
+      "hi": "कई भारतीय राज्यों ने गोवध पर प्रतिबंध या रोक लगाने वाले कानून बनाए हैं, जिनका संवैधानिक आधार अनुच्छेद 48 बताया जाता है, और सरकारी पशु-प्रजनन कार्यक्रम भी इसी निदेशक तत्व को पूरा करने के उद्देश्य से चलाए जाते हैं।",
+      "ta": "பல இந்திய மாநிலங்கள் பிரிவு 48-ஐ அரசியலமைப்பு அடிப்படையாகக் கொண்டு மாடு படுகொலையைத் தடை செய்யும் அல்லது கட்டுப்படுத்தும் சட்டங்களை இயற்றியுள்ளன, அரசு கால்நடை இனப்பெருக்கத் திட்டங்களும் இதே நெறிமுறையை நிறைவேற்ற நோக்கமாகக் கொண்டவை."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 48 directs the State to take steps for preserving and improving breeds and prohibiting the slaughter of—",
+        "hi": "अनुच्छेद 48 राज्य को किसकी नस्लों के संरक्षण, सुधार और वध पर प्रतिबंध के लिए कदम उठाने का निर्देश देता है?",
+        "ta": "பிரிவு 48, எந்த கால்நடைகளின் இனங்களைப் பாதுகாத்து, படுகொலையைத் தடை செய்ய நடவடிக்கை எடுக்குமாறு அரசிடம் கேட்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Cows, calves and other milch and draught cattle",
+          "All wild animals",
+          "Pet dogs and cats",
+          "Fish and aquatic life"
+        ],
+        "hi": [
+          "गाय, बछड़े और अन्य दुधारू व जुताई में काम आने वाले पशु",
+          "सभी वन्य जीव",
+          "पालतू कुत्ते व बिल्लियां",
+          "मछलियां व जलीय जीव"
+        ],
+        "ta": [
+          "பசுக்கள், கன்றுகள் மற்றும் பிற பால் தரும், உழவு கால்நடைகள்",
+          "அனைத்து காட்டு விலங்குகள்",
+          "வளர்ப்பு நாய்கள் மற்றும் பூனைகள்",
+          "மீன்கள் மற்றும் நீர்வாழ் உயிரினங்கள்"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 48 specifically mentions preserving and improving breeds, and prohibiting the slaughter, of cows and calves and other milch and draught cattle.",
+        "hi": "अनुच्छेद 48 विशेष रूप से गायों व बछड़ों तथा अन्य दुधारू व जुताई में काम आने वाले पशुओं की नस्लों के संरक्षण, सुधार और वध पर प्रतिबंध का उल्लेख करता है।",
+        "ta": "பிரிவு 48 குறிப்பாக பசுக்கள், கன்றுகள் மற்றும் பிற பால் தரும், உழவு கால்நடைகளின் இனங்களைப் பாதுகாத்து மேம்படுத்துவதையும், அவற்றின் படுகொலையைத் தடுப்பதையும் குறிப்பிடுகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_48a",
+    "number": "48A",
+    "part": "Part IV",
+    "partTitle": "Directive Principles of State Policy",
+    "category": "Directive Principles",
+    "title": "Protection and improvement of environment and safeguarding of forests and wild life",
+    "officialText": {
+      "en": "48A. Protection and improvement of environment and safeguarding of forests and wild life.—The State shall endeavour to protect and improve the environment and to safeguard the forests and wild life of the country.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 48A, added in 1976, directs the State to protect and improve the environment and to safeguard the country's forests and wildlife. It works alongside Article 51A(g), which gives citizens a similar duty.",
+      "hi": "1976 में जोड़ा गया अनुच्छेद 48A राज्य को निर्देश देता है कि वह पर्यावरण की रक्षा व सुधार करे और देश के वनों व वन्यजीवों की सुरक्षा करे। यह अनुच्छेद 51A(छ) के साथ मिलकर काम करता है, जो नागरिकों को भी इसी तरह का कर्तव्य सौंपता है।",
+      "ta": "1976-ல் சேர்க்கப்பட்ட பிரிவு 48A, சுற்றுச்சூழலைப் பாதுகாத்து மேம்படுத்தவும், நாட்டின் காடுகளையும் வனவிலங்குகளையும் பாதுகாக்கவும் அரசுக்கு வழிகாட்டுகிறது. குடிமக்களுக்கும் இதே போன்ற கடமையை வழங்கும் பிரிவு 51A(g)-உடன் இணைந்து இது செயல்படுகிறது."
+    },
+    "example": {
+      "en": "Environmental laws like the Forest (Conservation) Act and the Wildlife Protection Act, as well as the creation of national parks and wildlife sanctuaries, are steps taken by the State to meet the goal set out in Article 48A.",
+      "hi": "वन (संरक्षण) अधिनियम और वन्यजीव संरक्षण अधिनियम जैसे पर्यावरण कानून, तथा राष्ट्रीय उद्यानों व वन्यजीव अभयारण्यों की स्थापना, अनुच्छेद 48A में दिए गए लक्ष्य को पूरा करने के लिए राज्य द्वारा उठाए गए कदम हैं।",
+      "ta": "வன (பாதுகாப்பு) சட்டம் மற்றும் வனவிலங்கு பாதுகாப்புச் சட்டம் போன்ற சுற்றுச்சூழல் சட்டங்களும், தேசிய பூங்காக்கள் மற்றும் வனவிலங்கு சரணாலயங்களை உருவாக்குவதும் பிரிவு 48A-ல் கொடுக்கப்பட்ட இலக்கை நிறைவேற்ற அரசு எடுத்த நடவடிக்கைகள்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 48A directs the State to—",
+        "hi": "अनुच्छेद 48A राज्य को क्या निर्देश देता है?",
+        "ta": "பிரிவு 48A அரசுக்கு எதை வழிகாட்டுகிறது?"
+      },
+      "options": {
+        "en": [
+          "Protect and improve the environment and safeguard forests and wild life",
+          "Build more highways",
+          "Increase industrial production only",
+          "Reduce the number of government schools"
+        ],
+        "hi": [
+          "पर्यावरण की रक्षा व सुधार करना और वनों व वन्यजीवों की सुरक्षा करना",
+          "अधिक राजमार्ग बनाना",
+          "केवल औद्योगिक उत्पादन बढ़ाना",
+          "सरकारी स्कूलों की संख्या घटाना"
+        ],
+        "ta": [
+          "சுற்றுச்சூழலைப் பாதுகாத்து மேம்படுத்துவது மற்றும் காடுகள், வனவிலங்குகளைப் பாதுகாப்பது",
+          "மேலும் நெடுஞ்சாலைகள் அமைப்பது",
+          "தொழில் உற்பத்தியை மட்டும் அதிகரிப்பது",
+          "அரசுப் பள்ளிகளின் எண்ணிக்கையைக் குறைப்பது"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 48A directs the State to endeavour to protect and improve the environment and to safeguard the forests and wild life of the country.",
+        "hi": "अनुच्छेद 48A राज्य को पर्यावरण की रक्षा व सुधार तथा देश के वनों व वन्यजीवों की सुरक्षा का प्रयास करने का निर्देश देता है।",
+        "ta": "பிரிவு 48A, சுற்றுச்சூழலைப் பாதுகாத்து மேம்படுத்தவும், நாட்டின் காடுகள் மற்றும் வனவிலங்குகளைப் பாதுகாக்கவும் முயற்சிக்குமாறு அரசுக்கு வழிகாட்டுகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_49",
+    "number": "49",
+    "part": "Part IV",
+    "partTitle": "Directive Principles of State Policy",
+    "category": "Directive Principles",
+    "title": "Protection of monuments and places and objects of national importance",
+    "officialText": {
+      "en": "49. Protection of monuments and places and objects of national importance.—It shall be the obligation of the State to protect every monument or place or object of artistic or historic interest, declared by or under law made by Parliament to be of national importance, from spoliation, disfigurement, destruction, removal, disposal or export, as the case may be.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 49 makes it the State's obligation to protect monuments, places, or objects of artistic or historic interest that Parliament has declared to be of national importance, keeping them safe from damage, destruction, or being taken out of the country.",
+      "hi": "अनुच्छेद 49 राज्य का यह दायित्व बनाता है कि वह उन स्मारकों, स्थानों या कलात्मक अथवा ऐतिहासिक महत्व की वस्तुओं की रक्षा करे, जिन्हें संसद द्वारा बनाए गए कानून के तहत राष्ट्रीय महत्व का घोषित किया गया है, और उन्हें क्षति, विनाश या देश से बाहर ले जाए जाने से बचाए।",
+      "ta": "பாராளுமன்றம் இயற்றிய சட்டத்தின் கீழ் தேசிய முக்கியத்துவம் வாய்ந்தவை என அறிவிக்கப்பட்ட கலை அல்லது வரலாற்று முக்கியத்துவம் வாய்ந்த நினைவுச்சின்னங்கள், இடங்கள் அல்லது பொருட்களை சேதம், அழிவு அல்லது நாட்டை விட்டு வெளியேற்றப்படுவதில் இருந்து பாதுகாப்பது அரசின் கடமை என்று பிரிவு 49 ஆக்குகிறது."
+    },
+    "example": {
+      "en": "The protection given to monuments like the Taj Mahal, Qutub Minar, and other sites declared of national importance by the Archaeological Survey of India is a direct outcome of the duty created by Article 49.",
+      "hi": "ताजमहल, कुतुब मीनार जैसे स्मारकों तथा भारतीय पुरातत्व सर्वेक्षण द्वारा राष्ट्रीय महत्व के घोषित अन्य स्थलों को दी जाने वाली सुरक्षा, अनुच्छेद 49 द्वारा बनाए गए दायित्व का सीधा परिणाम है।",
+      "ta": "தாஜ்மஹால், குதுப் மினார் போன்ற நினைவுச்சின்னங்களுக்கும், இந்திய தொல்லியல் ஆய்வகம் தேசிய முக்கியத்துவம் வாய்ந்தவையாக அறிவித்த பிற இடங்களுக்கும் வழங்கப்படும் பாதுகாப்பு, பிரிவு 49 உருவாக்கிய கடமையின் நேரடி விளைவு."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 49 is about protecting—",
+        "hi": "अनुच्छेद 49 किसकी सुरक्षा के बारे में है?",
+        "ta": "பிரிவு 49 எதைப் பாதுகாப்பதைப் பற்றியது?"
+      },
+      "options": {
+        "en": [
+          "Monuments and objects of national importance",
+          "Bank accounts",
+          "Political parties",
+          "Private businesses"
+        ],
+        "hi": [
+          "राष्ट्रीय महत्व के स्मारक व वस्तुएं",
+          "बैंक खाते",
+          "राजनीतिक दल",
+          "निजी व्यवसाय"
+        ],
+        "ta": [
+          "தேசிய முக்கியத்துவம் வாய்ந்த நினைவுச்சின்னங்கள் மற்றும் பொருட்கள்",
+          "வங்கிக் கணக்குகள்",
+          "அரசியல் கட்சிகள்",
+          "தனியார் வணிகங்கள்"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 49 makes it the State's obligation to protect monuments, places, and objects of artistic or historic interest declared to be of national importance.",
+        "hi": "अनुच्छेद 49 राज्य का यह दायित्व बनाता है कि वह राष्ट्रीय महत्व के घोषित कलात्मक या ऐतिहासिक स्मारकों, स्थानों व वस्तुओं की रक्षा करे।",
+        "ta": "பிரிவு 49, தேசிய முக்கியத்துவம் வாய்ந்தவையாக அறிவிக்கப்பட்ட கலை அல்லது வரலாற்று முக்கியத்துவம் வாய்ந்த நினைவுச்சின்னங்கள், இடங்கள், பொருட்களைப் பாதுகாப்பதை அரசின் கடமையாக ஆக்குகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_50",
+    "number": "50",
+    "part": "Part IV",
+    "partTitle": "Directive Principles of State Policy",
+    "category": "Directive Principles",
+    "title": "Separation of judiciary from executive",
+    "officialText": {
+      "en": "50. Separation of judiciary from executive.—The State shall take steps to separate the judiciary from the executive in the public services of the State.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 50 directs the State to separate the judiciary from the executive in public services, so that judges can decide cases independently without being controlled by the same officials who run the administration.",
+      "hi": "अनुच्छेद 50 राज्य को निर्देश देता है कि वह लोक सेवाओं में न्यायपालिका को कार्यपालिका से अलग करे, ताकि न्यायाधीश उन्हीं अधिकारियों के नियंत्रण में रहे बिना स्वतंत्र रूप से मामलों का निर्णय कर सकें जो प्रशासन चलाते हैं।",
+      "ta": "நீதிபதிகள் நிர்வாகத்தை நடத்தும் அதிகாரிகளின் கட்டுப்பாட்டில் இல்லாமல் சுதந்திரமாக வழக்குகளை தீர்ப்பளிக்க முடியும் வகையில், பொது சேவைகளில் நீதித்துறையை நிர்வாகத் துறையிலிருந்து பிரிக்க வேண்டும் என்று பிரிவு 50 அரசுக்கு வழிகாட்டுகிறது."
+    },
+    "example": {
+      "en": "The creation of separate judicial magistrates, distinct from executive magistrates who handle administrative work, in India's lower courts is a step taken to carry out the directive in Article 50.",
+      "hi": "भारत की निचली अदालतों में प्रशासनिक काम देखने वाले कार्यपालक मजिस्ट्रेटों से अलग, स्वतंत्र न्यायिक मजिस्ट्रेटों की स्थापना, अनुच्छेद 50 के निर्देश को लागू करने के लिए उठाया गया कदम है।",
+      "ta": "இந்தியாவின் கீழ் நீதிமன்றங்களில், நிர்வாக வேலைகளைப் பார்க்கும் நிர்வாக மாஜிஸ்திரேட்டுகளிடமிருந்து தனியாக, சுதந்திரமான நீதித்துறை மாஜிஸ்திரேட்டுகளை ஏற்படுத்தியது பிரிவு 50-ன் வழிகாட்டுதலை நிறைவேற்ற எடுக்கப்பட்ட நடவடிக்கை."
+    },
+    "quiz": {
+      "question": {
+        "en": "Article 50 directs the State to separate the—",
+        "hi": "अनुच्छेद 50 राज्य को किसे अलग करने का निर्देश देता है?",
+        "ta": "பிரிவு 50, அரசுக்கு எதைப் பிரிக்குமாறு வழிகாட்டுகிறது?"
+      },
+      "options": {
+        "en": [
+          "Judiciary from the executive",
+          "Army from the navy",
+          "Parliament from state legislatures",
+          "Banks from insurance companies"
+        ],
+        "hi": [
+          "न्यायपालिका को कार्यपालिका से",
+          "सेना को नौसेना से",
+          "संसद को राज्य विधानमंडलों से",
+          "बैंकों को बीमा कंपनियों से"
+        ],
+        "ta": [
+          "நிர்வாகத் துறையிலிருந்து நீதித்துறையை",
+          "கடற்படையிலிருந்து தரைப்படையை",
+          "மாநில சட்டமன்றங்களிலிருந்து பாராளுமன்றத்தை",
+          "காப்பீட்டு நிறுவனங்களிலிருந்து வங்கிகளை"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 50 directs the State to take steps to separate the judiciary from the executive in the public services of the State, to help ensure judicial independence.",
+        "hi": "अनुच्छेद 50 राज्य को निर्देश देता है कि वह राज्य की लोक सेवाओं में न्यायपालिका को कार्यपालिका से अलग करने के लिए कदम उठाए, ताकि न्यायिक स्वतंत्रता सुनिश्चित हो सके।",
+        "ta": "நீதித்துறை சுதந்திரத்தை உறுதி செய்ய, மாநிலத்தின் பொது சேவைகளில் நீதித்துறையை நிர்வாகத் துறையிலிருந்து பிரிக்க நடவடிக்கை எடுக்குமாறு பிரிவு 50 அரசுக்கு வழிகாட்டுகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_51",
+    "number": "51",
+    "part": "Part IV",
+    "partTitle": "Directive Principles of State Policy",
+    "category": "Directive Principles",
+    "title": "Promotion of international peace and security",
+    "officialText": {
+      "en": "51. Promotion of international peace and security.—The State shall endeavour to— (a) promote international peace and security; (b) maintain just and honourable relations between nations; (c) foster respect for international law and treaty obligations in the dealings of organised peoples with one another; and (d) encourage settlement of international disputes by arbitration.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "Article 51 directs the State to work towards world peace and security by maintaining honourable relations with other countries, respecting international law and treaties, and preferring arbitration to settle disputes between nations.",
+      "hi": "अनुच्छेद 51 राज्य को निर्देश देता है कि वह अन्य देशों के साथ सम्मानजनक संबंध बनाए रखकर, अंतरराष्ट्रीय कानून व संधियों का सम्मान करके, और देशों के बीच विवादों को सुलझाने के लिए मध्यस्थता को प्राथमिकता देकर विश्व शांति व सुरक्षा की दिशा में काम करे।",
+      "ta": "மற்ற நாடுகளுடன் கண்ணியமான உறவுகளைப் பேணுவதன் மூலமும், சர்வதேசச் சட்டம் மற்றும் ஒப்பந்தங்களை மதிப்பதன் மூலமும், நாடுகளுக்கிடையேயான தகராறுகளை தீர்க்க நடுவர் தீர்ப்பை விரும்புவதன் மூலமும் உலக அமைதி மற்றும் பாதுகாப்பை நோக்கி செயல்பட வேண்டும் என்று பிரிவு 51 அரசுக்கு வழிகாட்டுகிறது."
+    },
+    "example": {
+      "en": "India's active role in the United Nations, its participation in international peacekeeping missions, and its preference for resolving border and trade disputes through dialogue and arbitration reflect the goals of Article 51.",
+      "hi": "संयुक्त राष्ट्र में भारत की सक्रिय भूमिका, अंतरराष्ट्रीय शांति-स्थापना अभियानों में उसकी भागीदारी, और सीमा व व्यापार विवादों को बातचीत व मध्यस्थता से सुलझाने की उसकी प्राथमिकता, अनुच्छेद 51 के लक्ष्यों को दर्शाती है।",
+      "ta": "ஐக்கிய நாடுகள் சபையில் இந்தியாவின் தீவிரப் பங்கும், சர்வதேச அமைதிப் பணிகளில் அதன் பங்கேற்பும், எல்லை மற்றும் வர்த்தகத் தகராறுகளை பேச்சுவார்த்தை மற்றும் நடுவர் தீர்ப்பு மூலம் தீர்க்க விரும்புவதும் பிரிவு 51-ன் இலக்குகளை பிரதிபலிக்கின்றன."
+    },
+    "quiz": {
+      "question": {
+        "en": "Which of the following is a goal listed in Article 51?",
+        "hi": "निम्न में से कौन सा अनुच्छेद 51 में दिया गया लक्ष्य है?",
+        "ta": "பின்வருவனவற்றில் பிரிவு 51-ல் கொடுக்கப்பட்ட இலக்கு எது?"
+      },
+      "options": {
+        "en": [
+          "Encourage settlement of international disputes by arbitration",
+          "Build more army bases",
+          "End all foreign trade",
+          "Reduce the number of embassies"
+        ],
+        "hi": [
+          "मध्यस्थता द्वारा अंतरराष्ट्रीय विवादों के निपटारे को प्रोत्साहित करना",
+          "अधिक सैन्य ठिकाने बनाना",
+          "सारा विदेशी व्यापार समाप्त करना",
+          "दूतावासों की संख्या घटाना"
+        ],
+        "ta": [
+          "நடுவர் தீர்ப்பு மூலம் சர்வதேச தகராறுகளை தீர்க்க ஊக்குவித்தல்",
+          "மேலும் இராணுவ தளங்களை அமைத்தல்",
+          "அனைத்து வெளிநாட்டு வர்த்தகத்தையும் நிறுத்துதல்",
+          "தூதரகங்களின் எண்ணிக்கையைக் குறைத்தல்"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 51 directs the State to promote international peace and security, maintain just relations between nations, respect international law, and encourage arbitration to settle disputes between countries.",
+        "hi": "अनुच्छेद 51 राज्य को अंतरराष्ट्रीय शांति व सुरक्षा को बढ़ावा देने, देशों के बीच न्यायसंगत संबंध बनाए रखने, अंतरराष्ट्रीय कानून का सम्मान करने, और देशों के बीच विवादों को मध्यस्थता से सुलझाने को प्रोत्साहित करने का निर्देश देता है।",
+        "ta": "பிரிவு 51, சர்வதேச அமைதி மற்றும் பாதுகாப்பை மேம்படுத்தவும், நாடுகளுக்கிடையே நீதியான உறவுகளைப் பேணவும், சர்வதேசச் சட்டத்தை மதிக்கவும், நடுவர் தீர்ப்பு மூலம் தகராறுகளைத் தீர்க்கவும் அரசை ஊக்குவிக்கிறது."
+      }
+    }
+  },
+  {
+    "id": "art_51a_a",
+    "number": "51A(a)",
+    "part": "Part IVA",
+    "partTitle": "Fundamental Duties",
+    "category": "Fundamental Duties",
+    "title": "Respect the Constitution and its ideals",
+    "officialText": {
+      "en": "to abide by the Constitution and respect its ideals and institutions, the National Flag and the National Anthem;",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "This duty asks every citizen to follow the Constitution and to genuinely respect the values and institutions it stands for, along with showing respect to national symbols like the National Flag and the National Anthem.",
+      "hi": "यह कर्तव्य हर नागरिक से संविधान का पालन करने और उसके आदर्शों व संस्थाओं का सच्चे मन से सम्मान करने के साथ-साथ राष्ट्रीय ध्वज व राष्ट्रगान जैसे राष्ट्रीय प्रतीकों का सम्मान करने को कहता है।",
+      "ta": "ஒவ்வொரு குடிமகனும் அரசியலமைப்பைப் பின்பற்றவும், அது பிரதிநிதித்துவப்படுத்தும் மதிப்புகளையும் நிறுவனங்களையும் உண்மையாக மதிக்கவும், தேசியக் கொடி மற்றும் தேசிய கீதம் போன்ற தேசிய சின்னங்களை மதிக்கவும் இந்தக் கடமை கேட்கிறது."
+    },
+    "example": {
+      "en": "Standing respectfully when the National Anthem is played at a cinema hall or a public event, and not damaging or misusing the National Flag, are simple everyday ways citizens follow this duty.",
+      "hi": "सिनेमाघर या किसी सार्वजनिक आयोजन में राष्ट्रगान बजने पर सम्मानपूर्वक खड़े होना, और राष्ट्रीय ध्वज को क्षति न पहुंचाना या उसका दुरुपयोग न करना, नागरिकों द्वारा इस कर्तव्य का पालन करने के सरल दैनिक उदाहरण हैं।",
+      "ta": "திரையரங்கில் அல்லது பொது நிகழ்வில் தேசிய கீதம் ஒலிக்கும்போது மரியாதையுடன் நிற்பதும், தேசியக் கொடியை சேதப்படுத்தாமல் அல்லது தவறாகப் பயன்படுத்தாமல் இருப்பதும் இந்தக் கடமையை குடிமக்கள் பின்பற்றும் எளிய அன்றாட வழிகள்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Fundamental Duty 51A(a) asks citizens to respect, among other things—",
+        "hi": "मौलिक कर्तव्य 51A(a) नागरिकों से, अन्य बातों के साथ, किसका सम्मान करने को कहता है?",
+        "ta": "அடிப்படைக் கடமை 51A(a), மற்றவற்றுடன் எதை மதிக்குமாறு குடிமக்களிடம் கேட்கிறது?"
+      },
+      "options": {
+        "en": [
+          "The National Flag and the National Anthem",
+          "Only foreign constitutions",
+          "Only state government rules",
+          "Private company policies"
+        ],
+        "hi": [
+          "राष्ट्रीय ध्वज और राष्ट्रगान",
+          "केवल विदेशी संविधान",
+          "केवल राज्य सरकार के नियम",
+          "निजी कंपनी की नीतियां"
+        ],
+        "ta": [
+          "தேசியக் கொடி மற்றும் தேசிய கீதம்",
+          "வெளிநாட்டு அரசியலமைப்புகள் மட்டும்",
+          "மாநில அரசு விதிகள் மட்டும்",
+          "தனியார் நிறுவனக் கொள்கைகள்"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 51A(a) asks every citizen to abide by the Constitution and respect its ideals and institutions, along with the National Flag and the National Anthem.",
+        "hi": "अनुच्छेद 51A(a) हर नागरिक से संविधान का पालन करने और उसके आदर्शों व संस्थाओं, राष्ट्रीय ध्वज व राष्ट्रगान का सम्मान करने को कहता है।",
+        "ta": "பிரிவு 51A(a), ஒவ்வொரு குடிமகனும் அரசியலமைப்பைப் பின்பற்றி, அதன் இலட்சியங்கள், நிறுவனங்கள், தேசியக் கொடி, தேசிய கீதத்தை மதிக்குமாறு கேட்கிறது."
+      }
+    }
+  },
+  {
+    "id": "art_51a_b",
+    "number": "51A(b)",
+    "part": "Part IVA",
+    "partTitle": "Fundamental Duties",
+    "category": "Fundamental Duties",
+    "title": "Cherish the ideals of the freedom struggle",
+    "officialText": {
+      "en": "to cherish and follow the noble ideals which inspired our national struggle for freedom;",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "This duty calls on citizens to remember and value the noble ideals - like courage, sacrifice, and unity - that inspired India's freedom struggle against colonial rule, and to keep following those ideals in daily life.",
+      "hi": "यह कर्तव्य नागरिकों से कहता है कि वे औपनिवेशिक शासन के विरुद्ध भारत के स्वतंत्रता संग्राम को प्रेरित करने वाले साहस, बलिदान और एकता जैसे महान आदर्शों को याद रखें, उनका सम्मान करें, और अपने दैनिक जीवन में उनका पालन करते रहें।",
+      "ta": "காலனித்துவ ஆட்சிக்கு எதிரான இந்தியாவின் சுதந்திரப் போராட்டத்தைத் தூண்டிய துணிவு, தியாகம், ஒற்றுமை போன்ற உயரிய இலட்சியங்களை நினைவில் வைத்து மதித்து, அன்றாட வாழ்க்கையில் அவற்றைத் தொடர்ந்து பின்பற்றுமாறு இந்தக் கடமை குடிமக்களைக் கேட்கிறது."
+    },
+    "example": {
+      "en": "Learning about freedom fighters such as Mahatma Gandhi, Bhagat Singh, and Rani Lakshmibai in school, and honouring their sacrifice on days like Independence Day, helps citizens cherish these ideals.",
+      "hi": "स्कूल में महात्मा गांधी, भगत सिंह, रानी लक्ष्मीबाई जैसे स्वतंत्रता सेनानियों के बारे में पढ़ना, और स्वतंत्रता दिवस जैसे दिनों पर उनके बलिदान का सम्मान करना, नागरिकों को इन आदर्शों को संजोने में मदद करता है।",
+      "ta": "பள்ளியில் மகாத்மா காந்தி, பகத் சிங், ராணி லட்சுமிபாய் போன்ற சுதந்திரப் போராட்ட வீரர்களைப் பற்றி கற்றுக்கொள்வதும், சுதந்திர தினம் போன்ற நாட்களில் அவர்களின் தியாகத்தை கௌரவிப்பதும் இந்த இலட்சியங்களை குடிமக்கள் போற்ற உதவுகிறது."
+    },
+    "quiz": {
+      "question": {
+        "en": "Fundamental Duty 51A(b) asks citizens to cherish and follow the ideals that inspired—",
+        "hi": "मौलिक कर्तव्य 51A(b) नागरिकों से किन आदर्शों को संजोने व अपनाने के लिए कहता है?",
+        "ta": "அடிப்படைக் கடமை 51A(b), எந்த இலட்சியங்களைப் போற்றி பின்பற்றுமாறு குடிமக்களிடம் கேட்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Our national struggle for freedom",
+          "Foreign trade agreements",
+          "Sports competitions",
+          "Corporate business plans"
+        ],
+        "hi": [
+          "हमारे राष्ट्रीय स्वतंत्रता संग्राम को प्रेरित करने वाले आदर्श",
+          "विदेशी व्यापार समझौते",
+          "खेल प्रतियोगिताएं",
+          "कॉर्पोरेट व्यावसायिक योजनाएं"
+        ],
+        "ta": [
+          "நமது தேசிய சுதந்திரப் போராட்டத்தைத் தூண்டிய இலட்சியங்கள்",
+          "வெளிநாட்டு வர்த்தக ஒப்பந்தங்கள்",
+          "விளையாட்டுப் போட்டிகள்",
+          "நிறுவன வணிகத் திட்டங்கள்"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 51A(b) asks citizens to cherish and follow the noble ideals which inspired India's national struggle for freedom.",
+        "hi": "अनुच्छेद 51A(b) नागरिकों से भारत के राष्ट्रीय स्वतंत्रता संग्राम को प्रेरित करने वाले महान आदर्शों को संजोने और अपनाने के लिए कहता है।",
+        "ta": "பிரிவு 51A(b), இந்தியாவின் தேசிய சுதந்திரப் போராட்டத்தைத் தூண்டிய உயரிய இலட்சியங்களை போற்றி பின்பற்றுமாறு குடிமக்களிடம் கேட்கிறது."
+      }
+    }
+  },
+  {
+    "id": "art_51a_c",
+    "number": "51A(c)",
+    "part": "Part IVA",
+    "partTitle": "Fundamental Duties",
+    "category": "Fundamental Duties",
+    "title": "Uphold the sovereignty, unity and integrity of India",
+    "officialText": {
+      "en": "to uphold and protect the sovereignty, unity and integrity of India;",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "This duty requires every citizen to support and protect India's independence, and its unity and integrity as one nation, and to avoid any act that could divide the country or weaken it from within or outside.",
+      "hi": "यह कर्तव्य हर नागरिक से कहता है कि वह भारत की स्वतंत्रता तथा एक राष्ट्र के रूप में उसकी एकता व अखंडता का समर्थन व संरक्षण करे, और ऐसे किसी भी कार्य से बचे जो देश को विभाजित कर सकता है या उसे भीतर या बाहर से कमजोर कर सकता है।",
+      "ta": "இந்தியாவின் இறையாண்மையையும், ஒரு தேசமாக அதன் ஒற்றுமை மற்றும் ஒருமைப்பாட்டையும் ஆதரித்து பாதுகாக்கவும், நாட்டைப் பிளவுபடுத்தக்கூடிய அல்லது உள்ளிருந்தோ வெளியிலிருந்தோ பலவீனப்படுத்தக்கூடிய எந்த செயலையும் தவிர்க்கவும் இந்தக் கடமை ஒவ்வொரு குடிமகனையும் கேட்கிறது."
+    },
+    "example": {
+      "en": "Refusing to support or spread separatist or secessionist propaganda, and standing against activities that threaten India's unity, are ways this duty is practised.",
+      "hi": "अलगाववादी या देश-विरोधी प्रचार का समर्थन या प्रसार न करना, और भारत की एकता को खतरे में डालने वाली गतिविधियों के विरुद्ध खड़ा होना, इस कर्तव्य का पालन करने के तरीके हैं।",
+      "ta": "பிரிவினைவாத அல்லது தேசத்திற்கு எதிரான பிரச்சாரத்தை ஆதரிக்காமல் அல்லது பரப்பாமல் இருப்பதும், இந்தியாவின் ஒற்றுமைக்கு அச்சுறுத்தலாக இருக்கும் செயல்களுக்கு எதிராக நிற்பதும் இந்தக் கடமையைப் பின்பற்றும் வழிகள்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Fundamental Duty 51A(c) asks citizens to uphold and protect India's—",
+        "hi": "मौलिक कर्तव्य 51A(c) नागरिकों से भारत के किसको बनाए रखने व संरक्षित करने के लिए कहता है?",
+        "ta": "அடிப்படைக் கடமை 51A(c), இந்தியாவின் எதை பாதுகாத்து நிலைநிறுத்துமாறு குடிமக்களிடம் கேட்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Sovereignty, unity and integrity",
+          "Foreign currency reserves",
+          "Stock market indices",
+          "Sports rankings"
+        ],
+        "hi": [
+          "संप्रभुता, एकता और अखंडता",
+          "विदेशी मुद्रा भंडार",
+          "शेयर बाजार सूचकांक",
+          "खेल रैंकिंग"
+        ],
+        "ta": [
+          "இறையாண்மை, ஒற்றுமை மற்றும் ஒருமைப்பாடு",
+          "அந்நிய செலாவணி கையிருப்பு",
+          "பங்குச் சந்தை குறியீடுகள்",
+          "விளையாட்டு தரவரிசைகள்"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 51A(c) makes it a duty of every citizen to uphold and protect the sovereignty, unity and integrity of India.",
+        "hi": "अनुच्छेद 51A(c) हर नागरिक का यह कर्तव्य बनाता है कि वह भारत की संप्रभुता, एकता और अखंडता को बनाए रखे और उसकी रक्षा करे।",
+        "ta": "பிரிவு 51A(c), ஒவ்வொரு குடிமகனும் இந்தியாவின் இறையாண்மை, ஒற்றுமை, ஒருமைப்பாட்டை நிலைநிறுத்தி பாதுகாக்க வேண்டும் என்ற கடமையை ஆக்குகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_51a_d",
+    "number": "51A(d)",
+    "part": "Part IVA",
+    "partTitle": "Fundamental Duties",
+    "category": "Fundamental Duties",
+    "title": "Defend the country and render national service",
+    "officialText": {
+      "en": "to defend the country and render national service when called upon to do so;",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "This duty asks citizens to be ready to defend India and to perform national service whenever the nation calls upon them to do so, such as during a war or a national emergency.",
+      "hi": "यह कर्तव्य नागरिकों से कहता है कि जब भी राष्ट्र उन्हें बुलाए - जैसे युद्ध या राष्ट्रीय आपातकाल के समय - वे भारत की रक्षा के लिए तैयार रहें और राष्ट्रीय सेवा प्रदान करें।",
+      "ta": "போர் அல்லது தேசிய அவசரநிலை போன்ற சூழல்களில், தேசம் அழைக்கும்போது இந்தியாவைப் பாதுகாக்கவும் தேசிய சேவை செய்யவும் தயாராக இருக்குமாறு இந்தக் கடமை குடிமக்களைக் கேட்கிறது."
+    },
+    "example": {
+      "en": "Young citizens volunteering for the National Cadet Corps (NCC) or joining the armed forces, and people helping during national emergencies, reflect this duty in action.",
+      "hi": "युवा नागरिकों का राष्ट्रीय कैडेट कोर (NCC) में स्वेच्छा से शामिल होना या सशस्त्र बलों में भर्ती होना, और राष्ट्रीय आपदाओं के समय लोगों की सहायता करना, इस कर्तव्य को क्रियान्वित करने के उदाहरण हैं।",
+      "ta": "இளம் குடிமக்கள் தேசிய கெடெட் படையில் (NCC) தன்னார்வமாக சேர்வதும், ஆயுதப் படைகளில் இணைவதும், தேசிய அவசரநிலைகளில் மக்களுக்கு உதவுவதும் இந்தக் கடமை செயலில் இருப்பதைக் காட்டுகின்றன."
+    },
+    "quiz": {
+      "question": {
+        "en": "Fundamental Duty 51A(d) asks citizens to defend the country and—",
+        "hi": "मौलिक कर्तव्य 51A(d) नागरिकों से देश की रक्षा करने और क्या करने को कहता है?",
+        "ta": "அடிப்படைக் கடமை 51A(d), நாட்டைப் பாதுகாக்கவும் எதை செய்யவும் குடிமக்களிடம் கேட்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Render national service when called upon",
+          "Avoid paying taxes",
+          "Boycott all elections",
+          "Ignore government instructions"
+        ],
+        "hi": [
+          "बुलाए जाने पर राष्ट्रीय सेवा प्रदान करना",
+          "कर देने से बचना",
+          "सभी चुनावों का बहिष्कार करना",
+          "सरकारी निर्देशों की अनदेखी करना"
+        ],
+        "ta": [
+          "அழைக்கப்படும்போது தேசிய சேவை செய்தல்",
+          "வரி செலுத்தாமல் தவிர்த்தல்",
+          "அனைத்து தேர்தல்களையும் புறக்கணித்தல்",
+          "அரசு அறிவுரைகளை புறக்கணித்தல்"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 51A(d) makes it a duty of every citizen to defend the country and render national service when called upon to do so.",
+        "hi": "अनुच्छेद 51A(d) हर नागरिक का यह कर्तव्य बनाता है कि वह देश की रक्षा करे और बुलाए जाने पर राष्ट्रीय सेवा प्रदान करे।",
+        "ta": "பிரிவு 51A(d), ஒவ்வொரு குடிமகனும் நாட்டைப் பாதுகாத்து, அழைக்கப்படும்போது தேசிய சேவை செய்ய வேண்டும் என்ற கடமையை ஆக்குகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_51a_e",
+    "number": "51A(e)",
+    "part": "Part IVA",
+    "partTitle": "Fundamental Duties",
+    "category": "Fundamental Duties",
+    "title": "Promote harmony and renounce practices against women's dignity",
+    "officialText": {
+      "en": "to promote harmony and the spirit of common brotherhood amongst all the people of India transcending religious, linguistic and regional or sectional diversities; to renounce practices derogatory to the dignity of women;",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "This duty asks citizens to build harmony and a sense of brotherhood among all Indians, rising above differences of religion, language, region, or community, and to give up any practice that disrespects or harms the dignity of women.",
+      "hi": "यह कर्तव्य नागरिकों से कहता है कि वे धर्म, भाषा, क्षेत्र या समुदाय के भेद से ऊपर उठकर सभी भारतीयों के बीच सद्भाव व भाईचारे की भावना बनाएं, और महिलाओं की गरिमा के विरुद्ध किसी भी प्रथा को त्याग दें।",
+      "ta": "மதம், மொழி, பிராந்தியம் அல்லது சமூகம் சார்ந்த வேறுபாடுகளைத் தாண்டி அனைத்து இந்தியர்களிடையேயும் நல்லிணக்கத்தையும் சகோதரத்துவ உணர்வையும் வளர்க்கவும், பெண்களின் கண்ணியத்திற்கு இழுக்கு தரும் எந்த நடைமுறையையும் கைவிடவும் இந்தக் கடமை குடிமக்களைக் கேட்கிறது."
+    },
+    "example": {
+      "en": "Standing up against discrimination based on religion or caste in one's neighbourhood, and speaking out against practices that demean women, are ways citizens fulfil this duty.",
+      "hi": "अपने आस-पड़ोस में धर्म या जाति के आधार पर भेदभाव के खिलाफ खड़े होना, और महिलाओं की गरिमा को ठेस पहुंचाने वाली प्रथाओं के विरुद्ध बोलना, इस कर्तव्य को निभाने के तरीके हैं।",
+      "ta": "தங்கள் பகுதியில் மதம் அல்லது சாதி அடிப்படையிலான பாகுபாட்டிற்கு எதிராக நிற்பதும், பெண்களின் கண்ணியத்தைக் குறைக்கும் நடைமுறைகளுக்கு எதிராகக் குரல் கொடுப்பதும் இந்தக் கடமையை குடிமக்கள் நிறைவேற்றும் வழிகள்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Fundamental Duty 51A(e) asks citizens to promote harmony while transcending differences of—",
+        "hi": "मौलिक कर्तव्य 51A(e) नागरिकों से किन भेदों से ऊपर उठकर सद्भाव बढ़ाने को कहता है?",
+        "ta": "அடிப்படைக் கடமை 51A(e), எந்த வேறுபாடுகளைத் தாண்டி நல்லிணக்கத்தை மேம்படுத்துமாறு குடிமக்களிடம் கேட்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Religion, language, and regional or sectional diversities",
+          "Favourite sports teams",
+          "Film preferences",
+          "Travel destinations"
+        ],
+        "hi": [
+          "धर्म, भाषा और क्षेत्रीय या सांप्रदायिक विविधताएं",
+          "पसंदीदा खेल टीमें",
+          "फिल्म पसंद",
+          "यात्रा स्थल"
+        ],
+        "ta": [
+          "மதம், மொழி மற்றும் பிராந்திய அல்லது பிரிவு வேறுபாடுகள்",
+          "விருப்பமான விளையாட்டு அணிகள்",
+          "திரைப்பட விருப்பங்கள்",
+          "பயணத் தலங்கள்"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 51A(e) asks citizens to promote harmony and common brotherhood among all people of India, rising above religious, linguistic and regional or sectional diversities, and to renounce practices derogatory to the dignity of women.",
+        "hi": "अनुच्छेद 51A(e) नागरिकों से धार्मिक, भाषायी व क्षेत्रीय या सांप्रदायिक विविधताओं से ऊपर उठकर सभी भारतीयों के बीच सद्भाव व भाईचारा बढ़ाने और महिलाओं की गरिमा के विरुद्ध प्रथाओं को त्यागने के लिए कहता है।",
+        "ta": "பிரிவு 51A(e), மதம், மொழி, பிராந்திய அல்லது பிரிவு வேறுபாடுகளைத் தாண்டி அனைத்து இந்தியர்களிடையேயும் நல்லிணக்கம், சகோதரத்துவத்தை மேம்படுத்தவும், பெண்களின் கண்ணியத்திற்கு இழுக்கு தரும் நடைமுறைகளை கைவிடவும் குடிமக்களிடம் கேட்கிறது."
+      }
+    }
+  },
+  {
+    "id": "art_51a_f",
+    "number": "51A(f)",
+    "part": "Part IVA",
+    "partTitle": "Fundamental Duties",
+    "category": "Fundamental Duties",
+    "title": "Preserve the rich heritage of composite culture",
+    "officialText": {
+      "en": "to value and preserve the rich heritage of our composite culture;",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "This duty asks citizens to value and protect India's diverse and composite cultural heritage - its many languages, arts, traditions, and historical sites - built over centuries by people of different backgrounds.",
+      "hi": "यह कर्तव्य नागरिकों से कहता है कि वे भारत की विविधतापूर्ण व समन्वित सांस्कृतिक विरासत - उसकी अनेक भाषाओं, कलाओं, परंपराओं व ऐतिहासिक स्थलों - को महत्व दें और संरक्षित करें, जिसे अलग-अलग पृष्ठभूमि के लोगों ने सदियों में मिलकर बनाया है।",
+      "ta": "வெவ்வேறு பின்னணி கொண்ட மக்களால் நூற்றாண்டுகளாக கட்டமைக்கப்பட்ட இந்தியாவின் பன்முக, கலவை கலாச்சார பாரம்பரியத்தை - அதன் பல மொழிகள், கலைகள், மரபுகள், வரலாற்று தளங்கள் - மதித்து பாதுகாக்குமாறு இந்தக் கடமை குடிமக்களைக் கேட்கிறது."
+    },
+    "example": {
+      "en": "Supporting the restoration of old monuments, learning traditional art forms, and respecting cultural practices different from one's own are ways of preserving this shared heritage.",
+      "hi": "पुराने स्मारकों के जीर्णोद्धार का समर्थन करना, पारंपरिक कला रूपों को सीखना, और अपनी संस्कृति से भिन्न सांस्कृतिक प्रथाओं का सम्मान करना, इस साझी विरासत को संरक्षित करने के तरीके हैं।",
+      "ta": "பழைய நினைவுச்சின்னங்களை புதுப்பிக்க ஆதரவளிப்பதும், பாரம்பரிய கலை வடிவங்களைக் கற்றுக்கொள்வதும், தங்கள் சொந்த பண்பாட்டிலிருந்து வேறுபட்ட கலாச்சார நடைமுறைகளை மதிப்பதும் இந்த பொதுவான பாரம்பரியத்தைப் பாதுகாக்கும் வழிகள்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Fundamental Duty 51A(f) asks citizens to value and preserve—",
+        "hi": "मौलिक कर्तव्य 51A(f) नागरिकों से किसे महत्व देने व संरक्षित करने के लिए कहता है?",
+        "ta": "அடிப்படைக் கடமை 51A(f), எதை மதித்து பாதுகாக்குமாறு குடிமக்களிடம் கேட்கிறது?"
+      },
+      "options": {
+        "en": [
+          "The rich heritage of our composite culture",
+          "Only one regional language",
+          "Foreign cultural practices only",
+          "Modern technology only"
+        ],
+        "hi": [
+          "हमारी समन्वित संस्कृति की समृद्ध विरासत",
+          "केवल एक क्षेत्रीय भाषा",
+          "केवल विदेशी सांस्कृतिक प्रथाएं",
+          "केवल आधुनिक तकनीक"
+        ],
+        "ta": [
+          "நமது கலவை கலாச்சாரத்தின் வளமான பாரம்பரியம்",
+          "ஒரே ஒரு பிராந்திய மொழி மட்டும்",
+          "வெளிநாட்டு கலாச்சார நடைமுறைகள் மட்டும்",
+          "நவீன தொழில்நுட்பம் மட்டும்"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 51A(f) makes it a duty of every citizen to value and preserve the rich heritage of India's composite culture.",
+        "hi": "अनुच्छेद 51A(f) हर नागरिक का यह कर्तव्य बनाता है कि वह भारत की समन्वित संस्कृति की समृद्ध विरासत को महत्व दे और संरक्षित करे।",
+        "ta": "பிரிவு 51A(f), ஒவ்வொரு குடிமகனும் இந்தியாவின் கலவை கலாச்சாரத்தின் வளமான பாரம்பரியத்தை மதித்து பாதுகாக்க வேண்டும் என்ற கடமையை ஆக்குகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_51a_g",
+    "number": "51A(g)",
+    "part": "Part IVA",
+    "partTitle": "Fundamental Duties",
+    "category": "Fundamental Duties",
+    "title": "Protect the environment and have compassion for living creatures",
+    "officialText": {
+      "en": "to protect and improve the natural environment including forests, lakes, rivers and wild life, and to have compassion for living creatures;",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "This duty asks citizens to protect and improve the natural environment - including forests, lakes, rivers, and wildlife - and to treat all living creatures with compassion rather than cruelty.",
+      "hi": "यह कर्तव्य नागरिकों से कहता है कि वे वन, झीलें, नदियां व वन्यजीव सहित प्राकृतिक पर्यावरण की रक्षा व सुधार करें, और सभी जीवों के साथ क्रूरता के बजाय करुणा का व्यवहार करें।",
+      "ta": "காடுகள், ஏரிகள், ஆறுகள் மற்றும் வனவிலங்குகள் உள்ளிட்ட இயற்கைச் சூழலைப் பாதுகாத்து மேம்படுத்தவும், அனைத்து உயிரினங்களிடமும் கொடுமையின்றி கருணையுடன் நடந்துகொள்ளவும் இந்தக் கடமை குடிமக்களைக் கேட்கிறது."
+    },
+    "example": {
+      "en": "Planting trees, not littering rivers and lakes, and reporting cruelty to animals are everyday ways citizens can fulfil this duty.",
+      "hi": "पेड़ लगाना, नदियों व झीलों में कचरा न फेंकना, और पशुओं के प्रति क्रूरता की सूचना देना, नागरिकों द्वारा इस कर्तव्य को निभाने के रोज़मर्रा के तरीके हैं।",
+      "ta": "மரங்கள் நடுவதும், ஆறுகள், ஏரிகளில் குப்பை கொட்டாமல் இருப்பதும், விலங்குகளுக்கு எதிரான கொடுமையைப் புகாரளிப்பதும் இந்தக் கடமையை குடிமக்கள் அன்றாடம் நிறைவேற்றும் வழிகள்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Fundamental Duty 51A(g) asks citizens to protect the environment and—",
+        "hi": "मौलिक कर्तव्य 51A(g) नागरिकों से पर्यावरण की रक्षा करने और क्या करने के लिए कहता है?",
+        "ta": "அடிப்படைக் கடமை 51A(g), சுற்றுச்சூழலைப் பாதுகாக்கவும் எதை செய்யவும் குடிமக்களிடம் கேட்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Have compassion for living creatures",
+          "Build more factories",
+          "Avoid using public parks",
+          "Stop all farming"
+        ],
+        "hi": [
+          "जीव-जंतुओं के प्रति करुणा रखना",
+          "अधिक कारखाने बनाना",
+          "सार्वजनिक पार्कों का उपयोग न करना",
+          "सारी खेती बंद करना"
+        ],
+        "ta": [
+          "உயிரினங்களிடம் கருணை காட்டுதல்",
+          "மேலும் தொழிற்சாலைகள் கட்டுதல்",
+          "பொது பூங்காக்களைப் பயன்படுத்தாமல் இருத்தல்",
+          "அனைத்து விவசாயத்தையும் நிறுத்துதல்"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 51A(g) asks citizens to protect and improve the natural environment, including forests, lakes, rivers and wild life, and to have compassion for living creatures.",
+        "hi": "अनुच्छेद 51A(g) नागरिकों से वन, झीलों, नदियों व वन्यजीवों सहित प्राकृतिक पर्यावरण की रक्षा व सुधार करने और जीवों के प्रति करुणा रखने के लिए कहता है।",
+        "ta": "பிரிவு 51A(g), காடுகள், ஏரிகள், ஆறுகள், வனவிலங்குகள் உள்ளிட்ட இயற்கைச் சூழலைப் பாதுகாத்து மேம்படுத்தவும், உயிரினங்களிடம் கருணை காட்டவும் குடிமக்களிடம் கேட்கிறது."
+      }
+    }
+  },
+  {
+    "id": "art_51a_h",
+    "number": "51A(h)",
+    "part": "Part IVA",
+    "partTitle": "Fundamental Duties",
+    "category": "Fundamental Duties",
+    "title": "Develop scientific temper and spirit of inquiry",
+    "officialText": {
+      "en": "to develop the scientific temper, humanism and the spirit of inquiry and reform;",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "This duty encourages citizens to develop a scientific temper - that is, to think logically, question superstitions, and value humanism and reform - rather than blindly accepting things without evidence.",
+      "hi": "यह कर्तव्य नागरिकों को वैज्ञानिक दृष्टिकोण विकसित करने के लिए प्रोत्साहित करता है - यानी तार्किक रूप से सोचना, अंधविश्वासों पर सवाल उठाना, और बिना प्रमाण के किसी बात को आंख मूंदकर मान लेने के बजाय मानवतावाद व सुधार को महत्व देना।",
+      "ta": "ஆதாரமின்றி ஏதையும் கண்மூடித்தனமாக ஏற்றுக்கொள்வதற்குப் பதிலாக, தர்க்கரீதியாக சிந்திக்கவும், மூடநம்பிக்கைகளை கேள்வி கேட்கவும், மனிதநேயத்தையும் சீர்திருத்தத்தையும் மதிக்கவும் - அதாவது அறிவியல் மனோபாவத்தை வளர்க்கவும் இந்தக் கடமை குடிமக்களை ஊக்குவிக்கிறது."
+    },
+    "example": {
+      "en": "Checking facts before believing or forwarding a message, and relying on verified information instead of superstition when making decisions, show this scientific temper in daily life.",
+      "hi": "किसी संदेश पर विश्वास करने या उसे आगे भेजने से पहले उसकी सच्चाई जांचना, और निर्णय लेते समय अंधविश्वास के बजाय सत्यापित जानकारी पर भरोसा करना, रोज़मर्रा के जीवन में इस वैज्ञानिक दृष्टिकोण को दर्शाता है।",
+      "ta": "ஒரு செய்தியை நம்புவதற்கு அல்லது அனுப்புவதற்கு முன் உண்மையை சரிபார்ப்பதும், முடிவெடுக்கும்போது மூடநம்பிக்கைக்குப் பதிலாக சரிபார்க்கப்பட்ட தகவலை நம்புவதும் அன்றாட வாழ்க்கையில் இந்த அறிவியல் மனோபாவத்தைக் காட்டுகிறது."
+    },
+    "quiz": {
+      "question": {
+        "en": "Fundamental Duty 51A(h) asks citizens to develop the scientific temper, humanism and—",
+        "hi": "मौलिक कर्तव्य 51A(h) नागरिकों से वैज्ञानिक दृष्टिकोण, मानवतावाद और किसका विकास करने के लिए कहता है?",
+        "ta": "அடிப்படைக் கடமை 51A(h), அறிவியல் மனோபாவம், மனிதநேயம் மற்றும் எதை வளர்க்குமாறு குடிமக்களிடம் கேட்கிறது?"
+      },
+      "options": {
+        "en": [
+          "The spirit of inquiry and reform",
+          "Fear of new ideas",
+          "Blind faith in rumours",
+          "Avoidance of education"
+        ],
+        "hi": [
+          "जिज्ञासा व सुधार की भावना",
+          "अफवाहों पर अंधा विश्वास",
+          "नए विचारों का भय",
+          "शिक्षा से परहेज"
+        ],
+        "ta": [
+          "ஆய்வு மற்றும் சீர்திருத்த உணர்வு",
+          "வதந்திகள் மீதான கண்மூடித்தனமான நம்பிக்கை",
+          "புதிய கருத்துகள் மீதான பயம்",
+          "கல்வியைத் தவிர்த்தல்"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 51A(h) asks citizens to develop the scientific temper, humanism and the spirit of inquiry and reform.",
+        "hi": "अनुच्छेद 51A(h) नागरिकों से वैज्ञानिक दृष्टिकोण, मानवतावाद और जिज्ञासा व सुधार की भावना विकसित करने के लिए कहता है।",
+        "ta": "பிரிவு 51A(h), குடிமக்கள் அறிவியல் மனோபாவம், மனிதநேயம் மற்றும் ஆய்வு, சீர்திருத்த உணர்வை வளர்க்க வேண்டும் எனக் கேட்கிறது."
+      }
+    }
+  },
+  {
+    "id": "art_51a_i",
+    "number": "51A(i)",
+    "part": "Part IVA",
+    "partTitle": "Fundamental Duties",
+    "category": "Fundamental Duties",
+    "title": "Safeguard public property and abjure violence",
+    "officialText": {
+      "en": "to safeguard public property and to abjure violence;",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "This duty asks citizens to protect property that belongs to everyone - like buses, parks, and government buildings - from damage, and to stay away from violence while expressing disagreement or protest.",
+      "hi": "यह कर्तव्य नागरिकों से कहता है कि वे बसों, पार्कों व सरकारी इमारतों जैसी सार्वजनिक संपत्ति को क्षति से बचाएं, और विरोध प्रकट करते समय हिंसा से दूर रहें।",
+      "ta": "பேருந்துகள், பூங்காக்கள் மற்றும் அரசு கட்டிடங்கள் போன்ற அனைவருக்கும் சொந்தமான சொத்துக்களை சேதத்திலிருந்து பாதுகாக்கவும், கருத்து வேறுபாட்டை வெளிப்படுத்தும்போது வன்முறையிலிருந்து விலகி இருக்கவும் இந்தக் கடமை குடிமக்களைக் கேட்கிறது."
+    },
+    "example": {
+      "en": "Not damaging public buses or railway property during a protest, and choosing peaceful ways to express disagreement, are ways citizens follow this duty.",
+      "hi": "विरोध प्रदर्शन के दौरान सार्वजनिक बसों या रेलवे संपत्ति को नुकसान न पहुंचाना, और असहमति जताने के लिए शांतिपूर्ण तरीके अपनाना, इस कर्तव्य का पालन करने के तरीके हैं।",
+      "ta": "போராட்டத்தின்போது பொது பேருந்துகள் அல்லது ரயில்வே சொத்துக்களை சேதப்படுத்தாமல் இருப்பதும், கருத்து வேறுபாட்டை வெளிப்படுத்த அமைதியான வழிகளைத் தேர்ந்தெடுப்பதும் இந்தக் கடமையை குடிமக்கள் பின்பற்றும் வழிகள்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Fundamental Duty 51A(i) asks citizens to safeguard public property and—",
+        "hi": "मौलिक कर्तव्य 51A(i) नागरिकों से सार्वजनिक संपत्ति की रक्षा करने और क्या करने के लिए कहता है?",
+        "ta": "அடிப்படைக் கடமை 51A(i), பொது சொத்தைப் பாதுகாக்கவும் எதை செய்யவும் குடிமக்களிடம் கேட்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Abjure violence",
+          "Encourage vandalism",
+          "Ignore government property",
+          "Avoid public transport"
+        ],
+        "hi": [
+          "हिंसा का त्याग करना",
+          "तोड़फोड़ को बढ़ावा देना",
+          "सरकारी संपत्ति की अनदेखी करना",
+          "सार्वजनिक परिवहन से बचना"
+        ],
+        "ta": [
+          "வன்முறையைத் துறத்தல்",
+          "நாசவேலையை ஊக்குவித்தல்",
+          "அரசு சொத்தை புறக்கணித்தல்",
+          "பொது போக்குவரத்தைத் தவிர்த்தல்"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 51A(i) makes it a duty of every citizen to safeguard public property and to abjure (give up) violence.",
+        "hi": "अनुच्छेद 51A(i) हर नागरिक का यह कर्तव्य बनाता है कि वह सार्वजनिक संपत्ति की रक्षा करे और हिंसा का त्याग करे।",
+        "ta": "பிரிவு 51A(i), ஒவ்வொரு குடிமகனும் பொது சொத்தைப் பாதுகாத்து வன்முறையைத் துறக்க வேண்டும் என்ற கடமையை ஆக்குகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_51a_j",
+    "number": "51A(j)",
+    "part": "Part IVA",
+    "partTitle": "Fundamental Duties",
+    "category": "Fundamental Duties",
+    "title": "Strive towards excellence in all spheres",
+    "officialText": {
+      "en": "to strive towards excellence in all spheres of individual and collective activity so that the nation constantly rises to higher levels of endeavour and achievement;",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "This duty asks citizens to keep trying to do their best in whatever they do - whether studies, work, sports, or art - so that the whole nation keeps rising to higher standards of achievement.",
+      "hi": "यह कर्तव्य नागरिकों से कहता है कि वे जो भी करें - चाहे पढ़ाई हो, काम हो, खेल हो या कला - उसमें सर्वश्रेष्ठ करने का प्रयास करते रहें, ताकि पूरा राष्ट्र उपलब्धि के उच्चतर स्तरों की ओर बढ़ता रहे।",
+      "ta": "தேசம் முழுவதும் தொடர்ந்து உயர் சாதனைகளை நோக்கி முன்னேறும் வகையில், படிப்பு, வேலை, விளையாட்டு அல்லது கலை - எதில் ஈடுபட்டாலும் சிறந்து விளங்க தொடர்ந்து முயற்சிக்குமாறு இந்தக் கடமை குடிமக்களைக் கேட்கிறது."
+    },
+    "example": {
+      "en": "A student working hard to improve their skills, or a sportsperson training consistently to perform better, is practising the spirit of striving for excellence described in this duty.",
+      "hi": "अपने कौशल को बेहतर बनाने के लिए कड़ी मेहनत करने वाला छात्र, या बेहतर प्रदर्शन के लिए लगातार अभ्यास करने वाला खिलाड़ी, इस कर्तव्य में वर्णित उत्कृष्टता की भावना का अभ्यास कर रहा है।",
+      "ta": "தனது திறமைகளை மேம்படுத்த கடுமையாக உழைக்கும் மாணவர் அல்லது சிறப்பாக செயல்பட தொடர்ந்து பயிற்சி பெறும் விளையாட்டு வீரர், இந்தக் கடமையில் விவரிக்கப்பட்ட சிறப்புக்கான முயற்சி உணர்வைப் பின்பற்றுகிறார்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Fundamental Duty 51A(j) asks citizens to strive towards excellence so that the nation—",
+        "hi": "मौलिक कर्तव्य 51A(j) नागरिकों से उत्कृष्टता की ओर प्रयास करने के लिए कहता है ताकि राष्ट्र—",
+        "ta": "அடிப்படைக் கடமை 51A(j), தேசம் எதைச் செய்ய சிறப்புக்காக முயற்சிக்குமாறு குடிமக்களிடம் கேட்கிறது?"
+      },
+      "options": {
+        "en": [
+          "Constantly rises to higher levels of endeavour and achievement",
+          "Stops all individual effort",
+          "Relies only on foreign countries",
+          "Avoids competition"
+        ],
+        "hi": [
+          "प्रयास व उपलब्धि के उच्चतर स्तरों की ओर निरंतर बढ़े",
+          "सभी व्यक्तिगत प्रयास रोक दे",
+          "केवल विदेशों पर निर्भर रहे",
+          "प्रतिस्पर्धा से बचे"
+        ],
+        "ta": [
+          "முயற்சி மற்றும் சாதனையில் தொடர்ந்து உயர் மட்டங்களை அடைதல்",
+          "அனைத்து தனிநபர் முயற்சியையும் நிறுத்துதல்",
+          "வெளிநாடுகளை மட்டும் சார்ந்திருத்தல்",
+          "போட்டியைத் தவிர்த்தல்"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 51A(j) asks citizens to strive towards excellence in all spheres of individual and collective activity, so that the nation constantly rises to higher levels of endeavour and achievement.",
+        "hi": "अनुच्छेद 51A(j) नागरिकों से व्यक्तिगत व सामूहिक गतिविधि के सभी क्षेत्रों में उत्कृष्टता की ओर प्रयास करने के लिए कहता है, ताकि राष्ट्र निरंतर प्रयास व उपलब्धि के उच्चतर स्तरों की ओर बढ़े।",
+        "ta": "பிரிவு 51A(j), தனிநபர் மற்றும் கூட்டு செயல்பாட்டின் அனைத்துத் துறைகளிலும் சிறப்புக்காக முயற்சிக்குமாறு குடிமக்களிடம் கேட்கிறது, இதனால் தேசம் தொடர்ந்து முயற்சி, சாதனையின் உயர் மட்டங்களை அடைகிறது."
+      }
+    }
+  },
+  {
+    "id": "art_51a_k",
+    "number": "51A(k)",
+    "part": "Part IVA",
+    "partTitle": "Fundamental Duties",
+    "category": "Fundamental Duties",
+    "title": "Provide education to your child between ages 6 and 14",
+    "officialText": {
+      "en": "who is a parent or guardian to provide opportunities for education to his child or, as the case may be, ward between the age of six and fourteen years.",
+      "hi": null,
+      "ta": null
+    },
+    "textAvailable": {
+      "en": true,
+      "hi": false,
+      "ta": false
+    },
+    "sourceNote": {
+      "en": "Government of India, India Code - The Constitution of India (consolidated text, as amended), Ministry of Law and Justice, Legislative Department. Source: https://indiacode.nic.in/bitstream/123456789/19632/1/the_constitution_of_india.pdf",
+      "hi": null,
+      "ta": null
+    },
+    "explanation": {
+      "en": "This duty, added in 2002, asks every parent or guardian to make sure their child or ward between the ages of six and fourteen gets the opportunity to go to school and receive an education.",
+      "hi": "2002 में जोड़ा गया यह कर्तव्य हर माता-पिता या अभिभावक से कहता है कि वे सुनिश्चित करें कि उनका छह से चौदह वर्ष की आयु के बीच का बच्चा या वार्ड स्कूल जाने व शिक्षा पाने का अवसर प्राप्त करे।",
+      "ta": "2002-ல் சேர்க்கப்பட்ட இந்தக் கடமை, ஆறு முதல் பதினான்கு வயது வரையிலான தங்கள் குழந்தை அல்லது பொறுப்பிலுள்ள சிறுவர் பள்ளிக்குச் சென்று கல்வி பெறும் வாய்ப்பைப் பெற வேண்டும் என்பதை உறுதிசெய்யுமாறு ஒவ்வொரு பெற்றோர் அல்லது பாதுகாவலரையும் கேட்கிறது."
+    },
+    "example": {
+      "en": "A parent enrolling their seven-year-old child in school and making sure they attend regularly is directly fulfilling this duty added by the 86th Amendment.",
+      "hi": "माता-पिता द्वारा अपने सात वर्षीय बच्चे को स्कूल में दाखिला दिलाना और उसकी नियमित उपस्थिति सुनिश्चित करना, 86वें संशोधन द्वारा जोड़े गए इस कर्तव्य को सीधे तौर पर पूरा करना है।",
+      "ta": "பெற்றோர் தங்கள் ஏழு வயது குழந்தையை பள்ளியில் சேர்த்து, தொடர்ந்து பள்ளிக்குச் செல்வதை உறுதி செய்வது, 86வது திருத்தத்தால் சேர்க்கப்பட்ட இந்தக் கடமையை நேரடியாக நிறைவேற்றுவதாகும்."
+    },
+    "quiz": {
+      "question": {
+        "en": "Fundamental Duty 51A(k), added by the 86th Amendment (2002), is about—",
+        "hi": "86वें संशोधन (2002) द्वारा जोड़ा गया मौलिक कर्तव्य 51A(k) किस बारे में है?",
+        "ta": "86வது திருத்தத்தால் (2002) சேர்க்கப்பட்ட அடிப்படைக் கடமை 51A(k) எதைப் பற்றியது?"
+      },
+      "options": {
+        "en": [
+          "A parent's duty to provide education to a child aged 6 to 14",
+          "A duty to pay income tax",
+          "A duty to vote in every election",
+          "A duty to join the army"
+        ],
+        "hi": [
+          "माता-पिता का 6 से 14 वर्ष के बच्चे को शिक्षा दिलाने का कर्तव्य",
+          "आयकर देने का कर्तव्य",
+          "हर चुनाव में वोट देने का कर्तव्य",
+          "सेना में शामिल होने का कर्तव्य"
+        ],
+        "ta": [
+          "6 முதல் 14 வயது வரையிலான குழந்தைக்கு கல்வி அளிக்கும் பெற்றோரின் கடமை",
+          "வருமான வரி செலுத்தும் கடமை",
+          "ஒவ்வொரு தேர்தலிலும் வாக்களிக்கும் கடமை",
+          "இராணுவத்தில் சேரும் கடமை"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Article 51A(k) makes it the duty of a parent or guardian to provide opportunities for education to their child or ward between the ages of six and fourteen years.",
+        "hi": "अनुच्छेद 51A(k) माता-पिता या अभिभावक का यह कर्तव्य बनाता है कि वे अपने छह से चौदह वर्ष की आयु के बच्चे या वार्ड को शिक्षा का अवसर प्रदान करें।",
+        "ta": "பிரிவு 51A(k), பெற்றோர் அல்லது பாதுகாவலர் தங்கள் ஆறு முதல் பதினான்கு வயது வரையிலான குழந்தை அல்லது பொறுப்பிலுள்ள சிறுவருக்கு கல்விக்கான வாய்ப்பை வழங்க வேண்டும் என்ற கடமையை ஆக்குகிறது."
+      }
+    }
+  }
+]
