@@ -21,6 +21,8 @@ import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Text
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -45,7 +47,8 @@ fun ShareSheet(
     onDismiss: () -> Unit
 ) {
     val context = LocalContext.current
-    val lang = viewModel.prefsState.value.language
+    val prefsState by viewModel.prefsState.collectAsState()
+    val lang = prefsState.language
     val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
 
     fun afterShare() {
