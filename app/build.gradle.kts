@@ -93,6 +93,9 @@ android {
 
     lint {
         abortOnError = true
+        // Print every issue in the CI log, not just the first failure.
+        textReport = true
+        textOutput = file("stdout")
         checkReleaseBuilds = false
         disable += setOf("MissingTranslation", "ExtraTranslation")
     }
@@ -113,6 +116,8 @@ dependencies {
     implementation(libs.androidx.work.runtime.ktx)
     implementation(libs.kotlinx.serialization.json)
     implementation(libs.play.services.ads)
+    // play-services-ads pulls in Fragment 1.0; Activity Result APIs need 1.3+.
+    implementation(libs.androidx.fragment.ktx)
 
     debugImplementation(libs.androidx.ui.tooling)
     debugImplementation(libs.androidx.ui.test.manifest)
