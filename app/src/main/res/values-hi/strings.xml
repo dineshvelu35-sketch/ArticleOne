@@ -114,7 +114,6 @@
     <string name="share_as_card_desc">किसी भी ऐप के लिए अनुच्छेद की तस्वीर</string>
     <string name="share_as_text">टेक्स्ट के रूप में शेयर करें</string>
     <string name="share_as_text_desc">सादे शब्द, जिन्हें आप कॉपी या फ़ॉरवर्ड कर सकें</string>
-    <string name="share_reward_earned">शेयर करने के लिए धन्यवाद! 30 दिन बिना विज्ञापन के आनंद लें।</string>
     <string name="refer_a_friend_message">ArticleOne से मैं हर दिन भारतीय संविधान का एक अनुच्छेद सीखता/सीखती हूँ। यह मुफ़्त और आसान है, हिंदी, अंग्रेज़ी और तमिल में। आप भी आज़माएं: %1$s</string>
     <string name="settings_refer_a_friend">दोस्त को रेफर करें</string>
     <string name="settings_refer_a_friend_desc">दोस्तों और परिवार को साथ सीखने के लिए बुलाएं</string>
@@ -135,5 +134,4 @@
     <string name="quiz_practice_title">अभ्यास प्रश्नोत्तरी</string>
     <string name="quiz_practice_note">यह केवल अभ्यास है। आज की दैनिक प्रश्नोत्तरी होम स्क्रीन पर है।</string>
     <string name="quiz_already_done_practice">आप आज की प्रश्नोत्तरी कर चुके हैं। अभ्यास के लिए फिर से कर सकते हैं, आपका स्कोर नहीं बदलेगा।</string>
-    <string name="ad_label">विज्ञापन</string>
 </resources>

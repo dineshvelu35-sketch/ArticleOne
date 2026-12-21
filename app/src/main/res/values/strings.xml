@@ -114,7 +114,6 @@
     <string name="share_as_card_desc">A picture of the article for any app</string>
     <string name="share_as_text">Share as text</string>
     <string name="share_as_text_desc">Plain words you can copy or forward</string>
-    <string name="share_reward_earned">Thank you for sharing! Enjoy 30 days without ads.</string>
     <string name="refer_a_friend_message">I learn one article of the Indian Constitution every day with ArticleOne. It\'s free and simple, in English, Hindi and Tamil. Try it: %1$s</string>
     <string name="settings_refer_a_friend">Refer a Friend</string>
     <string name="settings_refer_a_friend_desc">Invite friends and family to learn with you</string>
@@ -135,5 +134,4 @@
     <string name="quiz_practice_title">Practice Quiz</string>
     <string name="quiz_practice_note">Practice only. Today\'s Daily Quiz is on the Home screen.</string>
     <string name="quiz_already_done_practice">You\'ve already done today\'s quiz. You can try it again for practice; your score won\'t change.</string>
-    <string name="ad_label">Ad</string>
 </resources>

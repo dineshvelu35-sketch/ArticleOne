@@ -114,7 +114,6 @@
     <string name="share_as_card_desc">எந்தச் செயலிக்கும் பிரிவின் படம்</string>
     <string name="share_as_text">உரையாகப் பகிருங்கள்</string>
     <string name="share_as_text_desc">நகலெடுக்க அல்லது அனுப்ப எளிய சொற்கள்</string>
-    <string name="share_reward_earned">பகிர்ந்ததற்கு நன்றி! 30 நாட்கள் விளம்பரம் இல்லாமல் பயன்படுத்துங்கள்.</string>
     <string name="refer_a_friend_message">நான் ArticleOne உடன் தினமும் இந்திய அரசியலமைப்பின் ஒரு பிரிவைக் கற்றுக்கொள்கிறேன். இது இலவசம், எளிமையானது, தமிழ், ஆங்கிலம், இந்தியில் கிடைக்கும். நீங்களும் முயற்சிக்கவும்: %1$s</string>
     <string name="settings_refer_a_friend">நண்பரைப் பரிந்துரைக்கவும்</string>
     <string name="settings_refer_a_friend_desc">நண்பர்களையும் குடும்பத்தினரையும் உங்களுடன் கற்க அழையுங்கள்</string>
@@ -135,5 +134,4 @@
     <string name="quiz_practice_title">பயிற்சி வினாடி வினா</string>
     <string name="quiz_practice_note">இது பயிற்சி மட்டுமே. இன்றைய தினசரி வினாடி வினா முகப்புத் திரையில் உள்ளது.</string>
     <string name="quiz_already_done_practice">இன்றைய வினாடி வினாவை ஏற்கனவே முடித்துவிட்டீர்கள். பயிற்சிக்காக மீண்டும் செய்யலாம், உங்கள் மதிப்பெண் மாறாது.</string>
-    <string name="ad_label">விளம்பரம்</string>
 </resources>

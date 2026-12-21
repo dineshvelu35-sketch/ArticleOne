@@ -4,7 +4,6 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
 import androidx.lifecycle.viewmodel.CreationExtras
-import com.articleone.app.BuildConfig
 import com.articleone.app.data.ContentRepository
 import com.articleone.app.data.DailyArticleScheduler
 import com.articleone.app.data.UserPrefsRepository
@@ -122,20 +121,9 @@ class MainViewModel(
 
     fun markLearned(articleId: String) = userPrefsRepository.markLearned(articleId, todayEpochDay())
 
-    /** Returns true when this share just earned the ad-free reward. */
-    fun recordShare(): Boolean = userPrefsRepository.recordShare(todayEpochDay())
-
-    /**
-     * One ad card on Home, only when ads are switched on for this build, not
-     * in the first two days after install, and not while the share reward
-     * (ad-free days) is running.
-     */
-    fun shouldShowAds(): Boolean {
-        if (!BuildConfig.ADS_ENABLED) return false
-        val state = prefsState.value
-        val today = todayEpochDay()
-        val daysSinceInstall = today - state.firstLaunchEpochDay
-        return daysSinceInstall >= 2 && today > state.adFreeUntilEpochDay
+    /** Counts a share (kept on the device; for a future share reward). */
+    fun recordShare() {
+        userPrefsRepository.recordShare(todayEpochDay())
     }
 
     fun setLanguage(language: AppLanguage) = userPrefsRepository.setLanguage(language)

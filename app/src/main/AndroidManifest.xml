@@ -2,10 +2,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
-    <!-- Internet is used only by the AdMob card on Home. All content,
-         progress and settings stay offline and on the device. -->
-    <uses-permission android:name="android.permission.INTERNET" />
-    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Offline-only app: deliberately no INTERNET permission. -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
 
@@ -20,11 +17,6 @@
         android:theme="@style/Theme.ArticleOne"
         android:supportsRtl="true"
         tools:targetApi="34">
-
-        <!-- AdMob app id comes from gradle.properties (admobAppId). -->
-        <meta-data
-            android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="${admobAppId}" />
 
         <!-- singleTop: tapping the reminder or the widget while the app is
              open delivers the article to onNewIntent instead of being lost. -->

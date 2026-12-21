@@ -40,7 +40,6 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.articleone.app.R
-import com.articleone.app.ads.NativeAdCard
 import com.articleone.app.ui.MainViewModel
 import com.articleone.app.ui.components.Badge
 import com.articleone.app.ui.components.ShareSheet
@@ -275,11 +274,6 @@ fun HomeScreen(
                         }
                     }
                 }
-            }
-
-            // One ad, last on the page, after everything the user came for.
-            if (remember(today, prefsState.adFreeUntilEpochDay) { viewModel.shouldShowAds() }) {
-                NativeAdCard(modifier = Modifier.fillMaxWidth())
             }
         }
     }

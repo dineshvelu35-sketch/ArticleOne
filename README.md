@@ -27,11 +27,9 @@ article per calendar day. Everyone sees the same article on the same date
   app's language; tapping it opens the article even if the app is open.
 - Light / Dark / System themes, five reading text sizes (Small to Largest),
   and full in-app language switching.
-- One AdMob native ad card at the bottom of Home: never in the first two days
-  after install, and 10 shares earn 30 ad-free days. Ads are the only thing
-  that uses the internet; content, progress and settings stay on the device.
-  AdMob ids live in `gradle.properties`; while they are Google's test ids,
-  release builds switch ads off.
+- Zero network use: no backend, no login, no ads, no analytics, no
+  `INTERNET` permission in the manifest. Everything (content, progress,
+  settings) is bundled or stored on-device.
 
 ## Content & sourcing
 
@@ -77,7 +75,6 @@ app/src/main/kotlin/com/articleone/app/
   ui/              one screen package per feature (home, library, bookmarks, settings, articledetail, quiz, onboarding)
   share/           share card renderer, share/refer intents, app links
   widget/          home-screen widget (RemoteViews) and pin request
-  ads/             AdMob native card
   util/            locale switching, permission state helpers
 app/src/main/assets/content/   bundled articles.json + meta.json (content never needs the network)
 docs/titles_i18n.json          Hindi and Tamil article titles, merged in by docs/merge_content.py
