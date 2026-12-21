@@ -1,12 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Themed (monochrome) launcher icon, Android 13+.
+     Generated from the ArticleOne logo (open book, three lines, "1"); see docs/logo/. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M54,33 L27,39 L27,75 L54,81 Z M54,33 L81,39 L81,75 L54,81 Z
-                           M52.6,31 L55.4,31 L55.4,82 L52.6,82 Z
-                           M51,15 L57,15 L57,37 L54,32 L51,37 Z" />
+    <group
+        android:translateX="16.400"
+        android:translateY="25.800"
+        android:scaleX="0.4"
+        android:scaleY="0.4">
+        <path
+            android:pathData="M94,33 C82,24 60,19 32,21 Q29,21.3 29,24 L29,106 Q29,109 32,108.5 C58,100.5 80,106 94,119 C108,106 130,100.5 156,108.5 Q159,109 159,106 L159,24 Q159,21.3 156,21 C128,19 106,24 94,33 Z M94,33 L94,119"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="4.6"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M49,44.5 L75.5,44.5 M49,60 L75.5,60 M49,75.5 L75.5,75.5"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="4"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M111.5,50 L126,38 L126,87.5 M112,87.5 L142,87.5"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="7"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
 </vector>

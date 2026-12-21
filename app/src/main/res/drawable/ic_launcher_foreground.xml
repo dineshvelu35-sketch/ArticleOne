@@ -1,44 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher icon foreground: navy book, orange lines, inside the 66dp safe zone.
+     Generated from the ArticleOne logo (open book, three lines, "1"); see docs/logo/. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-
-    <!-- Open book: left leaf -->
-    <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M54,33 L27,39 L27,75 L54,81 Z" />
-
-    <!-- Open book: right leaf -->
-    <path
-        android:fillColor="#F4F4F4"
-        android:pathData="M54,33 L81,39 L81,75 L54,81 Z" />
-
-    <!-- Spine -->
-    <path
-        android:fillColor="#0B2545"
-        android:pathData="M52.6,31 L55.4,31 L55.4,82 L52.6,82 Z" />
-
-    <!-- Page lines, left -->
-    <path
-        android:fillColor="#0B2545"
-        android:fillAlpha="0.55"
-        android:pathData="M33,50 L48,47.5 L48,50 L33,52.5 Z
-                           M33,58 L48,56 L48,58.3 L33,60.3 Z
-                           M33,66 L48,64.3 L48,66.6 L33,68.3 Z" />
-
-    <!-- Page lines, right -->
-    <path
-        android:fillColor="#0B2545"
-        android:fillAlpha="0.4"
-        android:pathData="M60,47.5 L75,50 L75,52.5 L60,50 Z
-                           M60,56 L75,58 L75,60.3 L60,58.3 Z
-                           M60,64.3 L75,66 L75,68.3 L60,66.6 Z" />
-
-    <!-- Bookmark ribbon -->
-    <path
-        android:fillColor="#FF9933"
-        android:pathData="M51,15 L57,15 L57,37 L54,32 L51,37 Z" />
-
+    <group
+        android:translateX="16.400"
+        android:translateY="25.800"
+        android:scaleX="0.4"
+        android:scaleY="0.4">
+        <path
+            android:pathData="M94,33 C82,24 60,19 32,21 Q29,21.3 29,24 L29,106 Q29,109 32,108.5 C58,100.5 80,106 94,119 C108,106 130,100.5 156,108.5 Q159,109 159,106 L159,24 Q159,21.3 156,21 C128,19 106,24 94,33 Z M94,33 L94,119"
+            android:strokeColor="#1A2A48"
+            android:strokeWidth="4.6"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M49,44.5 L75.5,44.5 M49,60 L75.5,60 M49,75.5 L75.5,75.5"
+            android:strokeColor="#DC9547"
+            android:strokeWidth="4"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M111.5,50 L126,38 L126,87.5 M112,87.5 L142,87.5"
+            android:strokeColor="#1A2A48"
+            android:strokeWidth="7"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
 </vector>
