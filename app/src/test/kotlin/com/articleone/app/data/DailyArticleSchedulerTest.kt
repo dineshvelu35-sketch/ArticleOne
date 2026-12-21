@@ -118,4 +118,29 @@ class DailyArticleSchedulerTest {
         )
         assertEquals(0, displayed)
     }
+
+    @Test
+    fun `everyone gets the same article on the same date`() {
+        val anchor = DailyArticleScheduler.ANCHOR_EPOCH_DAY
+        val first = DailyArticleScheduler.slotForDate(todayEpochDay = anchor, totalArticles = 119)
+        assertEquals(0, first.articleIndex)
+        val tenDaysOn = DailyArticleScheduler.slotForDate(todayEpochDay = anchor + 10, totalArticles = 119)
+        assertEquals(10, tenDaysOn.articleIndex)
+    }
+
+    @Test
+    fun `the article changes when the date changes`() {
+        val anchor = DailyArticleScheduler.ANCHOR_EPOCH_DAY
+        val today = DailyArticleScheduler.slotForDate(anchor + 40, 119)
+        val tomorrow = DailyArticleScheduler.slotForDate(anchor + 41, 119)
+        assertEquals(today.articleIndex + 1, tomorrow.articleIndex)
+    }
+
+    @Test
+    fun `after the last article the cycle starts again`() {
+        val anchor = DailyArticleScheduler.ANCHOR_EPOCH_DAY
+        val slot = DailyArticleScheduler.slotForDate(anchor + 119, 119)
+        assertEquals(0, slot.articleIndex)
+        assertTrue(slot.isReview)
+    }
 }

@@ -7,7 +7,9 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ArrowBack
 import androidx.compose.material3.Button
@@ -21,6 +23,7 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
@@ -40,13 +43,18 @@ fun QuizScreen(
     viewModel: MainViewModel,
     onBack: () -> Unit
 ) {
-    val article = viewModel.articleById(articleId) ?: run {
-        onBack()
+    val article = viewModel.articleById(articleId)
+    if (article == null) {
+        LaunchedEffect(articleId) { onBack() }
         return
     }
     val prefsState by viewModel.prefsState.collectAsState()
+    val today by viewModel.today.collectAsState()
     val lang = prefsState.language
     val quiz = article.quiz
+    // Only today's article is the Daily Quiz; any other article's quiz is practice.
+    val isDaily = remember(today, articleId) { viewModel.isTodaysArticle(articleId) }
+    val dailyAlreadyDone = isDaily && prefsState.lastQuizEpochDay == today
 
     var selectedOption by remember { mutableIntStateOf(-1) }
     var submitted by remember { mutableStateOf(false) }
@@ -54,7 +62,7 @@ fun QuizScreen(
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text(stringResource(R.string.quiz_title)) },
+                title = { Text(stringResource(if (isDaily) R.string.quiz_title else R.string.quiz_practice_title)) },
                 navigationIcon = {
                     IconButton(onClick = onBack) {
                         Icon(Icons.Filled.ArrowBack, contentDescription = stringResource(R.string.common_back))
@@ -67,14 +75,28 @@ fun QuizScreen(
             modifier = Modifier
                 .fillMaxSize()
                 .padding(padding)
+                .verticalScroll(rememberScrollState())
                 .padding(20.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
             Text(
-                "Art. ${article.number} · ${article.title}",
+                "${article.label(lang)}: ${article.localizedTitle(lang)}",
                 style = MaterialTheme.typography.labelLarge,
                 color = MaterialTheme.colorScheme.secondary
             )
+            if (dailyAlreadyDone && !submitted) {
+                Text(
+                    stringResource(R.string.quiz_already_done_practice),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            } else if (!isDaily && !submitted) {
+                Text(
+                    stringResource(R.string.quiz_practice_note),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
             Text(quiz.question.resolve(lang), style = MaterialTheme.typography.titleLarge)
 
             quiz.options.resolve(lang).forEachIndexed { index, optionText ->
@@ -106,7 +128,9 @@ fun QuizScreen(
                 Button(
                     onClick = {
                         submitted = true
-                        viewModel.recordQuizResult(selectedOption == quiz.correctIndex)
+                        if (!dailyAlreadyDone) {
+                            viewModel.recordQuizResult(articleId, selectedOption == quiz.correctIndex)
+                        }
                     },
                     enabled = selectedOption >= 0,
                     modifier = Modifier.fillMaxWidth()

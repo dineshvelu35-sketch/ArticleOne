@@ -8,4 +8,10 @@
     <color name="saffron_700">#E07B00</color>
     <color name="surface_light">#FFFFFF</color>
     <color name="surface_dark">#0E1420</color>
+    <!-- Widget and share card: paper page with navy ink -->
+    <color name="paper">#FBF7EF</color>
+    <color name="paper_edge">#E8DFCF</color>
+    <color name="ink_muted">#4F5866</color>
+    <color name="saffron_ink">#B45F00</color>
+    <color name="white_text">#FFFFFF</color>
 </resources>

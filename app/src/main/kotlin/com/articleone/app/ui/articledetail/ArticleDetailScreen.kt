@@ -2,7 +2,6 @@
 
 package com.articleone.app.ui.articledetail
 
-import android.content.Intent
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -32,17 +31,20 @@ import androidx.compose.material3.TabRow
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.articleone.app.R
+import com.articleone.app.data.model.Labels
 import com.articleone.app.ui.MainViewModel
+import com.articleone.app.ui.components.ShareSheet
 
 @Composable
 fun ArticleDetailScreen(
@@ -51,15 +53,17 @@ fun ArticleDetailScreen(
     onBack: () -> Unit,
     onTakeQuiz: () -> Unit
 ) {
-    val article = viewModel.articleById(articleId) ?: run {
-        onBack()
+    val article = viewModel.articleById(articleId)
+    if (article == null) {
+        // Unknown id (e.g. an old notification): leave once, not on every recomposition.
+        LaunchedEffect(articleId) { onBack() }
         return
     }
     val prefsState by viewModel.prefsState.collectAsState()
     val lang = prefsState.language
-    val context = LocalContext.current
 
     var selectedTab by remember { mutableIntStateOf(0) }
+    var showShareSheet by remember { mutableStateOf(false) }
     val isBookmarked = prefsState.bookmarks.contains(article.id)
     val isLearned = prefsState.learnedIds.contains(article.id)
 
@@ -72,7 +76,7 @@ fun ArticleDetailScreen(
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("${stringResource(R.string.common_part_label)} · Art. ${article.number}") },
+                title = { Text(article.label(lang)) },
                 navigationIcon = {
                     IconButton(onClick = onBack) {
                         Icon(Icons.Filled.ArrowBack, contentDescription = stringResource(R.string.common_back))
@@ -85,19 +89,7 @@ fun ArticleDetailScreen(
                             contentDescription = stringResource(R.string.action_bookmark_add)
                         )
                     }
-                    IconButton(onClick = {
-                        val shareText = context.getString(
-                            R.string.share_template,
-                            article.number,
-                            article.title,
-                            article.explanation.resolve(lang)
-                        )
-                        val sendIntent = Intent(Intent.ACTION_SEND).apply {
-                            type = "text/plain"
-                            putExtra(Intent.EXTRA_TEXT, shareText)
-                        }
-                        context.startActivity(Intent.createChooser(sendIntent, null))
-                    }) {
+                    IconButton(onClick = { showShareSheet = true }) {
                         Icon(Icons.Filled.Share, contentDescription = stringResource(R.string.action_share))
                     }
                 }
@@ -106,9 +98,14 @@ fun ArticleDetailScreen(
     ) { padding ->
         Column(modifier = Modifier.fillMaxSize().padding(padding)) {
             Column(modifier = Modifier.padding(20.dp, 16.dp, 20.dp, 8.dp)) {
-                Text(article.title, style = MaterialTheme.typography.headlineSmall)
-                Text(
-                    "${article.partTitle.ifBlank { article.part }} · ${article.category}",
+                Text(article.localizedTitle(lang), style = MaterialTheme.typography.headlineSmall)
+                val partLine = listOfNotNull(
+                    Labels.part(article.part, lang).takeIf { article.part != "Preamble" },
+                    article.partTitle.takeIf { it.isNotBlank() }?.let { Labels.partTitle(it, lang) },
+                    Labels.category(article.category, lang).takeIf { article.category != article.partTitle && article.category != "Preamble" }
+                ).joinToString(", ")
+                if (partLine.isNotBlank()) Text(
+                    partLine,
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
@@ -193,5 +190,9 @@ fun ArticleDetailScreen(
                 }
             }
         }
+    }
+
+    if (showShareSheet) {
+        ShareSheet(article = article, viewModel = viewModel, onDismiss = { showShareSheet = false })
     }
 }

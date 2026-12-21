@@ -3,8 +3,10 @@ package com.articleone.app.data
 /**
  * Pure, Android-free scheduling logic so it's cheap to unit test.
  *
- * One new article unlocks per local calendar day, counted from the day of
- * first launch (day 0). Once every bundled article has been shown once, the
+ * One new article unlocks per local calendar day. The app counts days from a
+ * fixed date ([ANCHOR_EPOCH_DAY]), not from each user's first launch, so
+ * everyone sees the same "today's article" on the same date and friends can
+ * talk about it or share it. Once every bundled article has been shown once, the
  * schedule cycles back to the start in "review" mode rather than stopping,
  * so the streak mechanic keeps working. Missed days are not "caught up" —
  * the user simply sees whatever slot today's calendar day maps to.
@@ -12,6 +14,13 @@ package com.articleone.app.data
 object DailyArticleScheduler {
 
     data class DailySlot(val articleIndex: Int, val isReview: Boolean, val dayNumber: Int)
+
+    /** 21 Dec 2026: the Preamble is article 0 on this date for every user. */
+    val ANCHOR_EPOCH_DAY: Long = java.time.LocalDate.of(2026, 12, 21).toEpochDay()
+
+    /** Today's slot for everyone, counted from [ANCHOR_EPOCH_DAY]. */
+    fun slotForDate(todayEpochDay: Long, totalArticles: Int): DailySlot =
+        slotFor(firstLaunchEpochDay = ANCHOR_EPOCH_DAY, todayEpochDay = todayEpochDay, totalArticles = totalArticles)
 
     fun slotFor(firstLaunchEpochDay: Long, todayEpochDay: Long, totalArticles: Int): DailySlot {
         require(totalArticles > 0) { "totalArticles must be > 0" }

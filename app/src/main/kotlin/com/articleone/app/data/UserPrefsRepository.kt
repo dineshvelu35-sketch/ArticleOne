@@ -39,7 +39,9 @@ class UserPrefsRepository(context: Context) {
         val reminderEnabled: Boolean,
         val reminderHour: Int,
         val reminderMinute: Int,
-        val notificationPermissionAsked: Boolean
+        val notificationPermissionAsked: Boolean,
+        val shareCount: Int,
+        val adFreeUntilEpochDay: Long
     )
 
     private val _state = MutableStateFlow(loadState())
@@ -62,7 +64,9 @@ class UserPrefsRepository(context: Context) {
         reminderEnabled = prefs.getBoolean(KEY_REMINDER_ENABLED, false),
         reminderHour = prefs.getInt(KEY_REMINDER_HOUR, 19),
         reminderMinute = prefs.getInt(KEY_REMINDER_MINUTE, 0),
-        notificationPermissionAsked = prefs.getBoolean(KEY_NOTIF_PERMISSION_ASKED, false)
+        notificationPermissionAsked = prefs.getBoolean(KEY_NOTIF_PERMISSION_ASKED, false),
+        shareCount = prefs.getInt(KEY_SHARE_COUNT, 0),
+        adFreeUntilEpochDay = prefs.getLong(KEY_AD_FREE_UNTIL, -1L)
     )
 
     /** Writes the first-launch day exactly once; safe to call repeatedly. */
@@ -165,7 +169,33 @@ class UserPrefsRepository(context: Context) {
         _state.value = _state.value.copy(notificationPermissionAsked = true)
     }
 
+    /**
+     * Counts a share. Every [SHARES_PER_REWARD] shares earn [AD_FREE_DAYS_PER_REWARD]
+     * ad-free days, added on top of any ad-free time still left.
+     * Returns true when this share just earned a reward.
+     */
+    fun recordShare(todayEpochDay: Long): Boolean {
+        val current = _state.value
+        val count = current.shareCount + 1
+        val rewarded = count % SHARES_PER_REWARD == 0
+        val adFreeUntil = if (rewarded) {
+            maxOf(current.adFreeUntilEpochDay, todayEpochDay) + AD_FREE_DAYS_PER_REWARD
+        } else {
+            current.adFreeUntilEpochDay
+        }
+        prefs.edit()
+            .putInt(KEY_SHARE_COUNT, count)
+            .putLong(KEY_AD_FREE_UNTIL, adFreeUntil)
+            .apply()
+        _state.value = current.copy(shareCount = count, adFreeUntilEpochDay = adFreeUntil)
+        return rewarded
+    }
+
     companion object {
+        const val SHARES_PER_REWARD = 10
+        const val AD_FREE_DAYS_PER_REWARD = 30L
+        private const val KEY_SHARE_COUNT = "share_count"
+        private const val KEY_AD_FREE_UNTIL = "ad_free_until_epoch_day"
         private const val PREFS_NAME = "article_one_prefs"
         private const val KEY_LANGUAGE = "language"
         private const val KEY_THEME = "theme"

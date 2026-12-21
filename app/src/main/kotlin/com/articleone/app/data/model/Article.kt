@@ -77,13 +77,23 @@ data class Article(
     val partTitle: String = "",
     val category: String,
     val title: String,
+    val titleI18n: LocalizedText? = null,
     val officialText: LocalizedText,
     val textAvailable: TextAvailability = TextAvailability(),
     val sourceNote: LocalizedText,
     val explanation: AuthoredText,
     val example: AuthoredText,
     val quiz: QuizContent
-)
+) {
+    /** Title in the reader's language; English if a translation is missing. */
+    fun localizedTitle(lang: AppLanguage): String = titleI18n?.forLanguage(lang) ?: title
+
+    /** "Article 21" / "अनुच्छेद 21" / "பிரிவு 21", or just the Preamble's name. */
+    fun label(lang: AppLanguage): String = Labels.articleLabel(number, lang)
+
+    /** Short form for tight spaces: "Art. 21" / "अनु. 21" / "பிரிவு 21". */
+    fun shortLabel(lang: AppLanguage): String = Labels.articleShortLabel(number, lang)
+}
 
 @Serializable
 data class AppMetaDisclaimer(
@@ -118,7 +128,11 @@ enum class AppThemeMode(val tag: String) {
 }
 
 enum class FontScaleOption(val tag: String, val scale: Float) {
-    SMALL("small", 0.88f), MEDIUM("medium", 1.0f), LARGE("large", 1.22f);
+    SMALL("small", 0.88f),
+    MEDIUM("medium", 1.0f),
+    LARGE("large", 1.22f),
+    EXTRA_LARGE("xlarge", 1.4f),
+    HUGE("huge", 1.6f);
 
     companion object {
         fun fromTag(tag: String?): FontScaleOption = entries.firstOrNull { it.tag == tag } ?: MEDIUM

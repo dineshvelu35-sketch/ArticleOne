@@ -23,7 +23,7 @@ class ArticleOneApplication : Application() {
 
         val prefs = userPrefsRepository.state.value
         if (prefs.reminderEnabled) {
-            ReminderScheduler.schedule(this, prefs.reminderHour, prefs.reminderMinute)
+            ReminderScheduler.ensureScheduled(this, prefs.reminderHour, prefs.reminderMinute)
         }
     }
 }

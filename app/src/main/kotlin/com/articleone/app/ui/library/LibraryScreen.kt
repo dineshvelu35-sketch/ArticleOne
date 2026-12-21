@@ -32,6 +32,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.articleone.app.R
 import com.articleone.app.data.ContentRepository
+import com.articleone.app.data.model.Labels
 import com.articleone.app.ui.MainViewModel
 import com.articleone.app.ui.components.ArticleCard
 import com.articleone.app.ui.components.CategoryFilterChip
@@ -72,7 +73,7 @@ fun LibraryScreen(
                 items(categories) { category ->
                     val label = if (category == ContentRepository.ALL_CATEGORY) {
                         stringResource(R.string.library_filter_all)
-                    } else category
+                    } else Labels.category(category, prefsState.language)
                     CategoryFilterChip(
                         label = label,
                         selected = selectedCategory == category,
@@ -93,7 +94,8 @@ fun LibraryScreen(
                     items(results, key = { it.id }) { article ->
                         ArticleCard(
                             article = article,
-                            displayTitle = article.title,
+                            lang = prefsState.language,
+                            displayTitle = article.localizedTitle(prefsState.language),
                             isBookmarked = prefsState.bookmarks.contains(article.id),
                             isLearned = prefsState.learnedIds.contains(article.id),
                             onClick = { onOpenArticle(article.id) },

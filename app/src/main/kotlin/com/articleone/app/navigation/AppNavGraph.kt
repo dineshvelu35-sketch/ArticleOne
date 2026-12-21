@@ -52,7 +52,8 @@ private fun NavHostController.navigateOnce(route: String, builder: (NavOptionsBu
 fun AppNavGraph(
     viewModel: MainViewModel,
     activity: MainActivity,
-    deepLinkArticleId: String?
+    deepLinkArticleId: String?,
+    onDeepLinkHandled: () -> Unit
 ) {
     val navController = rememberNavController()
     val prefsState by viewModel.prefsState.collectAsState()
@@ -132,10 +133,16 @@ fun AppNavGraph(
         }
     }
 
-    deepLinkArticleId?.let { id ->
-        androidx.compose.runtime.LaunchedEffect(id) {
-            navController.navigate(NavRoutes.articleDetail(id))
+    // Opens the article from a notification or the widget, whether the app
+    // was closed or already open, then clears it so it isn't opened twice.
+    androidx.compose.runtime.LaunchedEffect(deepLinkArticleId) {
+        val id = deepLinkArticleId ?: return@LaunchedEffect
+        if (viewModel.articleById(id) != null) {
+            navController.navigate(NavRoutes.articleDetail(id)) {
+                launchSingleTop = true
+            }
         }
+        onDeepLinkHandled()
     }
 }
 

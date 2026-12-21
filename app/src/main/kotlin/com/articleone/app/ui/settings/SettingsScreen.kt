@@ -11,7 +11,14 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.layout.size
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.OpenInNew
+import androidx.compose.material.icons.filled.GroupAdd
+import androidx.compose.material.icons.filled.Widgets
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.Icon
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -39,6 +46,9 @@ import com.articleone.app.data.model.AppLanguage
 import com.articleone.app.data.model.AppThemeMode
 import com.articleone.app.data.model.FontScaleOption
 import com.articleone.app.notifications.ReminderScheduler
+import com.articleone.app.share.AppLinks
+import com.articleone.app.share.Sharing
+import com.articleone.app.widget.WidgetPinning
 import com.articleone.app.ui.MainViewModel
 import com.articleone.app.ui.components.SelectableRow
 import com.articleone.app.util.rememberNotificationPermissionGranted
@@ -103,7 +113,7 @@ fun SettingsScreen(
                 SelectableRow(onClick = { showTimeDialog = true }) {
                     Text(stringResource(R.string.settings_reminder_time))
                     Text(
-                        "%02d:%02d".format(prefsState.reminderHour, prefsState.reminderMinute),
+                        formatTime12h(prefsState.reminderHour, prefsState.reminderMinute),
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                 }
@@ -117,6 +127,32 @@ fun SettingsScreen(
                     )
                 }
             }
+
+            HorizontalDivider(modifier = Modifier.padding(horizontal = 20.dp, vertical = 8.dp))
+
+            if (WidgetPinning.isSupported(context)) {
+                LinkRow(
+                    icon = Icons.Filled.Widgets,
+                    title = stringResource(R.string.settings_add_widget),
+                    subtitle = stringResource(R.string.settings_add_widget_desc),
+                    onClick = { WidgetPinning.request(context) }
+                )
+            }
+            LinkRow(
+                icon = Icons.Filled.GroupAdd,
+                title = stringResource(R.string.settings_refer_a_friend),
+                subtitle = stringResource(R.string.settings_refer_a_friend_desc),
+                onClick = {
+                    Sharing.referAFriend(context)
+                    viewModel.recordShare()
+                }
+            )
+            LinkRow(
+                icon = Icons.AutoMirrored.Filled.OpenInNew,
+                title = stringResource(R.string.settings_explore_more_apps),
+                subtitle = stringResource(R.string.settings_explore_more_apps_desc),
+                onClick = { AppLinks.openDeveloperPage(context) }
+            )
 
             Card(
                 shape = RoundedCornerShape(16.dp),
@@ -203,7 +239,9 @@ fun SettingsScreen(
             options = listOf(
                 stringResource(R.string.settings_font_size_small) to FontScaleOption.SMALL,
                 stringResource(R.string.settings_font_size_medium) to FontScaleOption.MEDIUM,
-                stringResource(R.string.settings_font_size_large) to FontScaleOption.LARGE
+                stringResource(R.string.settings_font_size_large) to FontScaleOption.LARGE,
+                stringResource(R.string.settings_font_size_xlarge) to FontScaleOption.EXTRA_LARGE,
+                stringResource(R.string.settings_font_size_huge) to FontScaleOption.HUGE
             ),
             selected = prefsState.fontScale,
             onDismiss = { showFontDialog = false },
@@ -218,7 +256,7 @@ fun SettingsScreen(
         val timeState = rememberTimePickerState(
             initialHour = prefsState.reminderHour,
             initialMinute = prefsState.reminderMinute,
-            is24Hour = true
+            is24Hour = false
         )
         AlertDialog(
             onDismissRequest = { showTimeDialog = false },
@@ -234,6 +272,32 @@ fun SettingsScreen(
             },
             text = { TimePicker(state = timeState) }
         )
+    }
+}
+
+@Composable
+private fun LinkRow(
+    icon: androidx.compose.ui.graphics.vector.ImageVector,
+    title: String,
+    subtitle: String,
+    onClick: () -> Unit
+) {
+    SelectableRow(onClick = onClick) {
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(16.dp),
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Icon(icon, contentDescription = null, tint = MaterialTheme.colorScheme.secondary, modifier = Modifier.size(24.dp))
+            Column(modifier = Modifier.weight(1f)) {
+                Text(title)
+                Text(
+                    subtitle,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
+        }
     }
 }
 
@@ -282,6 +346,19 @@ private fun fontLabel(option: FontScaleOption): String = when (option) {
     FontScaleOption.SMALL -> stringResource(R.string.settings_font_size_small)
     FontScaleOption.MEDIUM -> stringResource(R.string.settings_font_size_medium)
     FontScaleOption.LARGE -> stringResource(R.string.settings_font_size_large)
+    FontScaleOption.EXTRA_LARGE -> stringResource(R.string.settings_font_size_xlarge)
+    FontScaleOption.HUGE -> stringResource(R.string.settings_font_size_huge)
+}
+
+/** "7:00 PM": the reminder time is always shown on a 12-hour AM/PM clock. */
+internal fun formatTime12h(hour: Int, minute: Int): String {
+    val h12 = when {
+        hour == 0 -> 12
+        hour > 12 -> hour - 12
+        else -> hour
+    }
+    val amPm = if (hour < 12) "AM" else "PM"
+    return "%d:%02d %s".format(java.util.Locale.ENGLISH, h12, minute, amPm)
 }
 
 private fun appVersionName(context: android.content.Context): String = try {

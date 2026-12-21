@@ -1,3 +1,8 @@
+val admobAppId = (project.findProperty("admobAppId") as String?) ?: "ca-app-pub-3940256099942544~3347511713"
+val admobNativeUnitId = (project.findProperty("admobNativeUnitId") as String?) ?: "ca-app-pub-3940256099942544/2247696110"
+// Google's test ids all live under this publisher.
+val admobIdsAreTest = admobAppId.startsWith("ca-app-pub-3940256099942544")
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
@@ -13,8 +18,11 @@ android {
         applicationId = "com.articleone.app"
         minSdk = 29
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = "1.1.0"
+
+        manifestPlaceholders["admobAppId"] = admobAppId
+        buildConfigField("String", "ADMOB_NATIVE_UNIT_ID", "\"$admobNativeUnitId\"")
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
@@ -35,8 +43,12 @@ android {
         debug {
             signingConfig = signingConfigs.getByName("debug")
             applicationIdSuffix = ""
+            // Debug always shows ads (Google test ads while test ids are set).
+            buildConfigField("boolean", "ADS_ENABLED", "true")
         }
         release {
+            // Real builds never show test ads: ads stay off until real ids are set.
+            buildConfigField("boolean", "ADS_ENABLED", (!admobIdsAreTest).toString())
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
@@ -63,6 +75,7 @@ android {
 
     buildFeatures {
         compose = true
+        buildConfig = true
     }
 
     packaging {
@@ -99,6 +112,7 @@ dependencies {
     implementation(libs.androidx.navigation.compose)
     implementation(libs.androidx.work.runtime.ktx)
     implementation(libs.kotlinx.serialization.json)
+    implementation(libs.play.services.ads)
 
     debugImplementation(libs.androidx.ui.tooling)
     debugImplementation(libs.androidx.ui.test.manifest)

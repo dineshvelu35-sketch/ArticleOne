@@ -37,7 +37,7 @@
     <string name="action_take_quiz">வினாடி வினா எடுக்கவும்</string>
     <string name="action_font_size">எழுத்து அளவு</string>
 
-    <string name="share_template"><![CDATA[பிரிவு %1$s: %2$s\n\n%3$s\n\nArticleOne மூலம் கற்றது — ஒரு நாள். ஒரு பிரிவு.]]></string>
+    <string name="share_template"><![CDATA[%1$s: %2$s\n\n%3$s\n\nதினமும் இந்திய அரசியலமைப்பின் ஒரு பிரிவு, எளிய சொற்களில். ArticleOne பெற: %4$s]]></string>
     <string name="translation_unavailable_notice">இந்த பிரிவுக்கான அதிகாரப்பூர்வ %1$s உரை இன்னும் சரிபார்க்கப்படவில்லை, எனவே அதற்குப் பதிலாக அதிகாரப்பூர்வ ஆங்கில உரையைக் காட்டுகிறோம்.</string>
     <string name="source_label">மூலம்</string>
 
@@ -49,7 +49,7 @@
     <string name="quiz_correct_feedback">சரியானது!</string>
     <string name="quiz_incorrect_feedback">சரியில்லை</string>
     <string name="quiz_score_summary">இது சரி, உங்கள் தொடரை தொடருங்கள்!</string>
-    <string name="quiz_incorrect_summary">பரவாயில்லை — கீழே உள்ள விளக்கம் நினைவில் வைக்க உதவும்.</string>
+    <string name="quiz_incorrect_summary">பரவாயில்லை - கீழே உள்ள விளக்கம் நினைவில் வைக்க உதவும்.</string>
     <string name="quiz_already_done">இன்றைய வினாடி வினாவை ஏற்கனவே முடித்துவிட்டீர்கள். நாளை புதிய வினாடி வினாவுக்கு வாருங்கள்.</string>
     <string name="quiz_explanation_label">ஏன்</string>
 
@@ -83,19 +83,19 @@
     <string name="settings_version">பதிப்பு</string>
 
     <string name="onboarding_title_1">ArticleOne-க்கு வரவேற்கிறோம்</string>
-    <string name="onboarding_body_1">இந்திய அரசியலமைப்பின் ஒரு புதிய பிரிவு, ஒவ்வொரு நாளும் — எளிய மொழியில்.</string>
+    <string name="onboarding_body_1">இந்திய அரசியலமைப்பின் ஒரு புதிய பிரிவு, ஒவ்வொரு நாளும் - எளிய மொழியில்.</string>
     <string name="onboarding_title_2">உங்கள் வழியில் கற்கவும்</string>
     <string name="onboarding_body_2">அதிகாரப்பூர்வ உரை, எளிய விளக்கம் மற்றும் நிஜ வாழ்க்கை உதாரணத்தைப் படிக்கவும். பின் தினசரி வினாடி வினாவை முயற்சிக்கவும்.</string>
     <string name="onboarding_title_3">எப்போதும் இணையமின்றி</string>
-    <string name="onboarding_body_3">எல்லாமே இணையம் இல்லாமல் செயல்படும் — உங்கள் தொடர்ச்சி, சேமித்தவை மற்றும் முன்னேற்றம் உங்கள் சாதனத்திலேயே இருக்கும்.</string>
+    <string name="onboarding_body_3">எல்லாமே இணையம் இல்லாமல் செயல்படும் - உங்கள் தொடர்ச்சி, சேமித்தவை மற்றும் முன்னேற்றம் உங்கள் சாதனத்திலேயே இருக்கும்.</string>
     <string name="onboarding_get_started">தொடங்குவோம்</string>
     <string name="onboarding_skip">தவிர்</string>
     <string name="onboarding_next">அடுத்தது</string>
 
     <string name="notification_channel_name">தினசரி பிரிவு நினைவூட்டல்</string>
     <string name="notification_channel_description">இன்றைய அரசியலமைப்பு பிரிவைக் கற்க நினைவூட்டும்</string>
-    <string name="notification_title">பிரிவு %1$s தயார்</string>
-    <string name="notification_body">%1$s — இன்றைய ஒரு-பிரிவு பாடம் உங்களுக்காக காத்திருக்கிறது.</string>
+    <string name="notification_title">இன்று: %1$s</string>
+    <string name="notification_body"><![CDATA[%1$s\n\n%2$s]]></string>
 
     <string name="common_ok">சரி</string>
     <string name="common_cancel">ரத்து செய்</string>
@@ -105,4 +105,35 @@
     <string name="common_close">மூடு</string>
     <string name="common_part_label">பகுதி</string>
     <string name="common_category_label">வகை</string>
+    <string name="share_card_caption"><![CDATA[இன்றைய பிரிவு: %1$s, %2$s\nArticleOne உடன் தினமும் அரசியலமைப்பின் ஒரு பிரிவைக் கற்றுக்கொள்ளுங்கள்: %3$s]]></string>
+    <string name="share_card_footer">தினமும் இந்திய அரசியலமைப்பின் ஒரு பிரிவு</string>
+    <string name="share_sheet_title">இந்தப் பிரிவைப் பகிருங்கள்</string>
+    <string name="share_whatsapp">WhatsApp-இல் அனுப்புங்கள்</string>
+    <string name="share_whatsapp_desc">படக் கார்டாக, குடும்பக் குழுக்களுக்கு ஏற்றது</string>
+    <string name="share_as_card">கார்டாகப் பகிருங்கள்</string>
+    <string name="share_as_card_desc">எந்தச் செயலிக்கும் பிரிவின் படம்</string>
+    <string name="share_as_text">உரையாகப் பகிருங்கள்</string>
+    <string name="share_as_text_desc">நகலெடுக்க அல்லது அனுப்ப எளிய சொற்கள்</string>
+    <string name="share_reward_earned">பகிர்ந்ததற்கு நன்றி! 30 நாட்கள் விளம்பரம் இல்லாமல் பயன்படுத்துங்கள்.</string>
+    <string name="refer_a_friend_message">நான் ArticleOne உடன் தினமும் இந்திய அரசியலமைப்பின் ஒரு பிரிவைக் கற்றுக்கொள்கிறேன். இது இலவசம், எளிமையானது, தமிழ், ஆங்கிலம், இந்தியில் கிடைக்கும். நீங்களும் முயற்சிக்கவும்: %1$s</string>
+    <string name="settings_refer_a_friend">நண்பரைப் பரிந்துரைக்கவும்</string>
+    <string name="settings_refer_a_friend_desc">நண்பர்களையும் குடும்பத்தினரையும் உங்களுடன் கற்க அழையுங்கள்</string>
+    <string name="settings_explore_more_apps">மேலும் செயலிகளைப் பாருங்கள்</string>
+    <string name="settings_explore_more_apps_desc">Super Apps for India-வின் மற்ற செயலிகள்</string>
+    <string name="settings_add_widget">முகப்புத் திரை விட்ஜெட்டைச் சேர்க்கவும்</string>
+    <string name="settings_add_widget_desc">செயலியைத் திறக்காமலே இன்றைய பிரிவைப் பாருங்கள்</string>
+    <string name="settings_font_size_xlarge">மிகப் பெரியது</string>
+    <string name="settings_font_size_huge">அதிகப் பெரியது</string>
+    <string name="widget_label">இன்றைய பிரிவு</string>
+    <string name="widget_description">உங்கள் முகப்புத் திரையில் அரசியலமைப்பின் இன்றைய பிரிவு</string>
+    <string name="widget_offer_title">இன்றைய பிரிவு உங்கள் முகப்புத் திரையில்</string>
+    <string name="widget_offer_body">விட்ஜெட்டைச் சேர்த்தால், செயலியைத் திறக்காமலே தினமும் காலையில் புதிய பிரிவைப் பார்க்கலாம்.</string>
+    <string name="widget_offer_add">விட்ஜெட்டைச் சேர்</string>
+    <string name="widget_manual_hint">முகப்புத் திரையில் வெற்று இடத்தை நீண்ட நேரம் அழுத்தி, விட்ஜெட்கள் என்பதைத் தொட்டு, ArticleOne-ஐத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="common_not_now">இப்போது வேண்டாம்</string>
+    <string name="common_no_app_to_open">இந்த இணைப்பைத் திறக்க செயலி இல்லை.</string>
+    <string name="quiz_practice_title">பயிற்சி வினாடி வினா</string>
+    <string name="quiz_practice_note">இது பயிற்சி மட்டுமே. இன்றைய தினசரி வினாடி வினா முகப்புத் திரையில் உள்ளது.</string>
+    <string name="quiz_already_done_practice">இன்றைய வினாடி வினாவை ஏற்கனவே முடித்துவிட்டீர்கள். பயிற்சிக்காக மீண்டும் செய்யலாம், உங்கள் மதிப்பெண் மாறாது.</string>
+    <string name="ad_label">விளம்பரம்</string>
 </resources>

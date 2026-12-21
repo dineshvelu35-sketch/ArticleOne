@@ -15,6 +15,17 @@ object LocaleHelper {
     fun wrap(context: Context, languageTag: String): Context {
         val locale = Locale.forLanguageTag(languageTag)
         Locale.setDefault(locale)
+        return localized(context, languageTag)
+    }
+
+    /**
+     * A Context whose strings are in [languageTag], for code that runs
+     * outside the Activity (notification worker, home-screen widget, share
+     * card). The application Context keeps the phone's language, so these
+     * must not read strings from it directly.
+     */
+    fun localized(context: Context, languageTag: String): Context {
+        val locale = Locale.forLanguageTag(languageTag)
         val config = Configuration(context.resources.configuration)
         config.setLocale(locale)
         config.setLayoutDirection(locale)

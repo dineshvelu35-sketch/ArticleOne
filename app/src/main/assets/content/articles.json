@@ -6,6 +6,11 @@
     "partTitle": "",
     "category": "Preamble",
     "title": "Preamble",
+    "titleI18n": {
+      "en": "Preamble",
+      "hi": "उद्देशिका",
+      "ta": "முகவுரை"
+    },
     "officialText": {
       "en": "WE, THE PEOPLE OF INDIA, having solemnly resolved to constitute India into a SOVEREIGN SOCIALIST SECULAR DEMOCRATIC REPUBLIC and to secure to all its citizens: JUSTICE, social, economic and political; LIBERTY of thought, expression, belief, faith and worship; EQUALITY of status and of opportunity; and to promote among them all FRATERNITY assuring the dignity of the individual and the unity and integrity of the Nation; IN OUR CONSTITUENT ASSEMBLY this twenty-sixth day of November, 1949, do HEREBY ADOPT, ENACT AND GIVE TO OURSELVES THIS CONSTITUTION.",
       "hi": null,
@@ -72,6 +77,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Definition",
+    "titleI18n": {
+      "en": "Definition",
+      "hi": "परिभाषा",
+      "ta": "வரையறை"
+    },
     "officialText": {
       "en": "In this Part, unless the context otherwise requires, \"the State\" includes the Government and Parliament of India and the Government and the Legislature of each of the States and all local or other authorities within the territory of India or under the control of the Government of India.",
       "hi": null,
@@ -138,6 +148,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Laws inconsistent with or in derogation of the fundamental rights",
+    "titleI18n": {
+      "en": "Laws inconsistent with or in derogation of the fundamental rights",
+      "hi": "मूल अधिकारों से असंगत या उनका अल्पीकरण करने वाली विधियाँ",
+      "ta": "அடிப்படை உரிமைகளுக்கு முரணான அல்லது அவற்றைக் குறைக்கும் சட்டங்கள்"
+    },
     "officialText": {
       "en": "(1) All laws in force in the territory of India immediately before the commencement of this Constitution, in so far as they are inconsistent with the provisions of this Part, shall, to the extent of such inconsistency, be void. (2) The State shall not make any law which takes away or abridges the rights conferred by this Part and any law made in contravention of this clause shall, to the extent of the contravention, be void. (3) In this article, unless the context otherwise requires,— (a) \"law\" includes any Ordinance, order, bye-law, rule, regulation, notification, custom or usage having in the territory of India the force of law; (b) \"laws in force\" includes laws passed or made by a Legislature or other competent authority in the territory of India before the commencement of this Constitution and not previously repealed, notwithstanding that any such law or any part thereof may not be then in operation either at all or in particular areas. (4) Nothing in this article shall apply to any amendment of this Constitution made under article 368.",
       "hi": null,
@@ -204,6 +219,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Equality before law",
+    "titleI18n": {
+      "en": "Equality before law",
+      "hi": "विधि के समक्ष समता",
+      "ta": "சட்டத்தின் முன் சமத்துவம்"
+    },
     "officialText": {
       "en": "The State shall not deny to any person equality before the law or the equal protection of the laws within the territory of India.",
       "hi": null,
@@ -270,6 +290,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Prohibition of discrimination on grounds of religion, race, caste, sex or place of birth",
+    "titleI18n": {
+      "en": "Prohibition of discrimination on grounds of religion, race, caste, sex or place of birth",
+      "hi": "धर्म, मूलवंश, जाति, लिंग या जन्मस्थान के आधार पर विभेद का प्रतिषेध",
+      "ta": "மதம், இனம், சாதி, பாலினம் அல்லது பிறப்பிடம் அடிப்படையில் பாகுபாடு காட்டத் தடை"
+    },
     "officialText": {
       "en": "(1) The State shall not discriminate against any citizen on grounds only of religion, race, caste, sex, place of birth or any of them. (2) No citizen shall, on grounds only of religion, race, caste, sex, place of birth or any of them, be subject to any disability, liability, restriction or condition with regard to— (a) access to shops, public restaurants, hotels and places of public entertainment; or (b) the use of wells, tanks, bathing ghats, roads and places of public resort maintained wholly or partly out of State funds or dedicated to the use of the general public. (3) Nothing in this article shall prevent the State from making any special provision for women and children. (4) Nothing in this article or in clause (2) of article 29 shall prevent the State from making any special provision for the advancement of any socially and educationally backward classes of citizens or for the Scheduled Castes and the Scheduled Tribes. (5) Nothing in this article or in sub-clause (g) of clause (1) of article 19 shall prevent the State from making any special provision, by law, for the advancement of any socially and educationally backward classes of citizens or for the Scheduled Castes or the Scheduled Tribes in so far as such special provisions relate to their admission to educational institutions including private educational institutions, whether aided or unaided by the State, other than the minority educational institutions referred to in clause (1) of article 30. (6) Nothing in this article or sub-clause (g) of clause (1) of article 19 or clause (2) of article 29 shall prevent the State from making,— (a) any special provision for the advancement of any economically weaker sections of citizens other than the classes mentioned in clauses (4) and (5); and (b) any special provision for the advancement of any economically weaker sections of citizens other than the classes mentioned in clauses (4) and (5) in so far as such special provisions relate to their admission to educational institutions including private educational institutions, whether aided or unaided by the State, other than the minority educational institutions referred to in clause (1) of article 30, which in the case of reservation would be in addition to the existing reservations and subject to a maximum of ten per cent. of the total seats in each category. Explanation.—For the purposes of this article and article 16, \"economically weaker sections\" shall be such as may be notified by the State from time to time on the basis of family income and other indicators of economic disadvantage.",
       "hi": null,
@@ -336,6 +361,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Equality of opportunity in matters of public employment",
+    "titleI18n": {
+      "en": "Equality of opportunity in matters of public employment",
+      "hi": "लोक नियोजन के विषय में अवसर की समता",
+      "ta": "அரசு வேலைவாய்ப்பில் சம வாய்ப்பு"
+    },
     "officialText": {
       "en": "(1) There shall be equality of opportunity for all citizens in matters relating to employment or appointment to any office under the State. (2) No citizen shall, on grounds only of religion, race, caste, sex, descent, place of birth, residence or any of them, be ineligible for, or discriminated against in respect of, any employment or office under the State. (3) Nothing in this article shall prevent Parliament from making any law prescribing, in regard to a class or classes of employment or appointment to an office under the Government of, or any local or other authority within, a State or Union territory, any requirement as to residence within that State or Union territory prior to such employment or appointment. (4) Nothing in this article shall prevent the State from making any provision for the reservation of appointments or posts in favour of any backward class of citizens which, in the opinion of the State, is not adequately represented in the services under the State. (4A) Nothing in this article shall prevent the State from making any provision for reservation in matters of promotion, with consequential seniority, to any class or classes of posts in the services under the State in favour of the Scheduled Castes and the Scheduled Tribes which, in the opinion of the State, are not adequately represented in the services under the State. (4B) Nothing in this article shall prevent the State from considering any unfilled vacancies of a year which are reserved for being filled up in that year in accordance with any provision for reservation made under clause (4) or clause (4A) as a separate class of vacancies to be filled up in any succeeding year or years and such class of vacancies shall not be considered together with the vacancies of the year in which they are being filled up for determining the ceiling of fifty per cent reservation on total number of vacancies of that year. (5) Nothing in this article shall affect the operation of any law which provides that the incumbent of an office in connection with the affairs of any religious or denominational institution or any member of the governing body thereof shall be a person professing a particular religion or belonging to a particular denomination. (6) Nothing in this article shall prevent the State from making any provision for the reservation of appointments or posts in favour of any economically weaker sections of citizens other than the classes mentioned in clause (4), in addition to the existing reservation and subject to a maximum of ten per cent of the posts in each category.",
       "hi": null,
@@ -402,6 +432,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Abolition of Untouchability",
+    "titleI18n": {
+      "en": "Abolition of Untouchability",
+      "hi": "अस्पृश्यता का अंत",
+      "ta": "தீண்டாமை ஒழிப்பு"
+    },
     "officialText": {
       "en": "\"Untouchability\" is abolished and its practice in any form is forbidden. The enforcement of any disability arising out of \"Untouchability\" shall be an offence punishable in accordance with law.",
       "hi": null,
@@ -468,6 +503,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Abolition of titles",
+    "titleI18n": {
+      "en": "Abolition of titles",
+      "hi": "उपाधियों का अंत",
+      "ta": "பட்டங்கள் ஒழிப்பு"
+    },
     "officialText": {
       "en": "(1) No title, not being a military or academic distinction, shall be conferred by the State. (2) No citizen of India shall accept any title from any foreign State. (3) No person who is not a citizen of India shall, while he holds any office of profit or trust under the State, accept without the consent of the President any title from any foreign State. (4) No person holding any office of profit or trust under the State shall, without the consent of the President, accept any present, emolument, or office of any kind from or under any foreign State.",
       "hi": null,
@@ -534,6 +574,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Protection of certain rights regarding freedom of speech, etc.",
+    "titleI18n": {
+      "en": "Protection of certain rights regarding freedom of speech, etc.",
+      "hi": "वाक्-स्वातंत्र्य आदि विषयक कुछ अधिकारों का संरक्षण",
+      "ta": "பேச்சுரிமை முதலிய சில உரிமைகளின் பாதுகாப்பு"
+    },
     "officialText": {
       "en": "(1) All citizens shall have the right— (a) to freedom of speech and expression; (b) to assemble peaceably and without arms; (c) to form associations or unions or co-operative societies; (d) to move freely throughout the territory of India; (e) to reside and settle in any part of the territory of India; and (g) to practise any profession, or to carry on any occupation, trade or business. [Sub-clause (f), the right to acquire, hold and dispose of property, was omitted by the Constitution (Forty-fourth Amendment) Act, 1978, with effect from 20 June 1979.] (2) Nothing in sub-clause (a) of clause (1) shall affect the operation of any existing law, or prevent the State from making any law, in so far as such law imposes reasonable restrictions on the exercise of the right conferred by the said sub-clause in the interests of the sovereignty and integrity of India, the security of the State, friendly relations with foreign States, public order, decency or morality, or in relation to contempt of court, defamation or incitement to an offence. (3) Nothing in sub-clause (b) of the said clause shall affect the operation of any existing law in so far as it imposes, or prevent the State from making any law imposing, in the interests of the sovereignty and integrity of India or public order, reasonable restrictions on the exercise of the right conferred by the said sub-clause. (4) Nothing in sub-clause (c) of the said clause shall affect the operation of any existing law in so far as it imposes, or prevent the State from making any law imposing, in the interests of the sovereignty and integrity of India or public order or morality, reasonable restrictions on the exercise of the right conferred by the said sub-clause. (5) Nothing in sub-clauses (d) and (e) of the said clause shall affect the operation of any existing law in so far as it imposes, or prevent the State from making any law imposing, reasonable restrictions on the exercise of any of the rights conferred by the said sub-clauses either in the interests of the general public or for the protection of the interests of any Scheduled Tribe. (6) Nothing in sub-clause (g) of the said clause shall affect the operation of any existing law in so far as it imposes, or prevent the State from making any law imposing, in the interests of the general public, reasonable restrictions on the exercise of the right conferred by the said sub-clause, and, in particular, nothing in the said sub-clause shall affect the operation of any existing law in so far as it relates to, or prevent the State from making any law relating to,— (i) the professional or technical qualifications necessary for practising any profession or carrying on any occupation, trade or business; or (ii) the carrying on by the State, or by a corporation owned or controlled by the State, of any trade, business, industry or service, whether to the exclusion, complete or partial, of citizens or otherwise.",
       "hi": null,
@@ -600,6 +645,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Protection in respect of conviction for offences",
+    "titleI18n": {
+      "en": "Protection in respect of conviction for offences",
+      "hi": "अपराधों के लिए दोषसिद्धि के संबंध में संरक्षण",
+      "ta": "குற்றங்களுக்கான தண்டனை தொடர்பான பாதுகாப்பு"
+    },
     "officialText": {
       "en": "(1) No person shall be convicted of any offence except for violation of a law in force at the time of the commission of the Act charged as an offence, nor be subjected to a penalty greater than that which might have been inflicted under the law in force at the time of the commission of the offence. (2) No person shall be prosecuted and punished for the same offence more than once. (3) No person accused of any offence shall be compelled to be a witness against himself.",
       "hi": null,
@@ -666,6 +716,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Protection of life and personal liberty",
+    "titleI18n": {
+      "en": "Protection of life and personal liberty",
+      "hi": "प्राण और दैहिक स्वतंत्रता का संरक्षण",
+      "ta": "உயிர் மற்றும் தனிமனித சுதந்திரத்தின் பாதுகாப்பு"
+    },
     "officialText": {
       "en": "No person shall be deprived of his life or personal liberty except according to procedure established by law.",
       "hi": null,
@@ -732,6 +787,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Right to education",
+    "titleI18n": {
+      "en": "Right to education",
+      "hi": "शिक्षा का अधिकार",
+      "ta": "கல்வி உரிமை"
+    },
     "officialText": {
       "en": "The State shall provide free and compulsory education to all children of the age of six to fourteen years in such manner as the State may, by law, determine.",
       "hi": null,
@@ -798,6 +858,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Protection against arrest and detention in certain cases",
+    "titleI18n": {
+      "en": "Protection against arrest and detention in certain cases",
+      "hi": "कुछ दशाओं में गिरफ्तारी और निरोध से संरक्षण",
+      "ta": "சில சூழல்களில் கைது மற்றும் காவலிலிருந்து பாதுகாப்பு"
+    },
     "officialText": {
       "en": "(1) No person who is arrested shall be detained in custody without being informed, as soon as may be, of the grounds for such arrest nor shall he be denied the right to consult, and to be defended by, a legal practitioner of his choice. (2) Every person who is arrested and detained in custody shall be produced before the nearest magistrate within a period of twenty-four hours of such arrest excluding the time necessary for the journey from the place of arrest to the court of the magistrate and no such person shall be detained in custody beyond the said period without the authority of a magistrate. (3) Nothing in clauses (1) and (2) shall apply— (a) to any person who for the time being is an enemy alien; or (b) to any person who is arrested or detained under any law providing for preventive detention. (4) No law providing for preventive detention shall authorise the detention of a person for a longer period than three months unless— (a) an Advisory Board consisting of persons who are, or have been, or are qualified to be appointed as, Judges of a High Court has reported before the expiration of the said period of three months that there is in its opinion sufficient cause for such detention: Provided that nothing in this sub-clause shall authorise the detention of any person beyond the maximum period prescribed by any law made by Parliament under sub-clause (b) of clause (7); or (b) such person is detained in accordance with the provisions of any law made by Parliament under sub-clauses (a) and (b) of clause (7). (5) When any person is detained in pursuance of an order made under any law providing for preventive detention, the authority making the order shall, as soon as may be, communicate to such person the grounds on which the order has been made and shall afford him the earliest opportunity of making a representation against the order. (6) Nothing in clause (5) shall require the authority making any such order as is referred to in that clause to disclose facts which such authority considers to be against the public interest to disclose. (7) Parliament may by law prescribe— (a) the circumstances under which, and the class or classes of cases in which, a person may be detained for a period longer than three months under any law providing for preventive detention without obtaining the opinion of an Advisory Board in accordance with the provisions of sub-clause (a) of clause (4); (b) the maximum period for which any person may in any class or classes of cases be detained under any law providing for preventive detention; and (c) the procedure to be followed by an Advisory Board in an inquiry under sub-clause (a) of clause (4). [Note: The Constitution (Forty-fourth Amendment) Act, 1978 provided for substituting \"two months\" for \"three months\" in clauses (4) and (7) and for a differently composed Advisory Board, but this change has not been brought into force; clauses (4) and (7) therefore continue to operate in their original form with a three-month period.]",
       "hi": null,
@@ -864,6 +929,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Prohibition of traffic in human beings and forced labour",
+    "titleI18n": {
+      "en": "Prohibition of traffic in human beings and forced labour",
+      "hi": "मानव के दुर्व्यापार और बलात्श्रम का प्रतिषेध",
+      "ta": "மனித வணிகம் மற்றும் கட்டாய உழைப்புக்குத் தடை"
+    },
     "officialText": {
       "en": "(1) Traffic in human beings and begar and other similar forms of forced labour are prohibited and any contravention of this provision shall be an offence punishable in accordance with law. (2) Nothing in this article shall prevent the State from imposing compulsory service for public purposes, and in imposing such service the State shall not make any discrimination on grounds only of religion, race, caste or class or any of them.",
       "hi": null,
@@ -930,6 +1000,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Prohibition of employment of children in factories, etc.",
+    "titleI18n": {
+      "en": "Prohibition of employment of children in factories, etc.",
+      "hi": "कारखानों आदि में बालकों के नियोजन का प्रतिषेध",
+      "ta": "தொழிற்சாலைகள் முதலியவற்றில் குழந்தைகளைப் பணியமர்த்தத் தடை"
+    },
     "officialText": {
       "en": "No child below the age of fourteen years shall be employed to work in any factory or mine or engaged in any other hazardous employment.",
       "hi": null,
@@ -996,6 +1071,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Freedom of conscience and free profession, practice and propagation of religion",
+    "titleI18n": {
+      "en": "Freedom of conscience and free profession, practice and propagation of religion",
+      "hi": "अंतःकरण की और धर्म के अबाध रूप से मानने, आचरण और प्रचार करने की स्वतंत्रता",
+      "ta": "மனசாட்சி சுதந்திரம் மற்றும் மதத்தை ஏற்று, பின்பற்றி, பரப்பும் சுதந்திரம்"
+    },
     "officialText": {
       "en": "(1) Subject to public order, morality and health and to the other provisions of this Part, all persons are equally entitled to freedom of conscience and the right freely to profess, practise and propagate religion. (2) Nothing in this article shall affect the operation of any existing law or prevent the State from making any law— (a) regulating or restricting any economic, financial, political or other secular activity which may be associated with religious practice; (b) providing for social welfare and reform or the throwing open of Hindu religious institutions of a public character to all classes and sections of Hindus. Explanation I.—The wearing and carrying of kirpans shall be deemed to be included in the profession of the Sikh religion. Explanation II.—In sub-clause (b) of clause (2), reference to Hindus shall be construed as including a reference to persons professing the Sikh, Jaina or Buddhist religion, and the reference to Hindu religious institutions shall be construed accordingly.",
       "hi": null,
@@ -1062,6 +1142,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Freedom to manage religious affairs",
+    "titleI18n": {
+      "en": "Freedom to manage religious affairs",
+      "hi": "धार्मिक कार्यों के प्रबंध की स्वतंत्रता",
+      "ta": "மத விவகாரங்களை நிர்வகிக்கும் சுதந்திரம்"
+    },
     "officialText": {
       "en": "Subject to public order, morality and health, every religious denomination or any section thereof shall have the right— (a) to establish and maintain institutions for religious and charitable purposes; (b) to manage its own affairs in matters of religion; (c) to own and acquire movable and immovable property; and (d) to administer such property in accordance with law.",
       "hi": null,
@@ -1128,6 +1213,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Freedom as to payment of taxes for promotion of any particular religion",
+    "titleI18n": {
+      "en": "Freedom as to payment of taxes for promotion of any particular religion",
+      "hi": "किसी विशिष्ट धर्म की अभिवृद्धि के लिए करों के संदाय के बारे में स्वतंत्रता",
+      "ta": "ஒரு குறிப்பிட்ட மதத்தை வளர்க்க வரி செலுத்துவது குறித்த சுதந்திரம்"
+    },
     "officialText": {
       "en": "No person shall be compelled to pay any taxes, the proceeds of which are specifically appropriated in payment of expenses for the promotion or maintenance of any particular religion or religious denomination.",
       "hi": null,
@@ -1194,6 +1284,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Freedom as to attendance at religious instruction or religious worship in certain educational institutions",
+    "titleI18n": {
+      "en": "Freedom as to attendance at religious instruction or religious worship in certain educational institutions",
+      "hi": "कुछ शिक्षा संस्थाओं में धार्मिक शिक्षा या धार्मिक उपासना में उपस्थित होने के बारे में स्वतंत्रता",
+      "ta": "சில கல்வி நிறுவனங்களில் மதக் கல்வி அல்லது மத வழிபாட்டில் கலந்துகொள்வது குறித்த சுதந்திரம்"
+    },
     "officialText": {
       "en": "(1) No religious instruction shall be provided in any educational institution wholly maintained out of State funds. (2) Nothing in clause (1) shall apply to an educational institution which is administered by the State but has been established under any endowment or trust which requires that religious instruction shall be imparted in such institution. (3) No person attending any educational institution recognised by the State or receiving aid out of State funds shall be required to take part in any religious instruction that may be imparted in such institution or to attend any religious worship that may be conducted in such institution or in any premises attached thereto unless such person or, if such person is a minor, his guardian has given his consent thereto.",
       "hi": null,
@@ -1260,6 +1355,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Protection of interests of minorities",
+    "titleI18n": {
+      "en": "Protection of interests of minorities",
+      "hi": "अल्पसंख्यक-वर्गों के हितों का संरक्षण",
+      "ta": "சிறுபான்மையினர் நலன்களின் பாதுகாப்பு"
+    },
     "officialText": {
       "en": "(1) Any section of the citizens residing in the territory of India or any part thereof having a distinct language, script or culture of its own shall have the right to conserve the same. (2) No citizen shall be denied admission into any educational institution maintained by the State or receiving aid out of State funds on grounds only of religion, race, caste, language or any of them.",
       "hi": null,
@@ -1326,6 +1426,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Right of minorities to establish and administer educational institutions",
+    "titleI18n": {
+      "en": "Right of minorities to establish and administer educational institutions",
+      "hi": "शिक्षा संस्थाओं की स्थापना और प्रशासन करने का अल्पसंख्यक-वर्गों का अधिकार",
+      "ta": "கல்வி நிறுவனங்களை நிறுவி நிர்வகிக்கச் சிறுபான்மையினருக்கான உரிமை"
+    },
     "officialText": {
       "en": "(1) All minorities, whether based on religion or language, shall have the right to establish and administer educational institutions of their choice. (1A) In making any law providing for the compulsory acquisition of any property of an educational institution established and administered by a minority, referred to in clause (1), the State shall ensure that the amount fixed by or determined under such law for the acquisition of such property is such as would not restrict or abrogate the right guaranteed under that clause. (2) The State shall not, in granting aid to educational institutions, discriminate against any educational institution on the ground that it is under the management of a minority, whether based on religion or language.",
       "hi": null,
@@ -1392,6 +1497,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Saving of laws providing for acquisition of estates, etc.",
+    "titleI18n": {
+      "en": "Saving of laws providing for acquisition of estates, etc.",
+      "hi": "संपदाओं आदि के अर्जन के लिए उपबंध करने वाली विधियों की व्यावृत्ति",
+      "ta": "நிலவுடைமைகள் முதலியவற்றைக் கையகப்படுத்தும் சட்டங்களுக்கான காப்பு"
+    },
     "officialText": {
       "en": "(1) Notwithstanding anything contained in article 13, no law providing for— (a) the acquisition by the State of any estate or of any rights therein or the extinguishment or modification of any such rights, or (b) the taking over of the management of any property by the State for a limited period either in the public interest or in order to secure the proper management of the property, or (c) the amalgamation of two or more corporations either in the public interest or in order to secure the proper management of any of the corporations, or (d) the extinguishment or modification of any rights of managing agents, secretaries and treasurers, managing directors, directors or managers of corporations, or of any voting rights of shareholders thereof, or (e) the extinguishment or modification of any rights accruing by virtue of any agreement, lease or licence for the purpose of searching for, or winning, any mineral or mineral oil, or the premature termination or cancellation of any such agreement, lease or licence, shall be deemed to be void on the ground that it is inconsistent with, or takes away or abridges any of the rights conferred by article 14 or article 19: Provided that where such law is a law made by the Legislature of a State, the provisions of this article shall not apply thereto unless such law, having been reserved for the consideration of the President, has received his assent: Provided further that where any law makes any provision for the acquisition by the State of any estate and where any land comprised therein is held by a person under his personal cultivation, it shall not be lawful for the State to acquire any portion of such land as is within the ceiling limit applicable to him under any law for the time being in force or any building or structure standing thereon or appurtenant thereto, unless the law relating to the acquisition of such land, building or structure, provides for payment of compensation at a rate which shall not be less than the market value thereof. (2) In this article,— (a) the expression \"estate\" shall, in relation to any local area, have the same meaning as that expression or its local equivalent has in the existing law relating to land tenures in force in that area and shall also include— (i) any jagir, inam or muafi or other similar grant and in the States of Tamil Nadu and Kerala, any janmam right; (ii) any land held under ryotwari settlement; (iii) any land held or let for purposes of agriculture or for purposes ancillary thereto, including waste land, forest land, land for pasture or sites of buildings and other structures occupied by cultivators of land, agricultural labourers and village artisans; (b) the expression \"rights\", in relation to an estate, shall include any rights vesting in a proprietor, sub-proprietor, under-proprietor, tenure-holder, raiyat, under-raiyat or other intermediary and any rights or privileges in respect of land revenue.",
       "hi": null,
@@ -1458,6 +1568,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Validation of certain Acts and Regulations",
+    "titleI18n": {
+      "en": "Validation of certain Acts and Regulations",
+      "hi": "कुछ अधिनियमों और विनियमों का विधिमान्यकरण",
+      "ta": "சில சட்டங்கள் மற்றும் ஒழுங்குமுறைகளுக்குச் செல்லுபடியாக்கம்"
+    },
     "officialText": {
       "en": "Without prejudice to the generality of the provisions contained in article 31A, none of the Acts and Regulations specified in the Ninth Schedule nor any of the provisions thereof shall be deemed to be void, or ever to have become void, on the ground that such Act, Regulation or provision is inconsistent with, or takes away or abridges any of the rights conferred by, any provisions of this Part, and notwithstanding any judgment, decree or order of any court or Tribunal to the contrary, each of the said Acts and Regulations shall, subject to the power of any competent Legislature to repeal or amend it, continue in force.",
       "hi": null,
@@ -1524,6 +1639,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Saving of laws giving effect to certain directive principles",
+    "titleI18n": {
+      "en": "Saving of laws giving effect to certain directive principles",
+      "hi": "कुछ निदेशक तत्वों को प्रभावी करने वाली विधियों की व्यावृत्ति",
+      "ta": "சில வழிகாட்டு நெறிமுறைகளைச் செயல்படுத்தும் சட்டங்களுக்கான காப்பு"
+    },
     "officialText": {
       "en": "Notwithstanding anything contained in article 13, no law giving effect to the policy of the State towards securing all or any of the principles laid down in Part IV shall be deemed to be void on the ground that it is inconsistent with, or takes away or abridges any of the rights conferred by article 14 or article 19; and no law containing a declaration that it is for giving effect to such policy shall be called in question in any court on the ground that it does not give effect to such policy: Provided that where such law is made by the Legislature of a State, the provisions of this article shall not apply thereto unless such law, having been reserved for the consideration of the President, has received his assent.",
       "hi": null,
@@ -1590,6 +1710,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Remedies for enforcement of rights conferred by this Part",
+    "titleI18n": {
+      "en": "Remedies for enforcement of rights conferred by this Part",
+      "hi": "इस भाग द्वारा प्रदत्त अधिकारों को प्रवर्तित कराने के लिए उपचार",
+      "ta": "இப்பகுதி வழங்கும் உரிமைகளை நிலைநாட்டுவதற்கான தீர்வுகள்"
+    },
     "officialText": {
       "en": "(1) The right to move the Supreme Court by appropriate proceedings for the enforcement of the rights conferred by this Part is guaranteed. (2) The Supreme Court shall have power to issue directions or orders or writs, including writs in the nature of habeas corpus, mandamus, prohibition, quo warranto and certiorari, whichever may be appropriate, for the enforcement of any of the rights conferred by this Part. (3) Without prejudice to the powers conferred on the Supreme Court by clauses (1) and (2), Parliament may by law empower any other court to exercise within the local limits of its jurisdiction all or any of the powers exercisable by the Supreme Court under clause (2). (4) The right guaranteed by this article shall not be suspended except as otherwise provided for by this Constitution.",
       "hi": null,
@@ -1656,6 +1781,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Power of Parliament to modify the rights conferred by this Part in their application to Forces, etc.",
+    "titleI18n": {
+      "en": "Power of Parliament to modify the rights conferred by this Part in their application to Forces, etc.",
+      "hi": "इस भाग द्वारा प्रदत्त अधिकारों का बलों आदि को लागू होने में उपांतरण करने की संसद की शक्ति",
+      "ta": "இப்பகுதி உரிமைகளைப் படைகள் முதலியவற்றுக்குப் பொருந்தும்போது மாற்றியமைக்க நாடாளுமன்றத்தின் அதிகாரம்"
+    },
     "officialText": {
       "en": "Parliament may, by law, determine to what extent any of the rights conferred by this Part shall, in their application to,— (a) the members of the Armed Forces; or (b) the members of the Forces charged with the maintenance of public order; or (c) persons employed in any bureau or other organisation established by the State for purposes of intelligence or counter intelligence; or (d) person employed in, or in connection with, the telecommunication systems set up for the purposes of any Force, bureau or organisation referred to in clauses (a) to (c), be restricted or abrogated so as to ensure the proper discharge of their duties and the maintenance of discipline among them.",
       "hi": null,
@@ -1722,6 +1852,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Restriction on rights conferred by this Part while martial law is in force in any area",
+    "titleI18n": {
+      "en": "Restriction on rights conferred by this Part while martial law is in force in any area",
+      "hi": "जब किसी क्षेत्र में सेना विधि प्रवृत्त है तब इस भाग द्वारा प्रदत्त अधिकारों पर निर्बंधन",
+      "ta": "ஒரு பகுதியில் இராணுவச் சட்டம் அமலில் இருக்கும்போது இப்பகுதி உரிமைகளுக்கான கட்டுப்பாடு"
+    },
     "officialText": {
       "en": "Notwithstanding anything in the foregoing provisions of this Part, Parliament may by law indemnify any person in the service of the Union or of a State or any other person in respect of any act done by him in connection with the maintenance or restoration of order in any area within the territory of India where martial law was in force or validate any sentence passed, punishment inflicted, forfeiture ordered or other act done under martial law in such area.",
       "hi": null,
@@ -1788,6 +1923,11 @@
     "partTitle": "Fundamental Rights",
     "category": "Fundamental Rights",
     "title": "Legislation to give effect to the provisions of this Part",
+    "titleI18n": {
+      "en": "Legislation to give effect to the provisions of this Part",
+      "hi": "इस भाग के उपबंधों को प्रभावी करने के लिए विधान",
+      "ta": "இப்பகுதியின் விதிகளைச் செயல்படுத்துவதற்கான சட்டமியற்றல்"
+    },
     "officialText": {
       "en": "Notwithstanding anything in this Constitution,— (a) Parliament shall have, and the Legislature of a State shall not have, power to make laws— (i) with respect to any of the matters which under clause (3) of article 16, clause (3) of article 32, article 33 and article 34 may be provided for by law made by Parliament; and (ii) for prescribing punishment for those acts which are declared to be offences under this Part, and Parliament shall, as soon as may be after the commencement of this Constitution, make laws for prescribing punishment for the acts referred to in sub-clause (ii); (b) any law in force immediately before the commencement of this Constitution in the territory of India with respect to any of the matters referred to in sub-clause (i) of clause (a) or providing for punishment for any act referred to in sub-clause (ii) of that clause shall, subject to the terms thereof and to any adaptations and modifications that may be made therein under article 372, continue in force until altered or repealed or amended by Parliament. Explanation.—In this article, the expression \"law in force\" has the same meaning as in article 372.",
       "hi": null,
@@ -1854,6 +1994,11 @@
     "partTitle": "Directive Principles of State Policy",
     "category": "Directive Principles",
     "title": "Definition",
+    "titleI18n": {
+      "en": "Definition",
+      "hi": "परिभाषा",
+      "ta": "வரையறை"
+    },
     "officialText": {
       "en": "36. Definition.—In this Part, unless the context otherwise requires, \"the State\" has the same meaning as in Part III.",
       "hi": null,
@@ -1920,6 +2065,11 @@
     "partTitle": "Directive Principles of State Policy",
     "category": "Directive Principles",
     "title": "Application of the principles contained in this Part",
+    "titleI18n": {
+      "en": "Application of the principles contained in this Part",
+      "hi": "इस भाग में अंतर्विष्ट तत्वों का लागू होना",
+      "ta": "இப்பகுதியில் உள்ள நெறிமுறைகளின் பொருந்துகை"
+    },
     "officialText": {
       "en": "37. Application of the principles contained in this Part.—The provisions contained in this Part shall not be enforceable by any court, but the principles therein laid down are nevertheless fundamental in the governance of the country and it shall be the duty of the State to apply these principles in making laws.",
       "hi": null,
@@ -1986,6 +2136,11 @@
     "partTitle": "Directive Principles of State Policy",
     "category": "Directive Principles",
     "title": "State to secure a social order for the promotion of welfare of the people",
+    "titleI18n": {
+      "en": "State to secure a social order for the promotion of welfare of the people",
+      "hi": "राज्य लोक कल्याण की अभिवृद्धि के लिए सामाजिक व्यवस्था बनाएगा",
+      "ta": "மக்கள் நலனை மேம்படுத்தச் சமூக ஒழுங்கை அரசு உறுதிசெய்தல்"
+    },
     "officialText": {
       "en": "38. State to secure a social order for the promotion of welfare of the people.—(1) The State shall strive to promote the welfare of the people by securing and protecting as effectively as it may a social order in which justice, social, economic and political, shall inform all the institutions of the national life. (2) The State shall, in particular, strive to minimise the inequalities in income, and endeavour to eliminate inequalities in status, facilities and opportunities, not only amongst individuals but also amongst groups of people residing in different areas or engaged in different vocations.",
       "hi": null,
@@ -2052,6 +2207,11 @@
     "partTitle": "Directive Principles of State Policy",
     "category": "Directive Principles",
     "title": "Certain principles of policy to be followed by the State",
+    "titleI18n": {
+      "en": "Certain principles of policy to be followed by the State",
+      "hi": "राज्य द्वारा अनुसरणीय कुछ नीति तत्व",
+      "ta": "அரசு பின்பற்ற வேண்டிய சில கொள்கை நெறிமுறைகள்"
+    },
     "officialText": {
       "en": "39. Certain principles of policy to be followed by the State.—The State shall, in particular, direct its policy towards securing— (a) that the citizens, men and women equally, have the right to an adequate means of livelihood; (b) that the ownership and control of the material resources of the community are so distributed as best to subserve the common good; (c) that the operation of the economic system does not result in the concentration of wealth and means of production to the common detriment; (d) that there is equal pay for equal work for both men and women; (e) that the health and strength of workers, men and women, and the tender age of children are not abused and that citizens are not forced by economic necessity to enter avocations unsuited to their age or strength; (f) that children are given opportunities and facilities to develop in a healthy manner and in conditions of freedom and dignity and that childhood and youth are protected against exploitation and against moral and material abandonment.",
       "hi": null,
@@ -2118,6 +2278,11 @@
     "partTitle": "Directive Principles of State Policy",
     "category": "Directive Principles",
     "title": "Equal justice and free legal aid",
+    "titleI18n": {
+      "en": "Equal justice and free legal aid",
+      "hi": "समान न्याय और निःशुल्क विधिक सहायता",
+      "ta": "சம நீதி மற்றும் இலவச சட்ட உதவி"
+    },
     "officialText": {
       "en": "39A. Equal justice and free legal aid.—The State shall secure that the operation of the legal system promotes justice, on a basis of equal opportunity, and shall, in particular, provide free legal aid, by suitable legislation or schemes or in any other way, to ensure that opportunities for securing justice are not denied to any citizen by reason of economic or other disabilities.",
       "hi": null,
@@ -2184,6 +2349,11 @@
     "partTitle": "Directive Principles of State Policy",
     "category": "Directive Principles",
     "title": "Organisation of village panchayats",
+    "titleI18n": {
+      "en": "Organisation of village panchayats",
+      "hi": "ग्राम पंचायतों का संगठन",
+      "ta": "கிராமப் பஞ்சாயத்துகளை அமைத்தல்"
+    },
     "officialText": {
       "en": "40. Organisation of village panchayats.—The State shall take steps to organise village panchayats and endow them with such powers and authority as may be necessary to enable them to function as units of self-government.",
       "hi": null,
@@ -2250,6 +2420,11 @@
     "partTitle": "Directive Principles of State Policy",
     "category": "Directive Principles",
     "title": "Right to work, to education and to public assistance in certain cases",
+    "titleI18n": {
+      "en": "Right to work, to education and to public assistance in certain cases",
+      "hi": "कुछ दशाओं में काम, शिक्षा और लोक सहायता पाने का अधिकार",
+      "ta": "சில சூழல்களில் வேலை, கல்வி மற்றும் பொது உதவி பெறும் உரிமை"
+    },
     "officialText": {
       "en": "41. Right to work, to education and to public assistance in certain cases.—The State shall, within the limits of its economic capacity and development, make effective provision for securing the right to work, to education and to public assistance in cases of unemployment, old age, sickness and disablement, and in other cases of undeserved want.",
       "hi": null,
@@ -2316,6 +2491,11 @@
     "partTitle": "Directive Principles of State Policy",
     "category": "Directive Principles",
     "title": "Provision for just and humane conditions of work and maternity relief",
+    "titleI18n": {
+      "en": "Provision for just and humane conditions of work and maternity relief",
+      "hi": "काम की न्यायसंगत और मानवोचित दशाओं का तथा प्रसूति सहायता का उपबंध",
+      "ta": "நியாயமான, மனிதாபிமான வேலைச் சூழல் மற்றும் மகப்பேறு உதவி"
+    },
     "officialText": {
       "en": "42. Provision for just and humane conditions of work and maternity relief.—The State shall make provision for securing just and humane conditions of work and for maternity relief.",
       "hi": null,
@@ -2382,6 +2562,11 @@
     "partTitle": "Directive Principles of State Policy",
     "category": "Directive Principles",
     "title": "Living wage, etc., for workers",
+    "titleI18n": {
+      "en": "Living wage, etc., for workers",
+      "hi": "कर्मकारों के लिए निर्वाह मजदूरी आदि",
+      "ta": "தொழிலாளர்களுக்கு வாழ்க்கை ஊதியம் முதலியன"
+    },
     "officialText": {
       "en": "43. Living wage, etc., for workers.—The State shall endeavour to secure, by suitable legislation or economic organisation or in any other way, to all workers, agricultural, industrial or otherwise, work, a living wage, conditions of work ensuring a decent standard of life and full enjoyment of leisure and social and cultural opportunities and, in particular, the State shall endeavour to promote cottage industries on an individual or co-operative basis in rural areas.",
       "hi": null,
@@ -2448,6 +2633,11 @@
     "partTitle": "Directive Principles of State Policy",
     "category": "Directive Principles",
     "title": "Participation of workers in management of industries",
+    "titleI18n": {
+      "en": "Participation of workers in management of industries",
+      "hi": "उद्योगों के प्रबंध में कर्मकारों का भाग लेना",
+      "ta": "தொழில் நிர்வாகத்தில் தொழிலாளர் பங்கேற்பு"
+    },
     "officialText": {
       "en": "43A. Participation of workers in management of industries.—The State shall take steps, by suitable legislation or in any other way, to secure the participation of workers in the management of undertakings, establishments or other organisations engaged in any industry.",
       "hi": null,
@@ -2514,6 +2704,11 @@
     "partTitle": "Directive Principles of State Policy",
     "category": "Directive Principles",
     "title": "Promotion of co-operative societies",
+    "titleI18n": {
+      "en": "Promotion of co-operative societies",
+      "hi": "सहकारी सोसाइटियों का संवर्धन",
+      "ta": "கூட்டுறவுச் சங்கங்களை ஊக்குவித்தல்"
+    },
     "officialText": {
       "en": "43B. Promotion of co-operative societies.—The State shall endeavour to promote voluntary formation, autonomous functioning, democratic control and professional management of co-operative societies.",
       "hi": null,
@@ -2580,6 +2775,11 @@
     "partTitle": "Directive Principles of State Policy",
     "category": "Directive Principles",
     "title": "Uniform civil code for the citizens",
+    "titleI18n": {
+      "en": "Uniform civil code for the citizens",
+      "hi": "नागरिकों के लिए एक समान सिविल संहिता",
+      "ta": "குடிமக்களுக்குப் பொது உரிமையியல் சட்டம்"
+    },
     "officialText": {
       "en": "44. Uniform civil code for the citizens.—The State shall endeavour to secure for the citizens a uniform civil code throughout the territory of India.",
       "hi": null,
@@ -2646,6 +2846,11 @@
     "partTitle": "Directive Principles of State Policy",
     "category": "Directive Principles",
     "title": "Provision for early childhood care and education to children below the age of six years",
+    "titleI18n": {
+      "en": "Provision for early childhood care and education to children below the age of six years",
+      "hi": "छह वर्ष से कम आयु के बालकों के लिए प्रारंभिक बाल्यावस्था देखरेख और शिक्षा का उपबंध",
+      "ta": "ஆறு வயதுக்குட்பட்ட குழந்தைகளுக்கு இளம்பருவப் பராமரிப்பு மற்றும் கல்வி"
+    },
     "officialText": {
       "en": "45. Provision for early childhood care and education to children below the age of six years.—The State shall endeavour to provide early childhood care and education for all children until they complete the age of six years.",
       "hi": null,
@@ -2712,6 +2917,11 @@
     "partTitle": "Directive Principles of State Policy",
     "category": "Directive Principles",
     "title": "Promotion of educational and economic interests of Scheduled Castes, Scheduled Tribes and other weaker sections",
+    "titleI18n": {
+      "en": "Promotion of educational and economic interests of Scheduled Castes, Scheduled Tribes and other weaker sections",
+      "hi": "अनुसूचित जातियों, अनुसूचित जनजातियों और अन्य दुर्बल वर्गों के शिक्षा और अर्थ संबंधी हितों की अभिवृद्धि",
+      "ta": "பட்டியல் சாதியினர், பழங்குடியினர் மற்றும் நலிந்த பிரிவினரின் கல்வி, பொருளாதார நலன்களை மேம்படுத்துதல்"
+    },
     "officialText": {
       "en": "46. Promotion of educational and economic interests of Scheduled Castes, Scheduled Tribes and other weaker sections.—The State shall promote with special care the educational and economic interests of the weaker sections of the people, and, in particular, of the Scheduled Castes and the Scheduled Tribes, and shall protect them from social injustice and all forms of exploitation.",
       "hi": null,
@@ -2778,6 +2988,11 @@
     "partTitle": "Directive Principles of State Policy",
     "category": "Directive Principles",
     "title": "Duty of the State to raise the level of nutrition and the standard of living and to improve public health",
+    "titleI18n": {
+      "en": "Duty of the State to raise the level of nutrition and the standard of living and to improve public health",
+      "hi": "पोषाहार स्तर और जीवन स्तर को ऊँचा करने तथा लोक स्वास्थ्य का सुधार करने का राज्य का कर्तव्य",
+      "ta": "ஊட்டச்சத்து, வாழ்க்கைத் தரத்தை உயர்த்தி பொதுச் சுகாதாரத்தை மேம்படுத்தும் அரசின் கடமை"
+    },
     "officialText": {
       "en": "47. Duty of the State to raise the level of nutrition and the standard of living and to improve public health.—The State shall regard the raising of the level of nutrition and the standard of living of its people and the improvement of public health as among its primary duties and, in particular, the State shall endeavour to bring about prohibition of the consumption except for medicinal purposes of intoxicating drinks and of drugs which are injurious to health.",
       "hi": null,
@@ -2844,6 +3059,11 @@
     "partTitle": "Directive Principles of State Policy",
     "category": "Directive Principles",
     "title": "Organisation of agriculture and animal husbandry",
+    "titleI18n": {
+      "en": "Organisation of agriculture and animal husbandry",
+      "hi": "कृषि और पशुपालन का संगठन",
+      "ta": "வேளாண்மை மற்றும் கால்நடை வளர்ப்பை ஒழுங்கமைத்தல்"
+    },
     "officialText": {
       "en": "48. Organisation of agriculture and animal husbandry.—The State shall endeavour to organise agriculture and animal husbandry on modern and scientific lines and shall, in particular, take steps for preserving and improving the breeds, and prohibiting the slaughter, of cows and calves and other milch and draught cattle.",
       "hi": null,
@@ -2910,6 +3130,11 @@
     "partTitle": "Directive Principles of State Policy",
     "category": "Directive Principles",
     "title": "Protection and improvement of environment and safeguarding of forests and wild life",
+    "titleI18n": {
+      "en": "Protection and improvement of environment and safeguarding of forests and wild life",
+      "hi": "पर्यावरण का संरक्षण तथा संवर्धन और वन तथा वन्य जीवों की रक्षा",
+      "ta": "சுற்றுச்சூழலைப் பாதுகாத்து மேம்படுத்துதல், காடுகள் மற்றும் வனவிலங்குகளைக் காத்தல்"
+    },
     "officialText": {
       "en": "48A. Protection and improvement of environment and safeguarding of forests and wild life.—The State shall endeavour to protect and improve the environment and to safeguard the forests and wild life of the country.",
       "hi": null,
@@ -2976,6 +3201,11 @@
     "partTitle": "Directive Principles of State Policy",
     "category": "Directive Principles",
     "title": "Protection of monuments and places and objects of national importance",
+    "titleI18n": {
+      "en": "Protection of monuments and places and objects of national importance",
+      "hi": "राष्ट्रीय महत्व के संस्मारकों, स्थानों और वस्तुओं का संरक्षण",
+      "ta": "தேசிய முக்கியத்துவம் வாய்ந்த நினைவுச்சின்னங்கள், இடங்கள், பொருட்களின் பாதுகாப்பு"
+    },
     "officialText": {
       "en": "49. Protection of monuments and places and objects of national importance.—It shall be the obligation of the State to protect every monument or place or object of artistic or historic interest, declared by or under law made by Parliament to be of national importance, from spoliation, disfigurement, destruction, removal, disposal or export, as the case may be.",
       "hi": null,
@@ -3042,6 +3272,11 @@
     "partTitle": "Directive Principles of State Policy",
     "category": "Directive Principles",
     "title": "Separation of judiciary from executive",
+    "titleI18n": {
+      "en": "Separation of judiciary from executive",
+      "hi": "कार्यपालिका से न्यायपालिका का पृथक्करण",
+      "ta": "நிர்வாகத்திலிருந்து நீதித்துறையைப் பிரித்தல்"
+    },
     "officialText": {
       "en": "50. Separation of judiciary from executive.—The State shall take steps to separate the judiciary from the executive in the public services of the State.",
       "hi": null,
@@ -3108,6 +3343,11 @@
     "partTitle": "Directive Principles of State Policy",
     "category": "Directive Principles",
     "title": "Promotion of international peace and security",
+    "titleI18n": {
+      "en": "Promotion of international peace and security",
+      "hi": "अंतरराष्ट्रीय शांति और सुरक्षा की अभिवृद्धि",
+      "ta": "சர்வதேச அமைதி மற்றும் பாதுகாப்பை மேம்படுத்துதல்"
+    },
     "officialText": {
       "en": "51. Promotion of international peace and security.—The State shall endeavour to— (a) promote international peace and security; (b) maintain just and honourable relations between nations; (c) foster respect for international law and treaty obligations in the dealings of organised peoples with one another; and (d) encourage settlement of international disputes by arbitration.",
       "hi": null,
@@ -3174,6 +3414,11 @@
     "partTitle": "Fundamental Duties",
     "category": "Fundamental Duties",
     "title": "Respect the Constitution and its ideals",
+    "titleI18n": {
+      "en": "Respect the Constitution and its ideals",
+      "hi": "संविधान और उसके आदर्शों का आदर",
+      "ta": "அரசியலமைப்பையும் அதன் இலட்சியங்களையும் மதித்தல்"
+    },
     "officialText": {
       "en": "to abide by the Constitution and respect its ideals and institutions, the National Flag and the National Anthem;",
       "hi": null,
@@ -3240,6 +3485,11 @@
     "partTitle": "Fundamental Duties",
     "category": "Fundamental Duties",
     "title": "Cherish the ideals of the freedom struggle",
+    "titleI18n": {
+      "en": "Cherish the ideals of the freedom struggle",
+      "hi": "स्वतंत्रता संग्राम के आदर्शों को हृदय में संजोना",
+      "ta": "விடுதலைப் போராட்டத்தின் இலட்சியங்களைப் போற்றுதல்"
+    },
     "officialText": {
       "en": "to cherish and follow the noble ideals which inspired our national struggle for freedom;",
       "hi": null,
@@ -3306,6 +3556,11 @@
     "partTitle": "Fundamental Duties",
     "category": "Fundamental Duties",
     "title": "Uphold the sovereignty, unity and integrity of India",
+    "titleI18n": {
+      "en": "Uphold the sovereignty, unity and integrity of India",
+      "hi": "भारत की संप्रभुता, एकता और अखंडता की रक्षा",
+      "ta": "இந்தியாவின் இறையாண்மை, ஒற்றுமை, ஒருமைப்பாட்டைக் காத்தல்"
+    },
     "officialText": {
       "en": "to uphold and protect the sovereignty, unity and integrity of India;",
       "hi": null,
@@ -3372,6 +3627,11 @@
     "partTitle": "Fundamental Duties",
     "category": "Fundamental Duties",
     "title": "Defend the country and render national service",
+    "titleI18n": {
+      "en": "Defend the country and render national service",
+      "hi": "देश की रक्षा और राष्ट्र की सेवा",
+      "ta": "நாட்டைக் காத்தல், தேசிய சேவை செய்தல்"
+    },
     "officialText": {
       "en": "to defend the country and render national service when called upon to do so;",
       "hi": null,
@@ -3438,6 +3698,11 @@
     "partTitle": "Fundamental Duties",
     "category": "Fundamental Duties",
     "title": "Promote harmony and renounce practices against women's dignity",
+    "titleI18n": {
+      "en": "Promote harmony and renounce practices against women's dignity",
+      "hi": "समरसता बढ़ाना और स्त्रियों के सम्मान के विरुद्ध प्रथाओं का त्याग",
+      "ta": "நல்லிணக்கத்தை வளர்த்தல், பெண்களின் கண்ணியத்துக்கு எதிரான நடைமுறைகளைக் கைவிடுதல்"
+    },
     "officialText": {
       "en": "to promote harmony and the spirit of common brotherhood amongst all the people of India transcending religious, linguistic and regional or sectional diversities; to renounce practices derogatory to the dignity of women;",
       "hi": null,
@@ -3504,6 +3769,11 @@
     "partTitle": "Fundamental Duties",
     "category": "Fundamental Duties",
     "title": "Preserve the rich heritage of composite culture",
+    "titleI18n": {
+      "en": "Preserve the rich heritage of composite culture",
+      "hi": "समृद्ध सामासिक संस्कृति की विरासत का परिरक्षण",
+      "ta": "பன்முகக் கலாச்சாரத்தின் செழுமையான மரபைப் பேணுதல்"
+    },
     "officialText": {
       "en": "to value and preserve the rich heritage of our composite culture;",
       "hi": null,
@@ -3570,6 +3840,11 @@
     "partTitle": "Fundamental Duties",
     "category": "Fundamental Duties",
     "title": "Protect the environment and have compassion for living creatures",
+    "titleI18n": {
+      "en": "Protect the environment and have compassion for living creatures",
+      "hi": "पर्यावरण की रक्षा और प्राणिमात्र के प्रति दयाभाव",
+      "ta": "சுற்றுச்சூழலைக் காத்தல், உயிரினங்களிடம் இரக்கம் காட்டுதல்"
+    },
     "officialText": {
       "en": "to protect and improve the natural environment including forests, lakes, rivers and wild life, and to have compassion for living creatures;",
       "hi": null,
@@ -3636,6 +3911,11 @@
     "partTitle": "Fundamental Duties",
     "category": "Fundamental Duties",
     "title": "Develop scientific temper and spirit of inquiry",
+    "titleI18n": {
+      "en": "Develop scientific temper and spirit of inquiry",
+      "hi": "वैज्ञानिक दृष्टिकोण और ज्ञानार्जन की भावना का विकास",
+      "ta": "அறிவியல் மனப்பான்மையையும் ஆராயும் உணர்வையும் வளர்த்தல்"
+    },
     "officialText": {
       "en": "to develop the scientific temper, humanism and the spirit of inquiry and reform;",
       "hi": null,
@@ -3702,6 +3982,11 @@
     "partTitle": "Fundamental Duties",
     "category": "Fundamental Duties",
     "title": "Safeguard public property and abjure violence",
+    "titleI18n": {
+      "en": "Safeguard public property and abjure violence",
+      "hi": "सार्वजनिक संपत्ति की सुरक्षा और हिंसा से दूर रहना",
+      "ta": "பொதுச் சொத்தைப் பாதுகாத்தல், வன்முறையைக் கைவிடுதல்"
+    },
     "officialText": {
       "en": "to safeguard public property and to abjure violence;",
       "hi": null,
@@ -3768,6 +4053,11 @@
     "partTitle": "Fundamental Duties",
     "category": "Fundamental Duties",
     "title": "Strive towards excellence in all spheres",
+    "titleI18n": {
+      "en": "Strive towards excellence in all spheres",
+      "hi": "सभी क्षेत्रों में उत्कर्ष की ओर बढ़ने का प्रयास",
+      "ta": "எல்லாத் துறைகளிலும் சிறந்து விளங்க முயலுதல்"
+    },
     "officialText": {
       "en": "to strive towards excellence in all spheres of individual and collective activity so that the nation constantly rises to higher levels of endeavour and achievement;",
       "hi": null,
@@ -3834,6 +4124,11 @@
     "partTitle": "Fundamental Duties",
     "category": "Fundamental Duties",
     "title": "Provide education to your child between ages 6 and 14",
+    "titleI18n": {
+      "en": "Provide education to your child between ages 6 and 14",
+      "hi": "6 से 14 वर्ष की आयु के अपने बच्चे को शिक्षा के अवसर देना",
+      "ta": "6 முதல் 14 வயது வரையிலான உங்கள் குழந்தைக்குக் கல்வி வாய்ப்பு அளித்தல்"
+    },
     "officialText": {
       "en": "who is a parent or guardian to provide opportunities for education to his child or, as the case may be, ward between the age of six and fourteen years.",
       "hi": null,
@@ -3900,6 +4195,11 @@
     "partTitle": "The Union and its Territory",
     "category": "Other",
     "title": "Name and territory of the Union",
+    "titleI18n": {
+      "en": "Name and territory of the Union",
+      "hi": "संघ का नाम और राज्यक्षेत्र",
+      "ta": "ஒன்றியத்தின் பெயரும் ஆட்சிப்பரப்பும்"
+    },
     "officialText": {
       "en": "1. Name and territory of the Union.—(1) India, that is Bharat, shall be a Union of States.\n(2) The States and the territories thereof shall be as specified in the First Schedule.\n(3) The territory of India shall comprise—\n(a) the territories of the States;\n(b) the Union territories specified in the First Schedule; and\n(c) such other territories as may be acquired.",
       "hi": null,
@@ -3966,6 +4266,11 @@
     "partTitle": "Citizenship",
     "category": "Other",
     "title": "Citizenship at the commencement of the Constitution",
+    "titleI18n": {
+      "en": "Citizenship at the commencement of the Constitution",
+      "hi": "संविधान के प्रारंभ पर नागरिकता",
+      "ta": "அரசியலமைப்பு தொடக்கத்தின்போது குடியுரிமை"
+    },
     "officialText": {
       "en": "5. Citizenship at the commencement of the Constitution.—At the commencement of this Constitution, every person who has his domicile in the territory of India and—\n(a) who was born in the territory of India; or\n(b) either of whose parents was born in the territory of India; or\n(c) who has been ordinarily resident in the territory of India for not less than five years immediately preceding such commencement,\nshall be a citizen of India.",
       "hi": null,
@@ -4032,6 +4337,11 @@
     "partTitle": "Citizenship",
     "category": "Other",
     "title": "Parliament to regulate the right of citizenship by law",
+    "titleI18n": {
+      "en": "Parliament to regulate the right of citizenship by law",
+      "hi": "संसद द्वारा नागरिकता के अधिकार का विधि द्वारा विनियमन",
+      "ta": "குடியுரிமையைச் சட்டத்தின் மூலம் நெறிப்படுத்த நாடாளுமன்றத்தின் அதிகாரம்"
+    },
     "officialText": {
       "en": "11. Parliament to regulate the right of citizenship by law.—Nothing in the foregoing provisions of this Part shall derogate from the power of Parliament to make any provision with respect to the acquisition and termination of citizenship and all other matters relating to citizenship.",
       "hi": null,
@@ -4098,6 +4408,11 @@
     "partTitle": "The Union",
     "category": "Union Executive",
     "title": "The President of India",
+    "titleI18n": {
+      "en": "The President of India",
+      "hi": "भारत का राष्ट्रपति",
+      "ta": "இந்தியக் குடியரசுத் தலைவர்"
+    },
     "officialText": {
       "en": "52. The President of India.—There shall be a President of India.",
       "hi": null,
@@ -4164,6 +4479,11 @@
     "partTitle": "The Union",
     "category": "Union Executive",
     "title": "Executive power of the Union",
+    "titleI18n": {
+      "en": "Executive power of the Union",
+      "hi": "संघ की कार्यपालिका शक्ति",
+      "ta": "ஒன்றியத்தின் நிர்வாக அதிகாரம்"
+    },
     "officialText": {
       "en": "53. Executive power of the Union.—(1) The executive power of the Union shall be vested in the President and shall be exercised by him either directly or through officers subordinate to him in accordance with this Constitution.\n(2) Without prejudice to the generality of the foregoing provision, the supreme command of the Defence Forces of the Union shall be vested in the President and the exercise thereof shall be regulated by law.\n(3) Nothing in this article shall—\n(a) be deemed to transfer to the President any functions conferred by any existing law on the Government of any State or other authority; or\n(b) prevent Parliament from conferring by law functions on authorities other than the President.",
       "hi": null,
@@ -4230,6 +4550,11 @@
     "partTitle": "The Union",
     "category": "Union Executive",
     "title": "Procedure for impeachment of the President",
+    "titleI18n": {
+      "en": "Procedure for impeachment of the President",
+      "hi": "राष्ट्रपति पर महाभियोग चलाने की प्रक्रिया",
+      "ta": "குடியரசுத் தலைவர் மீதான பதவி நீக்கத் தீர்மான நடைமுறை"
+    },
     "officialText": {
       "en": "61. Procedure for impeachment of the President.—(1) When a President is to be impeached for violation of the Constitution, the charge shall be preferred by either House of Parliament.\n(2) No such charge shall be preferred unless—\n(a) the proposal to prefer such charge is contained in a resolution which has been moved after at least fourteen days' notice in writing signed by not less than one-fourth of the total number of members of the House has been given of their intention to move the resolution, and\n(b) such resolution has been passed by a majority of not less than two-thirds of the total membership of the House.\n(3) When a charge has been so preferred by either House of Parliament, the other House shall investigate the charge or cause the charge to be investigated and the President shall have the right to appear and to be represented at such investigation.\n(4) If as a result of the investigation a resolution is passed by a majority of not less than two-thirds of the total membership of the House by which the charge was investigated or caused to be investigated, declaring that the charge preferred against the President has been sustained, such resolution shall have the effect of removing the President from his office as from the date on which the resolution is so passed.",
       "hi": null,
@@ -4296,6 +4621,11 @@
     "partTitle": "The Union",
     "category": "Union Executive",
     "title": "Power of President to grant pardons",
+    "titleI18n": {
+      "en": "Power of President to grant pardons",
+      "hi": "क्षमा आदि की राष्ट्रपति की शक्ति",
+      "ta": "மன்னிப்பு வழங்கும் குடியரசுத் தலைவரின் அதிகாரம்"
+    },
     "officialText": {
       "en": "72. Power of President to grant pardons, etc., and to suspend, remit or commute sentences in certain cases.—(1) The President shall have the power to grant pardons, reprieves, respites or remissions of punishment or to suspend, remit or commute the sentence of any person convicted of any offence—\n(a) in all cases where the punishment or sentence is by a Court Martial;\n(b) in all cases where the punishment or sentence is for an offence against any law relating to a matter to which the executive power of the Union extends;\n(c) in all cases where the sentence is a sentence of death.\n(2) Nothing in sub-clause (a) of clause (1) shall affect the power to suspend, remit or commute a sentence of death exercisable by the Governor of a State under any law for the time being in force.\n(3) Nothing in sub-clause (c) of clause (1) shall affect the power to suspend, remit or commute a sentence of death exercisable by the Governor of a State under any law for the time being in force.",
       "hi": null,
@@ -4362,6 +4692,11 @@
     "partTitle": "The Union",
     "category": "Union Executive",
     "title": "Council of Ministers to aid and advise President",
+    "titleI18n": {
+      "en": "Council of Ministers to aid and advise President",
+      "hi": "राष्ट्रपति को सहायता और सलाह देने के लिए मंत्रिपरिषद्",
+      "ta": "குடியரசுத் தலைவருக்கு உதவி, ஆலோசனை வழங்க அமைச்சரவை"
+    },
     "officialText": {
       "en": "74. Council of Ministers to aid and advise President.—(1) There shall be a Council of Ministers with the Prime Minister at the head to aid and advise the President who shall, in the exercise of his functions, act in accordance with such advice:\nProvided that the President may require the Council of Ministers to reconsider such advice, either generally or otherwise, and the President shall act in accordance with the advice tendered after such reconsideration.\n(2) The question whether any, and if so what, advice was tendered by Ministers to the President shall not be inquired into in any court.",
       "hi": null,
@@ -4428,6 +4763,11 @@
     "partTitle": "The Union",
     "category": "Union Executive",
     "title": "Other provisions as to Ministers",
+    "titleI18n": {
+      "en": "Other provisions as to Ministers",
+      "hi": "मंत्रियों के बारे में अन्य उपबंध",
+      "ta": "அமைச்சர்கள் தொடர்பான பிற விதிகள்"
+    },
     "officialText": {
       "en": "75. Other provisions as to Ministers.—(1) The Prime Minister shall be appointed by the President and the other Ministers shall be appointed by the President on the advice of the Prime Minister.\n(1A) The total number of Ministers, including the Prime Minister, in the Council of Ministers shall not exceed fifteen per cent. of the total number of members of the House of the People.\n(1B) A member of either House of Parliament belonging to any political party who is disqualified for being a member of that House under paragraph 2 of the Tenth Schedule shall also be disqualified to be appointed as a Minister under clause (1) for duration of the period commencing from the date of his disqualification till the date on which the term of his office as such member would expire or where he contests any election to either House of Parliament before the expiry of such period, till the date on which he is declared elected, whichever is earlier.\n(2) The Ministers shall hold office during the pleasure of the President.\n(3) The Council of Ministers shall be collectively responsible to the House of the People.\n(4) Before a Minister enters upon his office, the President shall administer to him the oaths of office and of secrecy according to the forms set out for the purpose in the Third Schedule.\n(5) A Minister who for any period of six consecutive months is not a member of either House of Parliament shall at the expiration of that period cease to be a Minister.\n(6) The salaries and allowances of Ministers shall be such as Parliament may from time to time by law determine and, until Parliament so determines, shall be as specified in the Second Schedule.",
       "hi": null,
@@ -4494,6 +4834,11 @@
     "partTitle": "The Union",
     "category": "Union Executive",
     "title": "Attorney-General for India",
+    "titleI18n": {
+      "en": "Attorney-General for India",
+      "hi": "भारत का महान्यायवादी",
+      "ta": "இந்தியத் தலைமை வழக்கறிஞர் (அட்டர்னி ஜெனரல்)"
+    },
     "officialText": {
       "en": "76. Attorney-General for India.—(1) The President shall appoint a person who is qualified to be appointed a Judge of the Supreme Court to be Attorney-General for India.\n(2) It shall be the duty of the Attorney-General to give advice to the Government of India upon such legal matters, and to perform such other duties of a legal character, as may from time to time be referred or assigned to him by the President, and to discharge the functions conferred on him by or under this Constitution or any other law for the time being in force.\n(3) In the performance of his duties the Attorney-General shall have right of audience in all courts in the territory of India.\n(4) The Attorney-General shall hold office during the pleasure of the President, and shall receive such remuneration as the President may determine.",
       "hi": null,
@@ -4560,6 +4905,11 @@
     "partTitle": "The Union",
     "category": "Parliament",
     "title": "Constitution of Parliament",
+    "titleI18n": {
+      "en": "Constitution of Parliament",
+      "hi": "संसद का गठन",
+      "ta": "நாடாளுமன்றத்தின் அமைப்பு"
+    },
     "officialText": {
       "en": "79. Constitution of Parliament.—There shall be a Parliament for the Union which shall consist of the President and two Houses to be known respectively as the Council of States and the House of the People.",
       "hi": null,
@@ -4626,6 +4976,11 @@
     "partTitle": "The Union",
     "category": "Parliament",
     "title": "Composition of the Council of States (Rajya Sabha)",
+    "titleI18n": {
+      "en": "Composition of the Council of States (Rajya Sabha)",
+      "hi": "राज्य सभा की संरचना",
+      "ta": "மாநிலங்களவையின் (ராஜ்ய சபா) அமைப்பு"
+    },
     "officialText": {
       "en": "80. Composition of the Council of States.—(1) The Council of States shall consist of—\n(a) twelve members to be nominated by the President in accordance with the provisions of clause (3); and\n(b) not more than two hundred and thirty-eight representatives of the States and of the Union territories.\n(2) The allocation of seats in the Council of States to be filled by representatives of the States and of the Union territories shall be in accordance with the provisions in that behalf contained in the Fourth Schedule.\n(3) The members to be nominated by the President under sub-clause (a) of clause (1) shall consist of persons having special knowledge or practical experience in respect of such matters as the following, namely:—Literature, science, art and social service.\n(4) The representatives of each State in the Council of States shall be elected by the elected members of the Legislative Assembly of the State in accordance with the system of proportional representation by means of the single transferable vote.\n(5) The representatives of the Union territories in the Council of States shall be chosen in such manner as Parliament may by law prescribe.",
       "hi": null,
@@ -4692,6 +5047,11 @@
     "partTitle": "The Union",
     "category": "Parliament",
     "title": "Composition of the House of the People (Lok Sabha)",
+    "titleI18n": {
+      "en": "Composition of the House of the People (Lok Sabha)",
+      "hi": "लोक सभा की संरचना",
+      "ta": "மக்களவையின் (லோக் சபா) அமைப்பு"
+    },
     "officialText": {
       "en": "81. Composition of the House of the People.—(1) Subject to the provisions of article 331, the House of the People shall consist of—\n(a) not more than five hundred and thirty members chosen by direct election from territorial constituencies in the States, and\n(b) not more than twenty members to represent the Union territories, chosen in such manner as Parliament may by law provide.\n(2) For the purposes of sub-clause (a) of clause (1),—\n(a) there shall be allotted to each State a number of seats in the House of the People in such manner that the ratio between that number and the population of the State is, so far as practicable, the same for all States; and\n(b) each State shall be divided into territorial constituencies in such manner that the ratio between the population of each constituency and the number of seats allotted to it is, so far as practicable, the same throughout the State:\nProvided that the provisions of sub-clause (a) of this clause shall not be applicable for the purpose of allotment of seats in the House of the People to any State so long as the population of that State does not exceed six millions.\n(3) In this article, the expression “population” means the population as ascertained at the last preceding census of which the relevant figures have been published:\nProvided that the reference in this clause to the last preceding census of which the relevant figures have been published shall, until the relevant figures for the first census taken after the year 2026 have been published, be construed as a reference to the 2001 census.",
       "hi": null,
@@ -4758,6 +5118,11 @@
     "partTitle": "The Union",
     "category": "Parliament",
     "title": "Definition of Money Bills",
+    "titleI18n": {
+      "en": "Definition of Money Bills",
+      "hi": "धन विधेयक की परिभाषा",
+      "ta": "பண மசோதாவின் வரையறை"
+    },
     "officialText": {
       "en": "110. Definition of “Money Bills”.—(1) For the purposes of this Chapter, a Bill shall be deemed to be a Money Bill if it contains only provisions dealing with all or any of the following matters, namely:—\n(a) the imposition, abolition, remission, alteration or regulation of any tax;\n(b) the regulation of the borrowing of money or the giving of any guarantee by the Government of India, or the amendment of the law with respect to any financial obligations undertaken or to be undertaken by the Government of India;\n(c) the custody of the Consolidated Fund or the Contingency Fund of India, the payment of moneys into or the withdrawal of moneys from any such Fund;\n(d) the appropriation of moneys out of the Consolidated Fund of India;\n(e) the declaring of any expenditure to be expenditure charged on the Consolidated Fund of India or the increasing of the amount of any such expenditure;\n(f) the receipt of money on account of the Consolidated Fund of India or the public account of India or the custody or issue of such money or the audit of the accounts of the Union or of a State; or\n(g) any matter incidental to any of the matters specified in sub-clauses (a) to (f).\n(2) A Bill shall not be deemed to be a Money Bill by reason only that it provides for the imposition of fines or other pecuniary penalties, or for the demand or payment of fees for licences or fees for services rendered, or by reason that it provides for the imposition, abolition, remission, alteration or regulation of any tax by any local authority or body for local purposes.\n(3) If any question arises whether a Bill is a Money Bill or not, the decision of the Speaker of the House of the People thereon shall be final.\n(4) There shall be endorsed on every Money Bill when it is transmitted to the Council of States under article 109, and when it is presented to the President for assent under article 111, the certificate of the Speaker of the House of the People signed by him that it is a Money Bill.",
       "hi": null,
@@ -4824,6 +5189,11 @@
     "partTitle": "The Union",
     "category": "Parliament",
     "title": "Assent to Bills",
+    "titleI18n": {
+      "en": "Assent to Bills",
+      "hi": "विधेयकों पर अनुमति",
+      "ta": "மசோதாக்களுக்கு ஒப்புதல்"
+    },
     "officialText": {
       "en": "111. Assent to Bills.—When a Bill has been passed by the Houses of Parliament, it shall be presented to the President, and the President shall declare either that he assents to the Bill, or that he withholds assent therefrom:\nProvided that the President may, as soon as possible after the presentation to him of a Bill for assent, return the Bill if it is not a Money Bill to the Houses with a message requesting that they will reconsider the Bill or any specified provisions thereof and, in particular, will consider the desirability of introducing any such amendments as he may recommend in his message and, when a Bill is so returned, the Houses shall reconsider the Bill accordingly, and if the Bill is passed again by the Houses with or without amendment and presented to the President for assent, the President shall not withhold assent therefrom.",
       "hi": null,
@@ -4890,6 +5260,11 @@
     "partTitle": "The Union",
     "category": "Parliament",
     "title": "Annual Financial Statement (the Budget)",
+    "titleI18n": {
+      "en": "Annual Financial Statement (the Budget)",
+      "hi": "वार्षिक वित्तीय विवरण (बजट)",
+      "ta": "ஆண்டு நிதி அறிக்கை (பட்ஜெட்)"
+    },
     "officialText": {
       "en": "112. Annual financial statement.—(1) The President shall in respect of every financial year cause to be laid before both the Houses of Parliament a statement of the estimated receipts and expenditure of the Government of India for that year, in this Part referred to as the “annual financial statement”.\n(2) The estimates of expenditure embodied in the annual financial statement shall show separately—\n(a) the sums required to meet expenditure described by this Constitution as expenditure charged upon the Consolidated Fund of India; and\n(b) the sums required to meet other expenditure proposed to be made from the Consolidated Fund of India,\nand shall distinguish expenditure on revenue account from other expenditure.\n(3) The following expenditure shall be expenditure charged on the Consolidated Fund of India—\n(a) the emoluments and allowances of the President and other expenditure relating to his office;\n(b) the salaries and allowances of the Chairman and the Deputy Chairman of the Council of States and the Speaker and the Deputy Speaker of the House of the People;\n(c) debt charges for which the Government of India is liable including interest, sinking fund charges and redemption charges, and other expenditure relating to the raising of loans and the service and redemption of debt;\n(d) (i) the salaries, allowances and pensions payable to or in respect of Judges of the Supreme Court;\n(ii) the pensions payable to or in respect of Judges of the Federal Court;\n(iii) the pensions payable to or in respect of Judges of any High Court which exercises jurisdiction in relation to any area included in the territory of India or which exercises functions before the commencement of this Constitution in relation to any Governor's Province;\n(e) the salary, allowances and pension payable to or in respect of the Comptroller and Auditor-General of India;\n(f) any sums required to satisfy any judgment, decree or award of any court or arbitral tribunal;\n(g) any other expenditure declared by this Constitution or by Parliament by law to be so charged.",
       "hi": null,
@@ -4956,6 +5331,11 @@
     "partTitle": "The Union",
     "category": "Union Executive",
     "title": "Power of President to promulgate Ordinances",
+    "titleI18n": {
+      "en": "Power of President to promulgate Ordinances",
+      "hi": "अध्यादेश प्रख्यापित करने की राष्ट्रपति की शक्ति",
+      "ta": "அவசரச் சட்டம் பிறப்பிக்கும் குடியரசுத் தலைவரின் அதிகாரம்"
+    },
     "officialText": {
       "en": "123. Power of President to promulgate Ordinances during recess of Parliament.—(1) If at any time, except when both Houses of Parliament are in session, the President is satisfied that circumstances exist which render it necessary for him to take immediate action, he may promulgate such Ordinances as the circumstances appear to him to require.\n(2) An Ordinance promulgated under this article shall have the same force and effect as an Act of Parliament, but every such Ordinance—\n(a) shall be laid before both Houses of Parliament and shall cease to operate at the expiration of six weeks from the reassembly of Parliament, or, if before the expiration of that period resolutions disapproving it are passed by both Houses, upon the passing of the second of those resolutions; and\n(b) may be withdrawn at any time by the President.\nExplanation.—Where the Houses of Parliament are summoned to reassemble on different dates, the period of six weeks shall be reckoned from the later of those dates for the purposes of this clause.\n(3) If and so far as an Ordinance under this article makes any provision which Parliament would not under this Constitution be competent to enact, it shall be void.",
       "hi": null,
@@ -5022,6 +5402,11 @@
     "partTitle": "The Union",
     "category": "Judiciary",
     "title": "Establishment and constitution of the Supreme Court",
+    "titleI18n": {
+      "en": "Establishment and constitution of the Supreme Court",
+      "hi": "उच्चतम न्यायालय की स्थापना और गठन",
+      "ta": "உச்ச நீதிமன்றத்தின் நிறுவுதலும் அமைப்பும்"
+    },
     "officialText": {
       "en": "124. Establishment and constitution of Supreme Court.—(1) There shall be a Supreme Court of India consisting of a Chief Justice of India and, until Parliament by law prescribes a larger number, of not more than seven other Judges.\n(2) Every Judge of the Supreme Court shall be appointed by the President by warrant under his hand and seal after consultation with such of the Judges of the Supreme Court and of the High Courts in the States as the President may deem necessary for the purpose and shall hold office until he attains the age of sixty-five years:\nProvided that in the case of appointment of a Judge other than the Chief Justice, the Chief Justice of India shall always be consulted:\nProvided further that—\n(a) a Judge may, by writing under his hand addressed to the President, resign his office;\n(b) a Judge may be removed from his office in the manner provided in clause (4).\n(2A) The age of a Judge of the Supreme Court shall be determined by such authority and in such manner as Parliament may by law provide.\n(3) A person shall not be qualified for appointment as a Judge of the Supreme Court unless he is a citizen of India and—\n(a) has been for at least five years a Judge of a High Court or of two or more such Courts in succession; or\n(b) has been for at least ten years an advocate of a High Court or of two or more such Courts in succession; or\n(c) is, in the opinion of the President, a distinguished jurist.\nExplanation I.—In this clause “High Court” means a High Court which exercises, or which at any time before the commencement of this Constitution exercised, jurisdiction in any part of the territory of India.\nExplanation II.—In computing for the purpose of this clause the period during which a person has been an advocate, any period during which a person has held judicial office not inferior to that of a district judge after he became an advocate shall be included.\n(4) A Judge of the Supreme Court shall not be removed from his office except by an order of the President passed after an address by each House of Parliament supported by a majority of the total membership of that House and by a majority of not less than two-thirds of the members of that House present and voting has been presented to the President in the same session for such removal on the ground of proved misbehaviour or incapacity.\n(5) Parliament may by law regulate the procedure for the presentation of an address and for the investigation and proof of the misbehaviour or incapacity of a Judge under clause (4).\n(6) Every person appointed to be a Judge of the Supreme Court shall, before he enters upon his office, make and subscribe before the President, or some person appointed in that behalf by him, an oath or affirmation according to the form set out for the purpose in the Third Schedule.\n(7) No person who has held office as a Judge of the Supreme Court shall plead or act in any court or before any authority within the territory of India.",
       "hi": null,
@@ -5088,6 +5473,11 @@
     "partTitle": "The Union",
     "category": "Judiciary",
     "title": "Original jurisdiction of the Supreme Court",
+    "titleI18n": {
+      "en": "Original jurisdiction of the Supreme Court",
+      "hi": "उच्चतम न्यायालय की आरंभिक अधिकारिता",
+      "ta": "உச்ச நீதிமன்றத்தின் மூல அதிகார வரம்பு"
+    },
     "officialText": {
       "en": "131. Original jurisdiction of the Supreme Court.—Subject to the provisions of this Constitution, the Supreme Court shall, to the exclusion of any other court, have original jurisdiction in any dispute—\n(a) between the Government of India and one or more States; or\n(b) between the Government of India and any State or States on one side and one or more other States on the other; or\n(c) between two or more States,\nif and in so far as the dispute involves any question (whether of law or fact) on which the existence or extent of a legal right depends:\nProvided that the said jurisdiction shall not extend to a dispute arising out of any treaty, agreement, covenant, engagement, sanad or other similar instrument which, having been entered into or executed before the commencement of this Constitution, continues in operation after such commencement, or which provides that the said jurisdiction shall not extend to such a dispute.",
       "hi": null,
@@ -5154,6 +5544,11 @@
     "partTitle": "The Union",
     "category": "Judiciary",
     "title": "Special leave to appeal by the Supreme Court",
+    "titleI18n": {
+      "en": "Special leave to appeal by the Supreme Court",
+      "hi": "अपील के लिए उच्चतम न्यायालय की विशेष इजाजत",
+      "ta": "மேல்முறையீட்டுக்கு உச்ச நீதிமன்றத்தின் சிறப்பு அனுமதி"
+    },
     "officialText": {
       "en": "136. Special leave to appeal by the Supreme Court.—(1) Notwithstanding anything in this Chapter, the Supreme Court may, in its discretion, grant special leave to appeal from any judgment, decree, determination, sentence or order in any cause or matter passed or made by any court or tribunal in the territory of India.\n(2) Nothing in clause (1) shall apply to any judgment, determination, sentence or order passed or made by any court or tribunal constituted by or under any law relating to the Armed Forces.",
       "hi": null,
@@ -5220,6 +5615,11 @@
     "partTitle": "The Union",
     "category": "Judiciary",
     "title": "Law declared by Supreme Court to be binding on all courts",
+    "titleI18n": {
+      "en": "Law declared by Supreme Court to be binding on all courts",
+      "hi": "उच्चतम न्यायालय द्वारा घोषित विधि का सभी न्यायालयों पर आबद्धकर होना",
+      "ta": "உச்ச நீதிமன்றம் அறிவிக்கும் சட்டம் எல்லா நீதிமன்றங்களையும் கட்டுப்படுத்தும்"
+    },
     "officialText": {
       "en": "141. Law declared by Supreme Court to be binding on all courts.—The law declared by the Supreme Court shall be binding on all courts within the territory of India.",
       "hi": null,
@@ -5286,6 +5686,11 @@
     "partTitle": "The Union",
     "category": "Judiciary",
     "title": "Power of President to consult the Supreme Court",
+    "titleI18n": {
+      "en": "Power of President to consult the Supreme Court",
+      "hi": "उच्चतम न्यायालय से परामर्श करने की राष्ट्रपति की शक्ति",
+      "ta": "உச்ச நீதிமன்றத்தின் கருத்தைக் கேட்கும் குடியரசுத் தலைவரின் அதிகாரம்"
+    },
     "officialText": {
       "en": "143. Power of President to consult Supreme Court.—(1) If at any time it appears to the President that a question of law or fact has arisen, or is likely to arise, which is of such a nature and of such public importance that it is expedient to obtain the opinion of the Supreme Court upon it, he may refer the question to that Court for consideration and the Court may, after such hearing as it thinks fit, report to the President its opinion thereon.\n(2) The President may, notwithstanding anything in the proviso to article 131, refer a dispute of the kind mentioned in the said proviso to the Supreme Court for opinion and the Supreme Court shall, after such hearing as it thinks fit, report to the President its opinion thereon.",
       "hi": null,
@@ -5352,6 +5757,11 @@
     "partTitle": "The Union",
     "category": "Finance",
     "title": "Comptroller and Auditor-General of India",
+    "titleI18n": {
+      "en": "Comptroller and Auditor-General of India",
+      "hi": "भारत का नियंत्रक-महालेखापरीक्षक",
+      "ta": "இந்தியத் தலைமைக் கணக்குத் தணிக்கையாளர்"
+    },
     "officialText": {
       "en": "148. Comptroller and Auditor-General of India.—(1) There shall be a Comptroller and Auditor-General of India who shall be appointed by the President by warrant under his hand and seal and shall only be removed from office in like manner and on the like grounds as a Judge of the Supreme Court.\n(2) Every person appointed to be the Comptroller and Auditor-General of India shall, before he enters upon his office, make and subscribe before the President, or some person appointed in that behalf by him, an oath or affirmation according to the form set out for the purpose in the Third Schedule.\n(3) The salary and other conditions of service of the Comptroller and Auditor-General shall be such as may be determined by Parliament by law and, until they are so determined, shall be as specified in the Second Schedule:\nProvided that neither the salary of the Comptroller and Auditor-General nor his rights in respect of leave of absence, pension or age of retirement shall be varied to his disadvantage after his appointment.\n(4) The Comptroller and Auditor-General shall not be eligible for further office either under the Government of India or under the Government of any State after he has ceased to hold his office.\n(5) Subject to the provisions of this Constitution and of any law made by Parliament, the conditions of service of persons serving in the Indian Audit and Accounts Department and the administrative powers of the Comptroller and Auditor-General shall be such as may be prescribed by rules made by the President after consultation with the Comptroller and Auditor-General.\n(6) The administrative expenses of the office of the Comptroller and Auditor-General, including all salaries, allowances and pensions payable to or in respect of persons serving in that office, shall be charged upon the Consolidated Fund of India.",
       "hi": null,
@@ -5418,6 +5828,11 @@
     "partTitle": "The States",
     "category": "States",
     "title": "Governors of States",
+    "titleI18n": {
+      "en": "Governors of States",
+      "hi": "राज्यों के राज्यपाल",
+      "ta": "மாநில ஆளுநர்கள்"
+    },
     "officialText": {
       "en": "153. Governors of States.—There shall be a Governor for each State:\nProvided that nothing in this article shall prevent the appointment of the same person as Governor for two or more States.",
       "hi": null,
@@ -5484,6 +5899,11 @@
     "partTitle": "The States",
     "category": "States",
     "title": "Council of Ministers to aid and advise Governor",
+    "titleI18n": {
+      "en": "Council of Ministers to aid and advise Governor",
+      "hi": "राज्यपाल को सहायता और सलाह देने के लिए मंत्रिपरिषद्",
+      "ta": "ஆளுநருக்கு உதவி, ஆலோசனை வழங்க அமைச்சரவை"
+    },
     "officialText": {
       "en": "163. Council of Ministers to aid and advise Governor.—(1) There shall be a Council of Ministers with the Chief Minister at the head to aid and advise the Governor in the exercise of his functions, except in so far as he is by or under this Constitution required to exercise his functions or any of them in his discretion.\n(2) If any question arises whether any matter is or is not a matter as respects which the Governor is by or under this Constitution required to act in his discretion, the decision of the Governor in his discretion shall be final, and the validity of anything done by the Governor shall not be called in question on the ground that he ought or ought not to have acted in his discretion.\n(3) The question whether any, and if so what, advice was tendered by Ministers to the Governor shall not be inquired into in any court.",
       "hi": null,
@@ -5550,6 +5970,11 @@
     "partTitle": "The States",
     "category": "States",
     "title": "Other provisions as to Ministers (State)",
+    "titleI18n": {
+      "en": "Other provisions as to Ministers (State)",
+      "hi": "मंत्रियों के बारे में अन्य उपबंध (राज्य)",
+      "ta": "அமைச்சர்கள் தொடர்பான பிற விதிகள் (மாநிலம்)"
+    },
     "officialText": {
       "en": "164. Other provisions as to Ministers.—(1) The Chief Minister shall be appointed by the Governor and the other Ministers shall be appointed by the Governor on the advice of the Chief Minister, and the Ministers shall hold office during the pleasure of the Governor:\nProvided that in the States of Chhattisgarh, Jharkhand, Madhya Pradesh and Odisha, there shall be a Minister in charge of tribal welfare who may in addition be in charge of the welfare of the Scheduled Castes and backward classes or any other work.\n(1A) The total number of Ministers, including the Chief Minister, in the Council of Ministers in a State shall not exceed fifteen per cent. of the total number of members of the Legislative Assembly of that State:\nProvided that the number of Ministers, including the Chief Minister in a State, shall not be less than twelve.\n(1B) A member of either House of the Legislature of a State belonging to any political party who is disqualified for being a member of that House under paragraph 2 of the Tenth Schedule shall also be disqualified to be appointed as a Minister under clause (1) for duration of the period commencing from the date of his disqualification till the date on which the term of his office as such member would expire or where he contests any election to the Legislature of a State before the expiry of such period, till the date on which he is declared elected, whichever is earlier.\n(2) The Council of Ministers shall be collectively responsible to the Legislative Assembly of the State.\n(3) Before a Minister enters upon his office, the Governor shall administer to him the oaths of office and of secrecy according to the forms set out for the purpose in the Third Schedule.\n(4) A Minister who for any period of six consecutive months is not a member of the Legislature of the State shall at the expiration of that period cease to be a Minister.\n(5) The salaries and allowances of Ministers shall be such as the Legislature of the State may from time to time by law determine and, until the Legislature of the State so determines, shall be as specified in the Second Schedule.",
       "hi": null,
@@ -5616,6 +6041,11 @@
     "partTitle": "The States",
     "category": "States",
     "title": "Assent to Bills (State Legislature)",
+    "titleI18n": {
+      "en": "Assent to Bills (State Legislature)",
+      "hi": "विधेयकों पर अनुमति (राज्य विधान-मंडल)",
+      "ta": "மசோதாக்களுக்கு ஒப்புதல் (மாநிலச் சட்டமன்றம்)"
+    },
     "officialText": {
       "en": "200. Assent to Bills.—When a Bill has been passed by the Legislative Assembly of a State or, in the case of a State having a Legislative Council, has been passed by both Houses of the Legislature of the State, it shall be presented to the Governor and the Governor shall declare either that he assents to the Bill or that he withholds assent therefrom or that he reserves the Bill for the consideration of the President:\nProvided that the Governor may, as soon as possible after the presentation to him of the Bill for assent, return the Bill if it is not a Money Bill together with a message requesting that the House or Houses will reconsider the Bill or any specified provisions thereof and, in particular, will consider the desirability of introducing any such amendments as he may recommend in his message and, when a Bill is so returned, the House or Houses shall reconsider the Bill accordingly, and if the Bill is passed again by the House or Houses with or without amendment and presented to the Governor for assent, the Governor shall not withhold assent therefrom:\nProvided further that the Governor shall not assent to, but shall reserve for the consideration of the President, any Bill which in the opinion of the Governor would, if it became law, so derogate from the powers of the High Court as to endanger the position which that Court is by this Constitution designed to fill.",
       "hi": null,
@@ -5682,6 +6112,11 @@
     "partTitle": "The States",
     "category": "States",
     "title": "Power of Governor to promulgate Ordinances",
+    "titleI18n": {
+      "en": "Power of Governor to promulgate Ordinances",
+      "hi": "अध्यादेश प्रख्यापित करने की राज्यपाल की शक्ति",
+      "ta": "அவசரச் சட்டம் பிறப்பிக்கும் ஆளுநரின் அதிகாரம்"
+    },
     "officialText": {
       "en": "213. Power of Governor to promulgate Ordinances during recess of Legislature.—(1) If at any time, except when the Legislative Assembly of a State is in session, or where there is a Legislative Council in a State, except when both Houses of the Legislature are in session, the Governor is satisfied that circumstances exist which render it necessary for him to take immediate action, he may promulgate such Ordinances as the circumstances appear to him to require:\nProvided that the Governor shall not, without instructions from the President, promulgate any such Ordinance if—\n(a) a Bill containing the same provisions would under this Constitution have required the previous sanction of the President for the introduction thereof into the Legislature; or\n(b) he would have deemed it necessary to reserve a Bill containing the same provisions for the consideration of the President; or\n(c) an Act of the Legislature of the State containing the same provisions would under this Constitution have been invalid unless, having been reserved for the consideration of the President, it had received the assent of the President.\n(2) An Ordinance promulgated under this article shall have the same force and effect as an Act of the Legislature of the State assented to by the Governor, but every such Ordinance—\n(a) shall be laid before the Legislative Assembly of the State, or where there is a Legislative Council in the State, before both the Houses, and shall cease to operate at the expiration of six weeks from the reassembly of the Legislature, or if before the expiration of that period a resolution disapproving it is passed by the Legislative Assembly and agreed to by the Legislative Council, if any, upon the passing of the resolution or, as the case may be, on the resolution being agreed to by the Council; and\n(b) may be withdrawn at any time by the Governor.\nExplanation.—Where the Houses of the Legislature of a State having a Legislative Council are summoned to reassemble on different dates, the period of six weeks shall be reckoned from the later of those dates for the purposes of this clause.\n(3) If and so far as an Ordinance under this article makes any provision which would not be valid if enacted in an Act of the Legislature of the State assented to by the Governor, it shall be void:\nProvided that, for the purposes of the provisions of this Constitution relating to the effect of an Act of the Legislature of a State which is repugnant to an Act of Parliament or an existing law with respect to a matter enumerated in the Concurrent List, an Ordinance promulgated under this article in pursuance of instructions from the President shall be deemed to be an Act of the Legislature of the State which has been reserved for the consideration of the President and assented to by him.",
       "hi": null,
@@ -5748,6 +6183,11 @@
     "partTitle": "The States",
     "category": "Judiciary",
     "title": "Power of High Courts to issue certain writs",
+    "titleI18n": {
+      "en": "Power of High Courts to issue certain writs",
+      "hi": "कुछ रिट निकालने की उच्च न्यायालयों की शक्ति",
+      "ta": "சில நீதிப்பேராணைகளை (ரிட்) பிறப்பிக்கும் உயர் நீதிமன்றங்களின் அதிகாரம்"
+    },
     "officialText": {
       "en": "226. Power of High Courts to issue certain writs.—(1) Notwithstanding anything in article 32, every High Court shall have power, throughout the territories in relation to which it exercises jurisdiction, to issue to any person or authority, including in appropriate cases, any Government, within those territories directions, orders or writs, including writs in the nature of habeas corpus, mandamus, prohibition, quo warranto and certiorari, or any of them, for the enforcement of any of the rights conferred by Part III and for any other purpose.\n(2) The power conferred by clause (1) to issue directions, orders or writs to any Government, authority or person may also be exercised by any High Court exercising jurisdiction in relation to the territories within which the cause of action, wholly or in part, arises for the exercise of such power, notwithstanding that the seat of such Government or authority or the residence of such person is not within those territories.\n(3) Where any party against whom an interim order, whether by way of injunction or stay or in any other manner, is made on, or in any proceedings relating to, a petition under clause (1), without—\n(a) furnishing to such party copies of such petition and all documents in support of the plea for such interim order; and\n(b) giving such party an opportunity of being heard,\nmakes an application to the High Court for the vacation of such order and furnishes a copy of such application to the party in whose favour such order has been made or the counsel of such party, the High Court shall dispose of the application within a period of two weeks from the date on which it is received or from the date on which the copy of such application is so furnished, whichever is later, or where the High Court is closed on the last day of that period, before the expiry of the next day afterwards on which the High Court is open; and if the application is not so disposed of, the interim order shall, on the expiry of that period, or, as the case may be, the expiry of the said next day, stand vacated.\n(4) The power conferred on a High Court by this article shall not be in derogation of the power conferred on the Supreme Court by clause (2) of article 32.",
       "hi": null,
@@ -5814,6 +6254,11 @@
     "partTitle": "The Union Territories",
     "category": "States",
     "title": "Administration of Union Territories",
+    "titleI18n": {
+      "en": "Administration of Union Territories",
+      "hi": "संघ राज्यक्षेत्रों का प्रशासन",
+      "ta": "ஒன்றியப் பிரதேசங்களின் நிர்வாகம்"
+    },
     "officialText": {
       "en": "239. Administration of Union territories.—(1) Save as otherwise provided by Parliament by law, every Union territory shall be administered by the President acting, to such extent as he thinks fit, through an administrator to be appointed by him with such designation as he may specify.\n(2) Notwithstanding anything contained in Part VI, the President may appoint the Governor of a State as the administrator of an adjoining Union territory, and where a Governor is so appointed, he shall exercise his functions as such administrator independently of his Council of Ministers.",
       "hi": null,
@@ -5880,6 +6325,11 @@
     "partTitle": "The Panchayats",
     "category": "Panchayats and Municipalities",
     "title": "Definitions",
+    "titleI18n": {
+      "en": "Definitions",
+      "hi": "परिभाषाएँ",
+      "ta": "வரையறைகள்"
+    },
     "officialText": {
       "en": "243. Definitions.—In this Part, unless the context otherwise requires,—\n(a) \"district\" means a district in a State;\n(b) \"Gram Sabha\" means a body consisting of persons registered in the electoral rolls relating to a village comprised within the area of Panchayat at the village level;\n(c) \"intermediate level\" means a level between the village and district levels specified by the Governor of a State by public notification to be the intermediate level for the purposes of this Part;\n(d) \"Panchayat\" means an institution (by whatever name called) of self-government constituted under article 243B, for the rural areas;\n(e) \"Panchayat area\" means the territorial area of a Panchayat;\n(f) \"population\" means the population as ascertained at the last preceding census of which the relevant figures have been published;\n(g) \"village\" means a village specified by the Governor by public notification to be a village for the purposes of this Part and includes a group of villages so specified.",
       "hi": null,
@@ -5946,6 +6396,11 @@
     "partTitle": "The Municipalities",
     "category": "Panchayats and Municipalities",
     "title": "Definitions",
+    "titleI18n": {
+      "en": "Definitions",
+      "hi": "परिभाषाएँ",
+      "ta": "வரையறைகள்"
+    },
     "officialText": {
       "en": "243P. Definitions.—In this Part, unless the context otherwise requires,—\n(a) \"Committee\" means a Committee constituted under article 243S;\n(b) \"district\" means a district in a State;\n(c) \"Metropolitan area\" means an area having a population of ten lakhs or more, comprised in one or more districts and consisting of two or more Municipalities or Panchayats or other contiguous areas, specified by the Governor by public notification to be a Metropolitan area for the purposes of this Part;\n(d) \"Municipal area\" means the territorial area of a Municipality as is notified by the Governor;\n(e) \"Municipality\" means an institution of self-government constituted under article 243Q;\n(f) \"Panchayat\" means a Panchayat constituted under article 243B;\n(g) \"population\" means the population as ascertained at the last preceding census of which the relevant figures have been published.",
       "hi": null,
@@ -6012,6 +6467,11 @@
     "partTitle": "Relations between the Union and the States",
     "category": "Other",
     "title": "Adjudication of disputes relating to waters of inter-State rivers",
+    "titleI18n": {
+      "en": "Adjudication of disputes relating to waters of inter-State rivers",
+      "hi": "अंतरराज्यिक नदियों के जल संबंधी विवादों का न्यायनिर्णयन",
+      "ta": "மாநிலங்களுக்கு இடையிலான ஆறுகளின் நீர்த் தகராறுகளுக்குத் தீர்ப்பு"
+    },
     "officialText": {
       "en": "262. Adjudication of disputes relating to waters of inter-State rivers or river valleys.—(1) Parliament may by law provide for the adjudication of any dispute or complaint with respect to the use, distribution or control of the waters of, or in, any inter-State river or river valley.\n(2) Notwithstanding anything in this Constitution, Parliament may, by law, provide that neither the Supreme Court nor any other court shall exercise jurisdiction in respect of any such dispute or complaint as is referred to in clause (1).",
       "hi": null,
@@ -6078,6 +6538,11 @@
     "partTitle": "Relations between the Union and the States",
     "category": "Other",
     "title": "Provisions with respect to an Inter-State Council",
+    "titleI18n": {
+      "en": "Provisions with respect to an Inter-State Council",
+      "hi": "अंतरराज्य परिषद् के संबंध में उपबंध",
+      "ta": "மாநிலங்களுக்கு இடையிலான மன்றம் பற்றிய விதிகள்"
+    },
     "officialText": {
       "en": "263. Provisions with respect to an inter-State Council.—If at any time it appears to the President that the public interests would be served by the establishment of a Council charged with the duty of—\n(a) inquiring into and advising upon disputes which may have arisen between States;\n(b) investigating and discussing subjects in which some or all of the States, or the Union and one or more of the States, have a common interest; or\n(c) making recommendations upon any such subject and, in particular, recommendations for the better co-ordination of policy and action with respect to that subject,\nit shall be lawful for the President by order to establish such a Council, and to define the nature of the duties to be performed by it and its organisation and procedure.",
       "hi": null,
@@ -6144,6 +6609,11 @@
     "partTitle": "Finance, Property, Contracts and Suits",
     "category": "Finance",
     "title": "Taxes not to be imposed save by authority of law",
+    "titleI18n": {
+      "en": "Taxes not to be imposed save by authority of law",
+      "hi": "विधि के प्राधिकार के बिना करों का अधिरोपण न किया जाना",
+      "ta": "சட்ட அதிகாரமின்றி வரி விதிக்கக் கூடாது"
+    },
     "officialText": {
       "en": "265. Taxes not to be imposed save by authority of law.—No tax shall be levied or collected except by authority of law.",
       "hi": null,
@@ -6210,6 +6680,11 @@
     "partTitle": "Finance, Property, Contracts and Suits",
     "category": "Finance",
     "title": "Consolidated Funds and public accounts",
+    "titleI18n": {
+      "en": "Consolidated Funds and public accounts",
+      "hi": "संचित निधियाँ और लोक लेखे",
+      "ta": "திரள் நிதியங்களும் பொதுக் கணக்குகளும்"
+    },
     "officialText": {
       "en": "266. Consolidated Funds and public accounts of India and of the States.—(1) Subject to the provisions of article 267 and to the provisions of this Chapter with respect to the assignment of the whole or part of the net proceeds of certain taxes and duties to States, all revenues received by the Government of India, all loans raised by that Government by the issue of treasury bills, loans or ways and means advances and all moneys received by that Government in repayment of loans shall form one consolidated fund to be entitled \"the Consolidated Fund of India\", and all revenues received by the Government of a State, all loans raised by that Government by the issue of treasury bills, loans or ways and means advances and all moneys received by that Government in repayment of loans shall form one consolidated fund to be entitled \"the Consolidated Fund of the State\".\n(2) All other public moneys received by or on behalf of the Government of India or the Government of a State shall be credited to the public account of India or the public account of the State, as the case may be.\n(3) No moneys out of the Consolidated Fund of India or the Consolidated Fund of a State shall be appropriated except in accordance with law and for the purposes and in the manner provided in this Constitution.",
       "hi": null,
@@ -6276,6 +6751,11 @@
     "partTitle": "Finance, Property, Contracts and Suits",
     "category": "Finance",
     "title": "Finance Commission",
+    "titleI18n": {
+      "en": "Finance Commission",
+      "hi": "वित्त आयोग",
+      "ta": "நிதி ஆணையம்"
+    },
     "officialText": {
       "en": "280. Finance Commission.—(1) The President shall, within two years from the commencement of this Constitution and thereafter at the expiration of every fifth year or at such earlier time as the President considers necessary, by order constitute a Finance Commission which shall consist of a Chairman and four other members to be appointed by the President.\n(2) Parliament may by law determine the qualifications which shall be requisite for appointment as members of the Commission and the manner in which they shall be selected.\n(3) It shall be the duty of the Commission to make recommendations to the President as to—\n(a) the distribution between the Union and the States of the net proceeds of taxes which are to be, or may be, divided between them under this Chapter and the allocation between the States of the respective shares of such proceeds;\n(b) the principles which should govern the grants-in-aid of the revenues of the States out of the Consolidated Fund of India;\n(c) the measures needed to augment the Consolidated Fund of a State to supplement the resources of the Panchayats in the State on the basis of the recommendations made by the Finance Commission of the State;\n(d) the measures needed to augment the Consolidated Fund of a State to supplement the resources of the Municipalities in the State on the basis of the recommendations made by the Finance Commission of the State;\n(e) any other matter referred to the Commission by the President in the interests of sound finance.\n(4) The Commission shall determine their procedure and shall have such powers in the performance of their functions as Parliament may by law confer on them.",
       "hi": null,
@@ -6342,6 +6822,11 @@
     "partTitle": "Finance, Property, Contracts and Suits",
     "category": "Other",
     "title": "Right to property (as a constitutional/legal right, not a Fundamental Right since the 44th Amendment)",
+    "titleI18n": {
+      "en": "Right to property (as a constitutional/legal right, not a Fundamental Right since the 44th Amendment)",
+      "hi": "संपत्ति का अधिकार (44वें संशोधन के बाद मूल अधिकार नहीं, संवैधानिक/विधिक अधिकार)",
+      "ta": "சொத்துரிமை (44வது திருத்தத்துக்குப் பின் அடிப்படை உரிமை அல்ல, அரசியலமைப்பு/சட்ட உரிமை)"
+    },
     "officialText": {
       "en": "300A. Persons not to be deprived of property save by authority of law.—No person shall be deprived of his property save by authority of law.",
       "hi": null,
@@ -6408,6 +6893,11 @@
     "partTitle": "Services under the Union and the States",
     "category": "Other",
     "title": "All-India Services",
+    "titleI18n": {
+      "en": "All-India Services",
+      "hi": "अखिल भारतीय सेवाएँ",
+      "ta": "அகில இந்தியப் பணிகள்"
+    },
     "officialText": {
       "en": "312. All-India services.—(1) Notwithstanding anything in Chapter VI of Part VI or Part XI, if the Council of States has declared by resolution supported by not less than two-thirds of the members present and voting that it is necessary or expedient in the national interest so to do, Parliament may by law provide for the creation of one or more All-India Services (including an All-India judicial service) common to the Union and the States, and, subject to the other provisions of this Chapter, regulate the recruitment, and the conditions of service of persons appointed, to any such service.\n(2) The services known at the commencement of this Constitution as the Indian Administrative Service and the Indian Police Service shall be deemed to be services created by Parliament under this article.\n(3) The All-India judicial service referred to in clause (1) shall not include any post inferior to the post of a district judge as defined in article 236.\n(4) The law providing for the creation of the All-India judicial service aforesaid may contain such provisions for the amendment of Chapter VI of Part VI as may be necessary for giving effect to the provisions of that law and no such law shall be deemed to be an amendment of this Constitution for the purposes of article 368.",
       "hi": null,
@@ -6474,6 +6964,11 @@
     "partTitle": "Services under the Union and the States",
     "category": "Reservations and Commissions",
     "title": "Public Service Commissions for the Union and for the States",
+    "titleI18n": {
+      "en": "Public Service Commissions for the Union and for the States",
+      "hi": "संघ और राज्यों के लिए लोक सेवा आयोग",
+      "ta": "ஒன்றியத்துக்கும் மாநிலங்களுக்குமான அரசுப் பணியாளர் தேர்வாணையங்கள்"
+    },
     "officialText": {
       "en": "315. Public Service Commissions for the Union and for the States.—(1) Subject to the provisions of this article, there shall be a Public Service Commission for the Union and a Public Service Commission for each State.\n(2) Two or more States may agree that there shall be one Public Service Commission for that group of States, and if a resolution to that effect is passed by the House or, where there are two Houses, by each House of the Legislature of each of those States, Parliament may by law provide for the appointment of a Joint State Public Service Commission (referred to in this Chapter as a Joint Commission) to serve the needs of those States.\n(3) Any such law as aforesaid may contain such incidental and consequential provisions as may be necessary or desirable for giving effect to the purposes of the law.\n(4) The Public Service Commission for the Union, if requested so to do by the Governor of a State, may, with the approval of the President, agree to serve all or any of the needs of the State.\n(5) References in this Constitution to the Union Public Service Commission or a State Public Service Commission shall, unless the context otherwise requires, be construed as references to the Commission serving the needs of the Union or, as the case may be, the State as respects the particular matter in question.",
       "hi": null,
@@ -6540,6 +7035,11 @@
     "partTitle": "Elections",
     "category": "Elections",
     "title": "Superintendence, direction and control of elections to be vested in an Election Commission",
+    "titleI18n": {
+      "en": "Superintendence, direction and control of elections to be vested in an Election Commission",
+      "hi": "निर्वाचनों के अधीक्षण, निदेशन और नियंत्रण का निर्वाचन आयोग में निहित होना",
+      "ta": "தேர்தல்களின் மேற்பார்வை, வழிநடத்துதல், கட்டுப்பாடு தேர்தல் ஆணையத்திடம்"
+    },
     "officialText": {
       "en": "324. Superintendence, direction and control of elections to be vested in an Election Commission.—(1) The superintendence, direction and control of the preparation of the electoral rolls for, and the conduct of, all elections to Parliament and to the Legislature of every State and of elections to the offices of President and Vice-President held under this Constitution shall be vested in a Commission (referred to in this Constitution as the Election Commission).\n(2) The Election Commission shall consist of the Chief Election Commissioner and such number of other Election Commissioners, if any, as the President may from time to time fix and the appointment of the Chief Election Commissioner and other Election Commissioners shall, subject to the provisions of any law made in that behalf by Parliament, be made by the President.\n(3) When any other Election Commissioner is so appointed the Chief Election Commissioner shall act as the Chairman of the Election Commission.\n(4) Before each general election to the House of the People and to the Legislative Assembly of each State, and before the first general election and thereafter before each biennial election to the Legislative Council of each State having such a Council, the President may also appoint after consultation with the Election Commission such Regional Commissioners as he may consider necessary to assist the Election Commission in the performance of the functions conferred on the Commission by clause (1).\n(5) Subject to the provisions of any law made by Parliament, the conditions of service and tenure of office of the Election Commissioners and the Regional Commissioners shall be such as the President may by rule determine:\nProvided that the Chief Election Commissioner shall not be removed from his office except in like manner and on the like grounds as a Judge of the Supreme Court and the conditions of service of the Chief Election Commissioner shall not be varied to his disadvantage after his appointment:\nProvided further that any other Election Commissioner or a Regional Commissioner shall not be removed from office except on the recommendation of the Chief Election Commissioner.\n(6) The President, or the Governor of a State, shall, when so requested by the Election Commission, make available to the Election Commission or to a Regional Commissioner such staff as may be necessary for the discharge of the functions conferred on the Election Commission by clause (1).",
       "hi": null,
@@ -6606,6 +7106,11 @@
     "partTitle": "Elections",
     "category": "Elections",
     "title": "Elections to the House of the People and to the Legislative Assemblies of States to be on the basis of adult suffrage",
+    "titleI18n": {
+      "en": "Elections to the House of the People and to the Legislative Assemblies of States to be on the basis of adult suffrage",
+      "hi": "लोक सभा और राज्यों की विधान सभाओं के लिए निर्वाचनों का वयस्क मताधिकार के आधार पर होना",
+      "ta": "மக்களவை மற்றும் மாநிலச் சட்டமன்றத் தேர்தல்கள் வயது வந்தோர் வாக்குரிமை அடிப்படையில்"
+    },
     "officialText": {
       "en": "326. Elections to the House of the People and to the Legislative Assemblies of States to be on the basis of adult suffrage.—The elections to the House of the People and to the Legislative Assembly of every State shall be on the basis of adult suffrage; that is to say, every person who is a citizen of India and who is not less than eighteen years of age on such date as may be fixed in that behalf by or under any law made by the appropriate Legislature and is not otherwise disqualified under this Constitution or any law made by the appropriate Legislature on the ground of non-residence, unsoundness of mind, crime or corrupt or illegal practice, shall be entitled to be registered as a voter at any such election.",
       "hi": null,
@@ -6672,6 +7177,11 @@
     "partTitle": "Special Provisions Relating to Certain Classes",
     "category": "Reservations and Commissions",
     "title": "Reservation of seats for Scheduled Castes and Scheduled Tribes in the House of the People",
+    "titleI18n": {
+      "en": "Reservation of seats for Scheduled Castes and Scheduled Tribes in the House of the People",
+      "hi": "लोक सभा में अनुसूचित जातियों और अनुसूचित जनजातियों के लिए स्थानों का आरक्षण",
+      "ta": "மக்களவையில் பட்டியல் சாதியினர், பழங்குடியினருக்கு இட ஒதுக்கீடு"
+    },
     "officialText": {
       "en": "330. Reservation of seats for Scheduled Castes and Scheduled Tribes in the House of the People.—(1) Seats shall be reserved in the House of the People for—\n(a) the Scheduled Castes;\n(b) the Scheduled Tribes except the Scheduled Tribes in the autonomous districts of Assam; and\n(c) the Scheduled Tribes in the autonomous districts of Assam.\n(2) The number of seats reserved in any State or Union territory for the Scheduled Castes or the Scheduled Tribes under clause (1) shall bear, as nearly as may be, the same proportion to the total number of seats allotted to that State or Union territory in the House of the People as the population of the Scheduled Castes in the State or Union territory or of the Scheduled Tribes in the State or Union territory or part of the State or Union territory, as the case may be, in respect of which seats are so reserved, bears to the total population of the State or Union territory.\n(3) Notwithstanding anything contained in clause (2), the number of seats reserved for the Scheduled Tribes in the autonomous districts of Assam shall bear to the total number of seats allotted to that State a proportion not less than the proportion of the population of the autonomous districts to the total population of the State.\nNote: This article's text is reproduced here to the extent the agent could directly verify against the official consolidated text; readers should check the India Code for the complete Explanation clauses on autonomous-district constituencies.",
       "hi": null,
@@ -6738,6 +7248,11 @@
     "partTitle": "Special Provisions Relating to Certain Classes",
     "category": "Reservations and Commissions",
     "title": "Reservation of seats for Scheduled Castes and Scheduled Tribes in the Legislative Assemblies of the States",
+    "titleI18n": {
+      "en": "Reservation of seats for Scheduled Castes and Scheduled Tribes in the Legislative Assemblies of the States",
+      "hi": "राज्यों की विधान सभाओं में अनुसूचित जातियों और अनुसूचित जनजातियों के लिए स्थानों का आरक्षण",
+      "ta": "மாநிலச் சட்டமன்றங்களில் பட்டியல் சாதியினர், பழங்குடியினருக்கு இட ஒதுக்கீடு"
+    },
     "officialText": {
       "en": "332. Reservation of seats for Scheduled Castes and Scheduled Tribes in the Legislative Assemblies of the States.—(1) Seats shall be reserved for the Scheduled Castes and the Scheduled Tribes, except the Scheduled Tribes in the autonomous districts of Assam, in the Legislative Assembly of every State.\n(2) Seats shall be reserved also for the autonomous districts in the Legislative Assembly of the State of Assam.\n(3) The number of seats reserved for the Scheduled Castes or the Scheduled Tribes in the Legislative Assembly of any State under clause (1) shall bear, as nearly as may be, the same proportion to the total number of seats in the Assembly as the population of the Scheduled Castes in the State or of the Scheduled Tribes in the State or part of the State, as the case may be, in respect of which seats are so reserved, bears to the total population of the State.\n(4) The seats reserved for the autonomous districts in the Legislative Assembly of the State of Assam shall bear to the total number of seats in that Assembly a proportion not less than the population of the autonomous districts bears to the total population of the State.\n(5) The constituencies for the seats reserved for the autonomous districts of the State of Assam shall not comprise any area outside those districts.\n(6) No person who is not a member of a Scheduled Tribe of any autonomous district of the State of Assam shall be eligible for election to the Legislative Assembly of the State from any constituency of that district.\nNote: Clauses (3A) and (3B), added by later amendments, contain additional interim seat-adjustment rules for Arunachal Pradesh, Meghalaya, Mizoram, Nagaland and Tripura (linked to post-census readjustment under article 170), and a proviso to clause (6) covers the Bodoland Territorial Area; these are not reproduced verbatim here as they could not be independently verified word-for-word.",
       "hi": null,
@@ -6804,6 +7319,11 @@
     "partTitle": "Special Provisions Relating to Certain Classes",
     "category": "Reservations and Commissions",
     "title": "National Commission for Scheduled Castes",
+    "titleI18n": {
+      "en": "National Commission for Scheduled Castes",
+      "hi": "राष्ट्रीय अनुसूचित जाति आयोग",
+      "ta": "தேசியப் பட்டியல் சாதியினர் ஆணையம்"
+    },
     "officialText": {
       "en": "338. National Commission for Scheduled Castes.—(1) There shall be a Commission for the Scheduled Castes to be known as the National Commission for the Scheduled Castes.\n(2) Subject to the provisions of any law made in this behalf by Parliament, the Commission shall consist of a Chairperson, Vice-Chairperson and three other Members and the conditions of service and tenure of office of the Chairperson, Vice-Chairperson and other Members so appointed shall be such as the President may by rule determine.\n(3) The Chairperson, Vice-Chairperson and other Members of the Commission shall be appointed by the President by warrant under his hand and seal.\n(4) The Commission shall have the power to regulate its own procedure.\n(5) It shall be the duty of the Commission—\n(a) to investigate and monitor all matters relating to the safeguards provided for the Scheduled Castes under this Constitution or under any other law for the time being in force or under any order of the Government and to evaluate the working of such safeguards;\n(b) to inquire into specific complaints with respect to the deprivation of rights and safeguards of the Scheduled Castes;\n(c) to participate and advise on the planning process of socio-economic development of the Scheduled Castes and to evaluate the progress of their development under the Union and any State;\n(d) to present to the President, annually and at such other times as the Commission may deem fit, reports upon the working of those safeguards;\n(e) to make in such reports recommendations as to the measures that should be taken by the Union or any State for the effective implementation of those safeguards and other measures for the protection, welfare and socio-economic development of the Scheduled Castes; and\n(f) to discharge such other functions in relation to the protection, welfare and development and advancement of the Scheduled Castes as the President may, subject to the provisions of any law made by Parliament, by rule specify.\n(6) The President shall cause all such reports to be laid before each House of Parliament, along with a memorandum explaining the action taken or proposed to be taken on the recommendations relating to the Union and the reasons for the non-acceptance, if any, of any of such recommendations.\n(7) Where any such report, or any part thereof, relates to any matter with which any State Government is concerned, a copy of such report shall be forwarded to the Governor of the State who shall cause it to be laid before the Legislature of the State along with a memorandum explaining the action taken or proposed to be taken on the recommendations relating to the State and the reasons for the non-acceptance, if any, of any of such recommendations.\n(8) The Commission shall, while investigating any matter referred to in sub-clause (a) or inquiring into any complaint referred to in sub-clause (b) of clause (5), have all the powers of a civil court trying a suit and in particular in respect of the following matters, namely:—\n(a) summoning and enforcing the attendance of any person from any part of India and examining him on oath;\n(b) requiring the discovery and production of any document;\n(c) receiving evidence on affidavits;\n(d) requisitioning any public record or copy thereof from any court or office;\n(e) issuing commissions for the examination of witnesses and documents;\n(f) any other matter which the President may, by rule, determine.\n(9) The Union and every State Government shall consult the Commission on all major policy matters affecting Scheduled Castes.\n(10) In this article, references to the Scheduled Castes shall be construed as including references to such other backward classes as the President may, on receipt of the report of a Commission appointed under clause (1) of article 340, by order specify and also to the Anglo-Indian community.",
       "hi": null,
@@ -6870,6 +7390,11 @@
     "partTitle": "Special Provisions Relating to Certain Classes",
     "category": "Reservations and Commissions",
     "title": "National Commission for Scheduled Tribes",
+    "titleI18n": {
+      "en": "National Commission for Scheduled Tribes",
+      "hi": "राष्ट्रीय अनुसूचित जनजाति आयोग",
+      "ta": "தேசியப் பழங்குடியினர் ஆணையம்"
+    },
     "officialText": {
       "en": "338A. National Commission for Scheduled Tribes.—(1) There shall be a Commission for the Scheduled Tribes to be known as the National Commission for the Scheduled Tribes.\n(2) Subject to the provisions of any law made in this behalf by Parliament, the Commission shall consist of a Chairperson, Vice-Chairperson and three other Members and the conditions of service and tenure of office of the Chairperson, Vice-Chairperson and other Members so appointed shall be such as the President may by rule determine.\n(3) The Chairperson, Vice-Chairperson and other Members of the Commission shall be appointed by the President by warrant under his hand and seal.\n(4) The Commission shall have the power to regulate its own procedure.\n(5) It shall be the duty of the Commission—\n(a) to investigate and monitor all matters relating to the safeguards provided for the Scheduled Tribes under this Constitution or under any other law for the time being in force or under any order of the Government and to evaluate the working of such safeguards;\n(b) to inquire into specific complaints with respect to the deprivation of rights and safeguards of the Scheduled Tribes;\n(c) to participate and advise on the planning process of socio-economic development of the Scheduled Tribes and to evaluate the progress of their development under the Union and any State;\n(d) to present to the President, annually and at such other times as the Commission may deem fit, reports upon the working of those safeguards;\n(e) to make in such reports recommendations as to the measures that should be taken by the Union or any State for the effective implementation of those safeguards and other measures for the protection, welfare and socio-economic development of the Scheduled Tribes; and\n(f) to discharge such other functions in relation to the protection, welfare and development and advancement of the Scheduled Tribes as the President may, subject to the provisions of any law made by Parliament, by rule specify.\n(6) The President shall cause all such reports to be laid before each House of Parliament, along with a memorandum explaining the action taken or proposed to be taken on the recommendations relating to the Union and the reasons for the non-acceptance, if any, of any of such recommendations.\n(7) Where any such report, or any part thereof, relates to any matter with which any State Government is concerned, a copy of such report shall be forwarded to the Governor of the State who shall cause it to be laid before the Legislature of the State along with a memorandum explaining the action taken or proposed to be taken on the recommendations relating to the State and the reasons for the non-acceptance, if any, of any of such recommendations.\n(8) The Commission shall, while investigating any matter referred to in sub-clause (a) or inquiring into any complaint referred to in sub-clause (b) of clause (5), have all the powers of a civil court trying a suit and in particular in respect of the following matters, namely:—\n(a) summoning and enforcing the attendance of any person from any part of India and examining him on oath;\n(b) requiring the discovery and production of any document;\n(c) receiving evidence on affidavits;\n(d) requisitioning any public record or copy thereof from any court or office;\n(e) issuing commissions for the examination of witnesses and documents;\n(f) any other matter which the President may, by rule, determine.\n(9) The Union and every State Government shall consult the Commission on all major policy matters affecting Scheduled Tribes.",
       "hi": null,
@@ -6936,6 +7461,11 @@
     "partTitle": "Special Provisions Relating to Certain Classes",
     "category": "Reservations and Commissions",
     "title": "National Commission for Backward Classes",
+    "titleI18n": {
+      "en": "National Commission for Backward Classes",
+      "hi": "राष्ट्रीय पिछड़ा वर्ग आयोग",
+      "ta": "தேசியப் பிற்படுத்தப்பட்ட வகுப்பினர் ஆணையம்"
+    },
     "officialText": {
       "en": "338B. National Commission for Backward Classes.—(1) There shall be a Commission for the socially and educationally backward classes to be known as the National Commission for Backward Classes.\n(2) Subject to the provisions of any law made in this behalf by Parliament, the Commission shall consist of a Chairperson, Vice-Chairperson and three other Members and the conditions of service and tenure of office of the Chairperson, Vice-Chairperson and other Members so appointed shall be such as the President may by rule determine.\n(3) The Chairperson, Vice-Chairperson and other Members of the Commission shall be appointed by the President by warrant under his hand and seal.\n(4) The Commission shall have the power to regulate its own procedure.\n(5) It shall be the duty of the Commission—\n(a) to investigate and monitor all matters relating to the safeguards provided for the socially and educationally backward classes under this Constitution or under any other law for the time being in force or under any order of the Government and to evaluate the working of such safeguards;\n(b) to inquire into specific complaints with respect to the deprivation of rights and safeguards of the socially and educationally backward classes;\n(c) to participate and advise on the socio-economic development of the socially and educationally backward classes and to evaluate the progress of their development under the Union and any State;\n(d) to present to the President, annually and at such other times as the Commission may deem fit, reports upon the working of those safeguards;\n(e) to make in such reports recommendations as to the measures that should be taken by the Union or any State for the effective implementation of those safeguards and other measures for the protection, welfare and socio-economic development of the socially and educationally backward classes; and\n(f) to discharge such other functions in relation to the protection, welfare and development and advancement of the socially and educationally backward classes as the President may, subject to the provisions of any law made by Parliament, by rule specify.\n(6) The President shall cause all such reports to be laid before each House of Parliament, along with a memorandum explaining the action taken or proposed to be taken on the recommendations relating to the Union and the reasons for the non-acceptance, if any, of any of such recommendations.\n(7) Where any such report, or any part thereof, relates to any matter with which any State Government is concerned, a copy of such report shall be forwarded to the Governor of the State who shall cause it to be laid before the Legislature of the State along with a memorandum explaining the action taken or proposed to be taken on the recommendations relating to the State and the reasons for the non-acceptance, if any, of any of such recommendations.\n(8) The Commission shall, while investigating any matter referred to in sub-clause (a) or inquiring into any complaint referred to in sub-clause (b) of clause (5), have all the powers of a civil court trying a suit and in particular in respect of the following matters, namely:—\n(a) summoning and enforcing the attendance of any person from any part of India and examining him on oath;\n(b) requiring the discovery and production of any document;\n(c) receiving evidence on affidavits;\n(d) requisitioning any public record or copy thereof from any court or office;\n(e) issuing commissions for the examination of witnesses and documents;\n(f) any other matter which the President may, by rule, determine.\n(9) The Union and every State Government shall consult the Commission on all major policy matters affecting the socially and educationally backward classes:\nProvided that where any such policy matter is also relatable to any other backward classes, Scheduled Castes or Scheduled Tribes, it shall not be necessary for the Union or a State Government to consult the Commission under this article if such Government has consulted the Commission established under article 338 or, as the case may be, the Commission established under article 338A, on such policy matter.",
       "hi": null,
@@ -7002,6 +7532,11 @@
     "partTitle": "Special Provisions Relating to Certain Classes",
     "category": "Reservations and Commissions",
     "title": "Scheduled Castes",
+    "titleI18n": {
+      "en": "Scheduled Castes",
+      "hi": "अनुसूचित जातियाँ",
+      "ta": "பட்டியல் சாதியினர்"
+    },
     "officialText": {
       "en": "341. Scheduled Castes.—(1) The President may with respect to any State or Union territory, and where it is a State, after consultation with the Governor thereof, by public notification, specify the castes, races or tribes or parts of or groups within castes, races or tribes which shall for the purposes of this Constitution be deemed to be Scheduled Castes in relation to that State or Union territory, as the case may be.\n(2) Parliament may by law include in or exclude from the list of Scheduled Castes specified in a notification issued under clause (1) any caste, race or tribe or part of or group within any caste, race or tribe, but save as aforesaid a notification issued under the said clause shall not be varied by any subsequent notification.",
       "hi": null,
@@ -7068,6 +7603,11 @@
     "partTitle": "Special Provisions Relating to Certain Classes",
     "category": "Reservations and Commissions",
     "title": "Scheduled Tribes",
+    "titleI18n": {
+      "en": "Scheduled Tribes",
+      "hi": "अनुसूचित जनजातियाँ",
+      "ta": "பட்டியல் பழங்குடியினர்"
+    },
     "officialText": {
       "en": "342. Scheduled Tribes.—(1) The President may with respect to any State or Union territory, and where it is a State, after consultation with the Governor thereof, by public notification, specify the tribes or tribal communities or parts of or groups within tribes or tribal communities which shall for the purposes of this Constitution be deemed to be Scheduled Tribes in relation to that State or Union territory, as the case may be.\n(2) Parliament may by law include in or exclude from the list of Scheduled Tribes specified in a notification issued under clause (1) any tribe or tribal community or part of or group within any tribe or tribal community, but save as aforesaid a notification issued under the said clause shall not be varied by any subsequent notification.",
       "hi": null,
@@ -7134,6 +7674,11 @@
     "partTitle": "Special Provisions Relating to Certain Classes",
     "category": "Reservations and Commissions",
     "title": "Socially and Educationally Backward Classes",
+    "titleI18n": {
+      "en": "Socially and Educationally Backward Classes",
+      "hi": "सामाजिक और शैक्षिक रूप से पिछड़े वर्ग",
+      "ta": "சமூக, கல்வி ரீதியாகப் பின்தங்கிய வகுப்பினர்"
+    },
     "officialText": {
       "en": "342A. Socially and educationally backward classes.—(1) The President may with respect to any State or Union territory, and where it is a State, after consultation with the Governor thereof, by public notification, specify the socially and educationally backward classes which shall for the purposes of this Constitution be deemed to be socially and educationally backward classes in relation to that State or Union territory, as the case may be.\n(2) Parliament may by law include in or exclude from the Central List of socially and educationally backward classes any socially and educationally backward class, but save as aforesaid a notification issued under clause (1) shall not be varied by any subsequent notification.\nExplanation.—In this article, the expression \"Central List\" means the list of socially and educationally backward classes prepared and maintained by and for the purposes of the Central Government.\n(3) Notwithstanding anything contained in clauses (1) and (2), every State or Union territory may, by law, prepare and maintain, for its own purposes, a list of socially and educationally backward classes, entries in which may be different from the Central List.",
       "hi": null,
@@ -7200,6 +7745,11 @@
     "partTitle": "Official Language",
     "category": "Official Language",
     "title": "Official language of the Union",
+    "titleI18n": {
+      "en": "Official language of the Union",
+      "hi": "संघ की राजभाषा",
+      "ta": "ஒன்றியத்தின் அலுவல் மொழி"
+    },
     "officialText": {
       "en": "343. Official language of the Union.—(1) The official language of the Union shall be Hindi in Devanagari script. The form of numerals to be used for the official purposes of the Union shall be the international form of Indian numerals.\n(2) Notwithstanding anything in clause (1), for a period of fifteen years from the commencement of this Constitution, the English language shall continue to be used for all the official purposes of the Union for which it was being used immediately before such commencement:\nProvided that the President may, during the said period, by order authorise the use of the Hindi language in addition to the English language and of the Devanagari form of numerals in addition to the international form of Indian numerals for any of the official purposes of the Union.\n(3) Notwithstanding anything in this article, Parliament may by law provide for the use, after the said period of fifteen years, of—\n(a) the English language, or\n(b) the Devanagari form of numerals,\nfor such purposes as may be specified in the law.",
       "hi": null,
@@ -7266,6 +7816,11 @@
     "partTitle": "Official Language",
     "category": "Official Language",
     "title": "Facilities for instruction in mother-tongue at primary stage",
+    "titleI18n": {
+      "en": "Facilities for instruction in mother-tongue at primary stage",
+      "hi": "प्राथमिक स्तर पर मातृभाषा में शिक्षा की सुविधाएँ",
+      "ta": "தொடக்க நிலையில் தாய்மொழிக் கல்விக்கான வசதிகள்"
+    },
     "officialText": {
       "en": "350A. Facilities for instruction in mother-tongue at primary stage.—It shall be the endeavour of every State and of every local authority within the State to provide adequate facilities for instruction in the mother-tongue at the primary stage of education to children belonging to linguistic minority groups; and the President may issue such directions to any State as he considers necessary or proper for securing the provision of such facilities.",
       "hi": null,
@@ -7332,6 +7887,11 @@
     "partTitle": "Official Language",
     "category": "Official Language",
     "title": "Directive for development of the Hindi language",
+    "titleI18n": {
+      "en": "Directive for development of the Hindi language",
+      "hi": "हिंदी भाषा के विकास के लिए निदेश",
+      "ta": "இந்தி மொழி வளர்ச்சிக்கான வழிகாட்டுதல்"
+    },
     "officialText": {
       "en": "351. Directive for development of the Hindi language.—It shall be the duty of the Union to promote the spread of the Hindi language, to develop it so that it may serve as a medium of expression for all the elements of the composite culture of India and to secure its enrichment by assimilating without interfering with its genius, the forms, style and expressions used in Hindustani and in the other languages of India specified in the Eighth Schedule, and by drawing, wherever necessary or desirable, for its vocabulary, primarily on Sanskrit and secondarily on other languages.",
       "hi": null,
@@ -7398,6 +7958,11 @@
     "partTitle": "Emergency Provisions",
     "category": "Emergency Provisions",
     "title": "Proclamation of Emergency",
+    "titleI18n": {
+      "en": "Proclamation of Emergency",
+      "hi": "आपात की उद्घोषणा",
+      "ta": "அவசரநிலைப் பிரகடனம்"
+    },
     "officialText": {
       "en": "352. Proclamation of Emergency.—(1) If the President is satisfied that a grave emergency exists whereby the security of India or of any part of the territory thereof is threatened, whether by war or external aggression or armed rebellion, he may, by Proclamation, make a declaration to that effect in respect of the whole of India or of such part of the territory thereof as may be specified in the Proclamation.\nExplanation.—A Proclamation of Emergency declaring that the security of India or any part of the territory thereof is threatened by war or by external aggression or by armed rebellion may be made before the actual occurrence of war or of any such aggression or rebellion, if the President is satisfied that there is imminent danger thereof.\n(2) A Proclamation issued under clause (1) may be varied or revoked by a subsequent Proclamation.\n(3) The President shall not issue a Proclamation under clause (1) or a Proclamation varying such Proclamation unless the decision of the Union Cabinet, that is to say, the Council consisting of the Prime Minister and other Ministers of Cabinet rank appointed under article 75, that such a Proclamation may be issued has been communicated to him in writing.\n(4) Every Proclamation issued under this article shall be laid before each House of Parliament and shall, except where it is a Proclamation revoking a previous Proclamation, cease to operate at the expiration of one month unless before the expiration of that period it has been approved by resolutions of both Houses of Parliament.\n(5) A Proclamation so approved shall, unless revoked, cease to operate on the expiration of a period of six months from the date of the passing of the second of the resolutions approving the Proclamation under clause (4), unless, before the expiration of that period, a resolution approving its continuance in force is again passed by both Houses of Parliament, in which case it continues in force for a further six months, and so on.\n(6) For the purposes of clauses (4) and (5), a resolution may be passed by either House of Parliament only by a majority of the total membership of that House and by a majority of not less than two-thirds of the members of that House present and voting.\n(7) Notwithstanding anything contained in the foregoing clauses, the President shall revoke a Proclamation issued under clause (1) or a Proclamation varying such Proclamation if the House of the People passes a resolution disapproving, or, as the case may be, disapproving the continuance in force of, such Proclamation.\n(8) Where a notice in writing signed by not less than one-tenth of the total number of members of the House of the People has been given, of their intention to move a resolution for disapproving, or, as the case may be, for disapproving the continuance in force of, such a Proclamation, to the Speaker, if the House is in session, or to the President, if the House is not in session, a special sitting of the House shall be held within fourteen days from the date on which such notice is received by the Speaker, or, as the case may be, by the President, for the purpose of considering such resolution.\n(9) A Proclamation issued or order made under this article shall not preclude the issue of another Proclamation or order on different grounds.\nNote: The full, precise wording of clauses (4)-(5) and their provisos relating to a dissolved House of the People, and of clause (6)'s majority requirements, should be checked against India Code; this transcription is a careful reconstruction verified against official source structure but has not been confirmed word-for-word for every proviso.",
       "hi": null,
@@ -7464,6 +8029,11 @@
     "partTitle": "Emergency Provisions",
     "category": "Emergency Provisions",
     "title": "Provisions in case of failure of constitutional machinery in States (President's Rule)",
+    "titleI18n": {
+      "en": "Provisions in case of failure of constitutional machinery in States (President's Rule)",
+      "hi": "राज्यों में सांविधानिक तंत्र के विफल हो जाने की दशा में उपबंध (राष्ट्रपति शासन)",
+      "ta": "மாநிலங்களில் அரசியலமைப்பு இயந்திரம் தோல்வியுறும்போது விதிகள் (குடியரசுத் தலைவர் ஆட்சி)"
+    },
     "officialText": {
       "en": "356. Provisions in case of failure of constitutional machinery in States.—(1) If the President, on receipt of a report from the Governor of a State or otherwise, is satisfied that a situation has arisen in which the government of the State cannot be carried on in accordance with the provisions of this Constitution, the President may by Proclamation—\n(a) assume to himself all or any of the functions of the Government of the State and all or any of the powers vested in or exercisable by the Governor or any body or authority in the State other than the Legislature of the State;\n(b) declare that the powers of the Legislature of the State shall be exercisable by or under the authority of Parliament;\n(c) make such incidental and consequential provisions as appear to the President to be necessary or desirable for giving effect to the objects of the Proclamation, including provisions for suspending in whole or in part the operation of any provisions of this Constitution relating to any body or authority in the State:\nProvided that nothing in this clause shall authorise the President to assume to himself any of the powers vested in or exercisable by a High Court, or to suspend in whole or in part the operation of any provision of this Constitution relating to High Courts.\n(2) Any such Proclamation may be revoked or varied by a subsequent Proclamation.\n(3) Every Proclamation under this article shall be laid before each House of Parliament and shall, except where it is a Proclamation revoking a previous Proclamation, cease to operate at the expiration of two months unless before the expiration of that period it has been approved by resolutions of both Houses of Parliament.\n(4) A Proclamation so approved shall, unless revoked, cease to operate on the expiration of a period of six months from the date of issue of the Proclamation, but no such Proclamation shall in any case remain in force for more than three years.\n(5) Notwithstanding anything contained in clause (4), a resolution with respect to the continuance in force of a Proclamation approved under clause (3) for any period beyond the expiration of one year from the date of issue of such Proclamation shall not be passed by either House of Parliament unless—\n(a) a Proclamation of Emergency is in operation, in the whole of India or, as the case may be, in the whole or any part of the State, at the time of the passing of such resolution; and\n(b) the Election Commission certifies that the continuance in force of the Proclamation during the period specified in such resolution is necessary on account of difficulties in holding general elections to the Legislative Assembly of the State concerned.",
       "hi": null,
@@ -7530,6 +8100,11 @@
     "partTitle": "Emergency Provisions",
     "category": "Emergency Provisions",
     "title": "Provisions as to financial emergency",
+    "titleI18n": {
+      "en": "Provisions as to financial emergency",
+      "hi": "वित्तीय आपात के बारे में उपबंध",
+      "ta": "நிதி அவசரநிலை பற்றிய விதிகள்"
+    },
     "officialText": {
       "en": "360. Provisions as to financial emergency.—(1) If the President is satisfied that a situation has arisen whereby the financial stability or credit of India or of any part of the territory thereof is threatened, he may by a Proclamation make a declaration to that effect.\n(2) A Proclamation issued under clause (1)—\n(a) may be revoked or varied by a subsequent Proclamation;\n(b) shall be laid before each House of Parliament;\n(c) shall cease to operate at the expiration of two months, unless before the expiration of that period it has been approved by resolutions of both Houses of Parliament.\n(3) During the period any such Proclamation as is mentioned in clause (1) is in operation, the executive authority of the Union shall extend to the giving of directions to any State to observe such canons of financial propriety as may be specified in the directions, and to the giving of such other directions as the President may deem necessary and adequate for the purpose.\n(4) Notwithstanding anything in this Constitution—\n(a) any such direction may include—\n(i) a provision requiring the reduction of salaries and allowances of all or any class of persons serving in connection with the affairs of a State;\n(ii) a provision requiring all Money Bills or other Bills to which the provisions of article 207 apply to be reserved for the consideration of the President after they are passed by the Legislature of the State;\n(b) it shall be competent for the President during the period any Proclamation issued under this article is in operation to issue directions for the reduction of salaries and allowances of all or any class of persons serving in connection with the affairs of the Union, including the Judges of the Supreme Court or the High Courts.",
       "hi": null,
@@ -7596,6 +8171,11 @@
     "partTitle": "Amendment of the Constitution",
     "category": "Amendment",
     "title": "Power of Parliament to amend the Constitution and procedure therefor",
+    "titleI18n": {
+      "en": "Power of Parliament to amend the Constitution and procedure therefor",
+      "hi": "संविधान का संशोधन करने की संसद की शक्ति और उसके लिए प्रक्रिया",
+      "ta": "அரசியலமைப்பைத் திருத்த நாடாளுமன்றத்தின் அதிகாரமும் நடைமுறையும்"
+    },
     "officialText": {
       "en": "368. Power of Parliament to amend the Constitution and procedure therefor.—(1) Notwithstanding anything in this Constitution, Parliament may in exercise of its constituent power amend by way of addition, variation or repeal any provision of this Constitution in accordance with the procedure laid down in this article.\n(2) An amendment of this Constitution may be initiated only by the introduction of a Bill for the purpose in either House of Parliament, and when the Bill is passed in each House by a majority of the total membership of that House and by a majority of not less than two-thirds of the members of that House present and voting, it shall be presented to the President who shall give his assent to the Bill and thereupon the Constitution shall stand amended in accordance with the terms of the Bill:\nProvided that if such amendment seeks to make any change in—\n(a) article 54, article 55, article 73, article 162, article 241 or article 279A; or\n(b) Chapter IV of Part V, Chapter V of Part VI, or Chapter I of Part XI; or\n(c) any of the Lists in the Seventh Schedule; or\n(d) the representation of States in Parliament; or\n(e) the provisions of this article,\nthe amendment shall also require to be ratified by the Legislatures of not less than one-half of the States by resolutions to that effect passed by those Legislatures before the Bill making provision for such amendment is presented to the President for assent.\n(3) Nothing in article 13 shall apply to any amendment made under this article.\n(4) No amendment of this Constitution (including the provisions of Part III) made or purporting to have been made under this article [whether before or after the commencement of section 55 of the Constitution (Forty-second Amendment) Act, 1976] shall be called in question in any court on any ground.\n(5) For the removal of doubts, it is hereby declared that there shall be no limitation whatever on the constituent power of Parliament to amend by way of addition, variation or repeal the provisions of this Constitution under this article.\nNote: Clauses (4) and (5), inserted by the 42nd Amendment Act, 1976, remain part of the printed constitutional text, but the Supreme Court held them unconstitutional and void in Minerva Mills v. Union of India (1980) as inconsistent with the basic structure doctrine; courts therefore treat them as inoperative even though they have not been formally deleted from the text.",
       "hi": null,
@@ -7662,6 +8242,11 @@
     "partTitle": "Temporary, Transitional and Special Provisions",
     "category": "Special Provisions",
     "title": "Temporary provisions with respect to the State of Jammu and Kashmir",
+    "titleI18n": {
+      "en": "Temporary provisions with respect to the State of Jammu and Kashmir",
+      "hi": "जम्मू-कश्मीर राज्य के संबंध में अस्थायी उपबंध",
+      "ta": "ஜம்மு-காஷ்மீர் மாநிலம் தொடர்பான தற்காலிக விதிகள்"
+    },
     "officialText": {
       "en": "370. Temporary provisions with respect to the State of Jammu and Kashmir.—(1) Notwithstanding anything in this Constitution,—\n(a) the provisions of article 238 shall not apply in relation to the State of Jammu and Kashmir;\n(b) the power of Parliament to make laws for the said State shall be limited to—\n(i) those matters in the Union List and the Concurrent List which, in consultation with the Government of the State, are declared by the President to correspond to matters specified in the Instrument of Accession governing the accession of the State to the Dominion of India as the matters with respect to which the Dominion Legislature may make laws for that State; and\n(ii) such other matters in the said Lists as, with the concurrence of the Government of the State, the President may by order specify.\nExplanation.—For the purposes of this article, the Government of the State means the person for the time being recognised by the President as the Maharaja of Jammu and Kashmir acting on the advice of the Council of Ministers for the time being in office under the Maharaja's Proclamation dated the fifth day of March, 1948;\n(c) the provisions of article 1 and of this article shall apply in relation to that State;\n(d) such of the other provisions of this Constitution shall apply in relation to that State subject to such exceptions and modifications as the President may by order specify:\nProvided that no such order which relates to the matters specified in the Instrument of Accession of the State referred to in paragraph (i) of sub-clause (b) shall be issued except in consultation with the Government of the State:\nProvided further that no such order which relates to matters other than those referred to in the last preceding proviso shall be issued except with the concurrence of that Government.\n(2) If the concurrence of the Government of the State referred to in paragraph (ii) of sub-clause (b) of clause (1) or in the second proviso to sub-clause (d) of that clause be given before the Constituent Assembly for the purpose of framing the Constitution of the State is convened, it shall be placed before such Assembly for such decision as it may take thereon.\n(3) Notwithstanding anything in the foregoing provisions of this article, the President may, by public notification, declare that this article shall cease to be operative or shall be operative only with such exceptions and modifications and from such date as he may specify:\nProvided that the recommendation of the Constituent Assembly of the State referred to in clause (2) shall be necessary before the President issues such a notification.",
       "hi": null,
@@ -7728,6 +8313,11 @@
     "partTitle": "Temporary, Transitional and Special Provisions",
     "category": "Special Provisions",
     "title": "Special provision with respect to the States of Maharashtra and Gujarat (and sibling articles 371A-371J for other states)",
+    "titleI18n": {
+      "en": "Special provision with respect to the States of Maharashtra and Gujarat (and sibling articles 371A-371J for other states)",
+      "hi": "महाराष्ट्र और गुजरात राज्यों के संबंध में विशेष उपबंध (और अन्य राज्यों के लिए 371A-371J)",
+      "ta": "மகாராஷ்டிரா, குஜராத் மாநிலங்கள் தொடர்பான சிறப்பு விதிகள் (மற்ற மாநிலங்களுக்கு 371A-371J)"
+    },
     "officialText": {
       "en": "371. Special provision with respect to the States of Maharashtra and Gujarat.—(1) [Omitted by the Constitution (Thirty-second Amendment) Act, 1973.]\n(2) Notwithstanding anything in this Constitution, the President may by order made with respect to the State of Maharashtra or Gujarat, provide for any special responsibility of the Governor for—\n(a) the establishment of separate development boards for Vidarbha, Marathwada, and the rest of Maharashtra or, as the case may be, Saurashtra, Kutch and the rest of Gujarat with the provision that a report on the working of each of these boards will be placed each year before the State Legislative Assembly;\n(b) the equitable allocation of funds for developmental expenditure over the said areas, subject to the requirements of the State as a whole; and\n(c) an equitable arrangement providing adequate facilities for technical education and vocational training, and adequate opportunities for employment in services under the control of the State Government, in respect of all the said areas, subject to the requirements of the State as a whole.",
       "hi": null,
@@ -7794,6 +8384,11 @@
     "partTitle": "Short title, commencement, authoritative text in Hindi and Repeals",
     "category": "Other",
     "title": "Repeals",
+    "titleI18n": {
+      "en": "Repeals",
+      "hi": "निरसन",
+      "ta": "நீக்கங்கள்"
+    },
     "officialText": {
       "en": "395. Repeals.—The Indian Independence Act, 1947, and the Government of India Act, 1935, together with all enactments amending or supplementing the latter Act, but not including the Abolition of Privy Council Jurisdiction Act, 1949, are hereby repealed.",
       "hi": null,

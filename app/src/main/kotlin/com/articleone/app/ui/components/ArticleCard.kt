@@ -24,11 +24,14 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import com.articleone.app.data.model.AppLanguage
 import com.articleone.app.data.model.Article
+import com.articleone.app.data.model.Labels
 
 @Composable
 fun ArticleCard(
     article: Article,
+    lang: AppLanguage,
     displayTitle: String,
     isBookmarked: Boolean,
     isLearned: Boolean,
@@ -54,7 +57,7 @@ fun ArticleCard(
             Column(modifier = Modifier.weight(1f)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Text(
-                        text = "Art. ${article.number}",
+                        text = article.shortLabel(lang),
                         style = MaterialTheme.typography.labelLarge,
                         color = MaterialTheme.colorScheme.secondary
                     )
@@ -77,7 +80,7 @@ fun ArticleCard(
                     modifier = Modifier.padding(top = 2.dp)
                 )
                 Text(
-                    text = article.category,
+                    text = Labels.category(article.category, lang),
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     modifier = Modifier.padding(top = 2.dp)

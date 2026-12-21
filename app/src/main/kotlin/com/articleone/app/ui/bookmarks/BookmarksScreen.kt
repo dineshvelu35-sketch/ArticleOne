@@ -70,7 +70,8 @@ fun BookmarksScreen(
                     items(bookmarkedArticles, key = { it.id }) { article ->
                         ArticleCard(
                             article = article,
-                            displayTitle = article.title,
+                            lang = prefsState.language,
+                            displayTitle = article.localizedTitle(prefsState.language),
                             isBookmarked = true,
                             isLearned = prefsState.learnedIds.contains(article.id),
                             onClick = { onOpenArticle(article.id) },

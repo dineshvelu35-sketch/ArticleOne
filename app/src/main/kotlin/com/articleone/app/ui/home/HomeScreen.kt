@@ -6,34 +6,46 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.DonutLarge
 import androidx.compose.material.icons.filled.EmojiEvents
 import androidx.compose.material.icons.filled.LocalFireDepartment
 import androidx.compose.material.icons.filled.Psychology
 import androidx.compose.material.icons.filled.Quiz
+import androidx.compose.material.icons.filled.Share
+import androidx.compose.material.icons.filled.Widgets
 import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.articleone.app.R
-import com.articleone.app.data.model.AppLanguage
+import com.articleone.app.ads.NativeAdCard
 import com.articleone.app.ui.MainViewModel
 import com.articleone.app.ui.components.Badge
+import com.articleone.app.ui.components.ShareSheet
 import com.articleone.app.ui.components.StatPill
+import com.articleone.app.widget.WidgetPinning
 
 @Composable
 fun HomeScreen(
@@ -41,10 +53,19 @@ fun HomeScreen(
     onOpenArticle: (String) -> Unit,
     onOpenQuiz: (String) -> Unit
 ) {
+    val context = LocalContext.current
     val prefsState by viewModel.prefsState.collectAsState()
+    // Reading `today` as state makes Home switch to the new article at midnight
+    // and when the app is reopened on a later day.
+    val today by viewModel.today.collectAsState()
+    val resumeCount by viewModel.resumeCount.collectAsState()
     val lang = prefsState.language
-    val article = viewModel.todaysArticle()
-    val slot = viewModel.todaysSlot()
+    val slot = remember(today) { viewModel.todaysSlot() }
+    val article = remember(today) { viewModel.todaysArticle() }
+
+    var showShareSheet by remember { mutableStateOf(false) }
+    var widgetCardDismissed by rememberSaveable { mutableStateOf(false) }
+    val canOfferWidget = remember(resumeCount) { WidgetPinning.canOffer(context) }
 
     Scaffold { padding ->
         Column(
@@ -85,18 +106,18 @@ fun HomeScreen(
                             )
                             Badge(
                                 text = stringResource(
-                                    if (slot.isReview) R.string.home_review_badge else R.string.home_new_badge
+                                    if (isLearned) R.string.home_review_badge else R.string.home_new_badge
                                 )
                             )
                         }
                         Text(
-                            "Article ${article.number}",
+                            article.label(lang),
                             style = MaterialTheme.typography.headlineMedium,
                             color = MaterialTheme.colorScheme.onPrimary,
                             modifier = Modifier.padding(top = 8.dp)
                         )
                         Text(
-                            article.title,
+                            article.localizedTitle(lang),
                             style = MaterialTheme.typography.titleMedium,
                             color = MaterialTheme.colorScheme.onPrimary
                         )
@@ -107,25 +128,44 @@ fun HomeScreen(
                             maxLines = 3,
                             modifier = Modifier.padding(top = 8.dp)
                         )
-                        Button(
-                            onClick = { onOpenArticle(article.id) },
-                            colors = androidx.compose.material3.ButtonDefaults.buttonColors(
-                                containerColor = MaterialTheme.colorScheme.surface,
-                                contentColor = MaterialTheme.colorScheme.primary
-                            ),
+                        Row(
                             modifier = Modifier
                                 .fillMaxWidth()
-                                .padding(top = 16.dp)
+                                .padding(top = 16.dp),
+                            horizontalArrangement = Arrangement.spacedBy(10.dp)
                         ) {
-                            Text(
-                                stringResource(
-                                    when {
-                                        slot.isReview -> R.string.home_review_again
-                                        isLearned -> R.string.home_continue
-                                        else -> R.string.home_start_learning
-                                    }
+                            Button(
+                                onClick = { onOpenArticle(article.id) },
+                                colors = ButtonDefaults.buttonColors(
+                                    containerColor = MaterialTheme.colorScheme.surface,
+                                    contentColor = MaterialTheme.colorScheme.primary
+                                ),
+                                modifier = Modifier.weight(1f)
+                            ) {
+                                Text(
+                                    stringResource(
+                                        when {
+                                            isLearned -> R.string.home_review_again
+                                            else -> R.string.home_start_learning
+                                        }
+                                    )
                                 )
-                            )
+                            }
+                            OutlinedButton(
+                                onClick = { showShareSheet = true },
+                                colors = ButtonDefaults.outlinedButtonColors(
+                                    contentColor = MaterialTheme.colorScheme.onPrimary
+                                )
+                            ) {
+                                Icon(
+                                    Icons.Filled.Share,
+                                    contentDescription = null,
+                                    modifier = Modifier
+                                        .padding(end = 6.dp)
+                                        .size(18.dp)
+                                )
+                                Text(stringResource(R.string.action_share))
+                            }
                         }
                     }
                 }
@@ -161,7 +201,7 @@ fun HomeScreen(
             }
 
             if (article != null) {
-                val quizDone = viewModel.isQuizDoneToday()
+                val quizDone = prefsState.lastQuizEpochDay == today
                 Card(
                     onClick = { onOpenQuiz(article.id) },
                     shape = RoundedCornerShape(16.dp),
@@ -199,6 +239,52 @@ fun HomeScreen(
                     }
                 }
             }
+
+            if (canOfferWidget && !widgetCardDismissed) {
+                Card(
+                    shape = RoundedCornerShape(16.dp),
+                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    Column(modifier = Modifier.padding(16.dp)) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(12.dp)
+                        ) {
+                            Icon(Icons.Filled.Widgets, contentDescription = null, tint = MaterialTheme.colorScheme.secondary)
+                            Text(stringResource(R.string.widget_offer_title), style = MaterialTheme.typography.titleMedium)
+                        }
+                        Text(
+                            stringResource(R.string.widget_offer_body),
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            modifier = Modifier.padding(top = 6.dp)
+                        )
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(top = 8.dp),
+                            horizontalArrangement = Arrangement.End
+                        ) {
+                            TextButton(onClick = { widgetCardDismissed = true }) {
+                                Text(stringResource(R.string.common_not_now))
+                            }
+                            Button(onClick = { WidgetPinning.request(context) }) {
+                                Text(stringResource(R.string.widget_offer_add))
+                            }
+                        }
+                    }
+                }
+            }
+
+            // One ad, last on the page, after everything the user came for.
+            if (remember(today, prefsState.adFreeUntilEpochDay) { viewModel.shouldShowAds() }) {
+                NativeAdCard(modifier = Modifier.fillMaxWidth())
+            }
         }
+    }
+
+    if (showShareSheet && article != null) {
+        ShareSheet(article = article, viewModel = viewModel, onDismiss = { showShareSheet = false })
     }
 }

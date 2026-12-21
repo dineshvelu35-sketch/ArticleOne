@@ -37,7 +37,7 @@
     <string name="action_take_quiz">प्रश्नोत्तरी लें</string>
     <string name="action_font_size">टेक्स्ट आकार</string>
 
-    <string name="share_template"><![CDATA[अनुच्छेद %1$s: %2$s\n\n%3$s\n\nArticleOne के साथ सीखा — एक दिन। एक अनुच्छेद।]]></string>
+    <string name="share_template"><![CDATA[%1$s: %2$s\n\n%3$s\n\nहर दिन भारतीय संविधान का एक अनुच्छेद, सरल शब्दों में। ArticleOne पाएं: %4$s]]></string>
     <string name="translation_unavailable_notice">इस अनुच्छेद के लिए आधिकारिक %1$s पाठ की अभी स्वतंत्र रूप से पुष्टि नहीं हो पाई है, इसलिए हम इसके बजाय आधिकारिक अंग्रेज़ी पाठ दिखा रहे हैं।</string>
     <string name="source_label">स्रोत</string>
 
@@ -49,7 +49,7 @@
     <string name="quiz_correct_feedback">सही जवाब!</string>
     <string name="quiz_incorrect_feedback">सही नहीं है</string>
     <string name="quiz_score_summary">यह सही है, अपनी लय बनाए रखें!</string>
-    <string name="quiz_incorrect_summary">कोई बात नहीं — नीचे दी गई व्याख्या से याद रखना आसान होगा।</string>
+    <string name="quiz_incorrect_summary">कोई बात नहीं - नीचे दी गई व्याख्या से याद रखना आसान होगा।</string>
     <string name="quiz_already_done">आपने आज की प्रश्नोत्तरी पहले ही पूरी कर ली है। कल फिर से एक नई प्रश्नोत्तरी के लिए आएं।</string>
     <string name="quiz_explanation_label">क्यों</string>
 
@@ -83,19 +83,19 @@
     <string name="settings_version">संस्करण</string>
 
     <string name="onboarding_title_1">ArticleOne में आपका स्वागत है</string>
-    <string name="onboarding_body_1">भारत के संविधान का एक नया अनुच्छेद, हर दिन — सरल भाषा में।</string>
+    <string name="onboarding_body_1">भारत के संविधान का एक नया अनुच्छेद, हर दिन - सरल भाषा में।</string>
     <string name="onboarding_title_2">अपने तरीके से सीखें</string>
     <string name="onboarding_body_2">आधिकारिक पाठ, एक सरल व्याख्या और एक वास्तविक जीवन का उदाहरण पढ़ें। फिर दैनिक प्रश्नोत्तरी आज़माएं।</string>
     <string name="onboarding_title_3">हमेशा ऑफ़लाइन</string>
-    <string name="onboarding_body_3">सब कुछ बिना इंटरनेट के काम करता है — आपकी लय, सहेजे गए अनुच्छेद और प्रगति आपके डिवाइस पर ही रहती है।</string>
+    <string name="onboarding_body_3">सब कुछ बिना इंटरनेट के काम करता है - आपकी लय, सहेजे गए अनुच्छेद और प्रगति आपके डिवाइस पर ही रहती है।</string>
     <string name="onboarding_get_started">शुरू करें</string>
     <string name="onboarding_skip">छोड़ें</string>
     <string name="onboarding_next">अगला</string>
 
     <string name="notification_channel_name">दैनिक अनुच्छेद रिमाइंडर</string>
     <string name="notification_channel_description">आपको आज का संविधान अनुच्छेद सीखने की याद दिलाता है</string>
-    <string name="notification_title">अनुच्छेद %1$s तैयार है</string>
-    <string name="notification_body">%1$s — आज का एक-अनुच्छेद पाठ आपका इंतज़ार कर रहा है।</string>
+    <string name="notification_title">आज: %1$s</string>
+    <string name="notification_body"><![CDATA[%1$s\n\n%2$s]]></string>
 
     <string name="common_ok">ठीक है</string>
     <string name="common_cancel">रद्द करें</string>
@@ -105,4 +105,35 @@
     <string name="common_close">बंद करें</string>
     <string name="common_part_label">भाग</string>
     <string name="common_category_label">श्रेणी</string>
+    <string name="share_card_caption"><![CDATA[आज का अनुच्छेद: %1$s, %2$s\nArticleOne के साथ हर दिन संविधान का एक अनुच्छेद सीखें: %3$s]]></string>
+    <string name="share_card_footer">हर दिन भारतीय संविधान का एक अनुच्छेद</string>
+    <string name="share_sheet_title">यह अनुच्छेद शेयर करें</string>
+    <string name="share_whatsapp">WhatsApp पर भेजें</string>
+    <string name="share_whatsapp_desc">तस्वीर कार्ड के रूप में, परिवार के ग्रुप के लिए</string>
+    <string name="share_as_card">कार्ड के रूप में शेयर करें</string>
+    <string name="share_as_card_desc">किसी भी ऐप के लिए अनुच्छेद की तस्वीर</string>
+    <string name="share_as_text">टेक्स्ट के रूप में शेयर करें</string>
+    <string name="share_as_text_desc">सादे शब्द, जिन्हें आप कॉपी या फ़ॉरवर्ड कर सकें</string>
+    <string name="share_reward_earned">शेयर करने के लिए धन्यवाद! 30 दिन बिना विज्ञापन के आनंद लें।</string>
+    <string name="refer_a_friend_message">ArticleOne से मैं हर दिन भारतीय संविधान का एक अनुच्छेद सीखता/सीखती हूँ। यह मुफ़्त और आसान है, हिंदी, अंग्रेज़ी और तमिल में। आप भी आज़माएं: %1$s</string>
+    <string name="settings_refer_a_friend">दोस्त को रेफर करें</string>
+    <string name="settings_refer_a_friend_desc">दोस्तों और परिवार को साथ सीखने के लिए बुलाएं</string>
+    <string name="settings_explore_more_apps">और ऐप्स देखें</string>
+    <string name="settings_explore_more_apps_desc">Super Apps for India के दूसरे ऐप्स</string>
+    <string name="settings_add_widget">होम-स्क्रीन विजेट जोड़ें</string>
+    <string name="settings_add_widget_desc">ऐप खोले बिना आज का अनुच्छेद देखें</string>
+    <string name="settings_font_size_xlarge">बहुत बड़ा</string>
+    <string name="settings_font_size_huge">सबसे बड़ा</string>
+    <string name="widget_label">आज का अनुच्छेद</string>
+    <string name="widget_description">आपकी होम स्क्रीन पर संविधान का आज का अनुच्छेद</string>
+    <string name="widget_offer_title">आज का अनुच्छेद आपकी होम स्क्रीन पर</string>
+    <string name="widget_offer_body">विजेट जोड़ें और हर सुबह ऐप खोले बिना नया अनुच्छेद देखें।</string>
+    <string name="widget_offer_add">विजेट जोड़ें</string>
+    <string name="widget_manual_hint">होम स्क्रीन पर खाली जगह को देर तक दबाएं, विजेट चुनें, फिर ArticleOne चुनें।</string>
+    <string name="common_not_now">अभी नहीं</string>
+    <string name="common_no_app_to_open">यह लिंक खोलने के लिए कोई ऐप नहीं मिला।</string>
+    <string name="quiz_practice_title">अभ्यास प्रश्नोत्तरी</string>
+    <string name="quiz_practice_note">यह केवल अभ्यास है। आज की दैनिक प्रश्नोत्तरी होम स्क्रीन पर है।</string>
+    <string name="quiz_already_done_practice">आप आज की प्रश्नोत्तरी कर चुके हैं। अभ्यास के लिए फिर से कर सकते हैं, आपका स्कोर नहीं बदलेगा।</string>
+    <string name="ad_label">विज्ञापन</string>
 </resources>

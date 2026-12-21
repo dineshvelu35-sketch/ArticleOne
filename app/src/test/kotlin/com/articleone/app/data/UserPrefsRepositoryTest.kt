@@ -58,4 +58,22 @@ class UserPrefsRepositoryTest {
         assertTrue(repo2.state.value.learnedIds.contains("art_21a"))
         assertEquals(1, repo2.state.value.streakCount)
     }
+
+    @Test
+    fun `ten shares earn thirty ad-free days`() {
+        val repo = newRepo()
+        val today = 20000L
+        repeat(9) { assertFalse(repo.recordShare(today)) }
+        assertTrue(repo.recordShare(today))
+        assertEquals(10, repo.state.value.shareCount)
+        assertEquals(today + 30, repo.state.value.adFreeUntilEpochDay)
+    }
+
+    @Test
+    fun `a second reward adds to ad-free time still left`() {
+        val repo = newRepo()
+        val today = 20000L
+        repeat(20) { repo.recordShare(today) }
+        assertEquals(today + 60, repo.state.value.adFreeUntilEpochDay)
+    }
 }

@@ -66,6 +66,31 @@ def validate(article, index):
     return errors
 
 
+TITLES_PATH = ROOT / "docs/titles_i18n.json"
+
+
+def apply_titles(articles):
+    """Adds titleI18n {en, hi, ta} from docs/titles_i18n.json (id -> [hi, ta])."""
+    if not TITLES_PATH.exists():
+        return
+    with open(TITLES_PATH, encoding="utf-8") as f:
+        titles = json.load(f)
+    out = []
+    for a in articles:
+        t = titles.get(a.get("id"))
+        if not t:
+            print(f"  WARNING: no hi/ta title for {a.get('id')}")
+            out.append(a)
+            continue
+        rebuilt = {}
+        for k, v in a.items():
+            rebuilt[k] = v
+            if k == "title":
+                rebuilt["titleI18n"] = {"en": v, "hi": t[0], "ta": t[1]}
+        out.append(rebuilt)
+    articles[:] = out
+
+
 def main():
     print("Loading parts...")
     all_articles = []
@@ -106,6 +131,7 @@ def main():
             sys.exit(1)
         print("\n(Non-fatal content gaps above; review before shipping. Writing merged file anyway.)")
 
+    apply_titles(all_articles)
     out_path = CONTENT_DIR / "articles.json"
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(all_articles, f, ensure_ascii=False, indent=2)

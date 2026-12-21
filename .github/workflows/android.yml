@@ -2,7 +2,7 @@ name: Android CI
 
 on:
   push:
-    branches: [main]
+    branches: ['**']
   workflow_dispatch: {}
 
 permissions:
@@ -127,7 +127,8 @@ jobs:
     name: Publish GitHub Release
     runs-on: ubuntu-latest
     needs: build
-    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+    # Branches get build + tests only; a public release is made from main alone.
+    if: github.ref == 'refs/heads/main'
     steps:
       - uses: actions/checkout@v4
 
@@ -147,6 +148,8 @@ jobs:
         run: |
           mkdir -p release-assets
           cp "$(find dist -name app-sideload.apk | head -1)" "release-assets/ArticleOne-${{ needs.build.outputs.version_name }}.apk"
+          # Fixed name so in-app share links (releases/latest/download/ArticleOne.apk) always work.
+          cp "$(find dist -name app-sideload.apk | head -1)" "release-assets/ArticleOne.apk"
           cp "$(find dist -name app-release.aab | head -1)" "release-assets/ArticleOne-${{ needs.build.outputs.version_name }}-release-unsigned.aab"
           ls -la release-assets
 

@@ -37,7 +37,7 @@
     <string name="action_take_quiz">Take the Quiz</string>
     <string name="action_font_size">Text size</string>
 
-    <string name="share_template"><![CDATA[Article %1$s: %2$s\n\n%3$s\n\nLearned with ArticleOne — One Day. One Article.]]></string>
+    <string name="share_template"><![CDATA[%1$s: %2$s\n\n%3$s\n\nOne article of the Indian Constitution every day, in simple words. Get ArticleOne: %4$s]]></string>
     <string name="translation_unavailable_notice">Official %1$s text isn\'t independently verified yet for this article, so we\'re showing the official English text instead.</string>
     <string name="source_label">Source</string>
 
@@ -49,7 +49,7 @@
     <string name="quiz_correct_feedback">Correct!</string>
     <string name="quiz_incorrect_feedback">Not quite</string>
     <string name="quiz_score_summary">You got this one right, keep your streak going!</string>
-    <string name="quiz_incorrect_summary">That\'s alright — the explanation below will help it stick.</string>
+    <string name="quiz_incorrect_summary">That\'s alright - the explanation below will help it stick.</string>
     <string name="quiz_already_done">You\'ve already completed today\'s quiz. Come back tomorrow for a new one.</string>
     <string name="quiz_explanation_label">Why</string>
 
@@ -83,19 +83,19 @@
     <string name="settings_version">Version</string>
 
     <string name="onboarding_title_1">Welcome to ArticleOne</string>
-    <string name="onboarding_body_1">One new article of the Indian Constitution, every day — in plain, simple language.</string>
+    <string name="onboarding_body_1">One new article of the Indian Constitution, every day - in plain, simple language.</string>
     <string name="onboarding_title_2">Learn your way</string>
     <string name="onboarding_body_2">Read the official text, a simple explanation and a real-life example. Then try the daily quiz.</string>
     <string name="onboarding_title_3">Always offline</string>
-    <string name="onboarding_body_3">Everything works without internet — your streak, bookmarks and progress stay on your device.</string>
+    <string name="onboarding_body_3">Everything works without internet - your streak, bookmarks and progress stay on your device.</string>
     <string name="onboarding_get_started">Get Started</string>
     <string name="onboarding_skip">Skip</string>
     <string name="onboarding_next">Next</string>
 
     <string name="notification_channel_name">Daily Article Reminder</string>
     <string name="notification_channel_description">Reminds you to learn today\'s Constitution article</string>
-    <string name="notification_title">Article %1$s is ready</string>
-    <string name="notification_body">%1$s — today\'s one-article lesson is waiting for you.</string>
+    <string name="notification_title">Today: %1$s</string>
+    <string name="notification_body"><![CDATA[%1$s\n\n%2$s]]></string>
 
     <string name="common_ok">OK</string>
     <string name="common_cancel">Cancel</string>
@@ -105,4 +105,35 @@
     <string name="common_close">Close</string>
     <string name="common_part_label">Part</string>
     <string name="common_category_label">Category</string>
+    <string name="share_card_caption"><![CDATA[Today\'s article: %1$s, %2$s\nLearn one article of the Constitution every day with ArticleOne: %3$s]]></string>
+    <string name="share_card_footer">One article of the Indian Constitution, every day</string>
+    <string name="share_sheet_title">Share this article</string>
+    <string name="share_whatsapp">Send on WhatsApp</string>
+    <string name="share_whatsapp_desc">As a picture card, ready for family groups</string>
+    <string name="share_as_card">Share as card</string>
+    <string name="share_as_card_desc">A picture of the article for any app</string>
+    <string name="share_as_text">Share as text</string>
+    <string name="share_as_text_desc">Plain words you can copy or forward</string>
+    <string name="share_reward_earned">Thank you for sharing! Enjoy 30 days without ads.</string>
+    <string name="refer_a_friend_message">I learn one article of the Indian Constitution every day with ArticleOne. It\'s free and simple, in English, Hindi and Tamil. Try it: %1$s</string>
+    <string name="settings_refer_a_friend">Refer a Friend</string>
+    <string name="settings_refer_a_friend_desc">Invite friends and family to learn with you</string>
+    <string name="settings_explore_more_apps">Explore More Apps</string>
+    <string name="settings_explore_more_apps_desc">Other apps from Super Apps for India</string>
+    <string name="settings_add_widget">Add home-screen widget</string>
+    <string name="settings_add_widget_desc">See today\'s article without opening the app</string>
+    <string name="settings_font_size_xlarge">Extra large</string>
+    <string name="settings_font_size_huge">Largest</string>
+    <string name="widget_label">Today\'s Article</string>
+    <string name="widget_description">Today\'s article of the Constitution on your home screen</string>
+    <string name="widget_offer_title">Today\'s article on your home screen</string>
+    <string name="widget_offer_body">Add the widget and see a new article every morning, without opening the app.</string>
+    <string name="widget_offer_add">Add widget</string>
+    <string name="widget_manual_hint">Long-press an empty spot on your home screen, tap Widgets, then pick ArticleOne.</string>
+    <string name="common_not_now">Not now</string>
+    <string name="common_no_app_to_open">No app found to open this link.</string>
+    <string name="quiz_practice_title">Practice Quiz</string>
+    <string name="quiz_practice_note">Practice only. Today\'s Daily Quiz is on the Home screen.</string>
+    <string name="quiz_already_done_practice">You\'ve already done today\'s quiz. You can try it again for practice; your score won\'t change.</string>
+    <string name="ad_label">Ad</string>
 </resources>

@@ -101,4 +101,38 @@ class ContentRepositoryTest {
         assertTrue(meta.disclaimer.hi.isNotBlank())
         assertTrue(meta.disclaimer.ta.isNotBlank())
     }
+
+    @Test
+    fun `every article has a title in hindi and tamil`() {
+        repository.articles.forEach { article ->
+            val t = article.titleI18n
+            assertTrue("${article.id} has no titleI18n", t != null)
+            assertTrue("${article.id} hindi title blank", !t!!.hi.isNullOrBlank())
+            assertTrue("${article.id} tamil title blank", !t.ta.isNullOrBlank())
+        }
+    }
+
+    @Test
+    fun `search finds articles by hindi and tamil title`() {
+        assertTrue(repository.search("विधि के समक्ष समता", null).any { it.id == "art_14" })
+        assertTrue(repository.search("சட்டத்தின் முன் சமத்துவம்", null).any { it.id == "art_14" })
+    }
+
+    @Test
+    fun `search finds an article by number with or without the word article`() {
+        assertTrue(repository.search("21A", null).any { it.id == "art_21a" })
+        assertTrue(repository.search("Article 370", null).any { it.id == "art_370" })
+        assertTrue(repository.search("अनुच्छेद 370", null).any { it.id == "art_370" })
+    }
+
+    @Test
+    fun `article labels read naturally in every language`() {
+        val preamble = repository.articleById("preamble")!!
+        assertEquals("Preamble", preamble.label(com.articleone.app.data.model.AppLanguage.ENGLISH))
+        assertEquals("उद्देशिका", preamble.label(com.articleone.app.data.model.AppLanguage.HINDI))
+        val art21 = repository.articleById("art_21")!!
+        assertEquals("Article 21", art21.label(com.articleone.app.data.model.AppLanguage.ENGLISH))
+        assertEquals("अनुच्छेद 21", art21.label(com.articleone.app.data.model.AppLanguage.HINDI))
+        assertEquals("பிரிவு 21", art21.label(com.articleone.app.data.model.AppLanguage.TAMIL))
+    }
 }
