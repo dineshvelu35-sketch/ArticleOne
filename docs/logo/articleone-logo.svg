@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><defs></defs>
-<g ><rect width="512" height="512" fill="#FFFFFF"/>
-<g transform="translate(15.359999999999985,75.52000000000001) scale(2.56)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path d="M94,33 C82,24 60,19 32,21 Q29,21.3 29,24 L29,106 Q29,109 32,108.5 C58,100.5 80,106 94,119 C108,106 130,100.5 156,108.5 Q159,109 159,106 L159,24 Q159,21.3 156,21 C128,19 106,24 94,33 Z M94,33 L94,119" stroke="#1A2A48" stroke-width="4.6"/><path d="M49,44.5 L75.5,44.5 M49,60 L75.5,60 M49,75.5 L75.5,75.5" stroke="#DC9547" stroke-width="4"/><path d="M111.5,50 L126,38 L126,87.5 M112,87.5 L142,87.5" stroke="#1A2A48" stroke-width="7"/></g></g></svg>
