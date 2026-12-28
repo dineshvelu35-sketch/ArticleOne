@@ -41,6 +41,20 @@ jobs:
       - name: Bundle release AAB (unsigned)
         run: ./gradlew bundleRelease --stacktrace
 
+      # Unsigned AAB on the `builds` branch, so it can be fetched with plain git and signed
+      # with the Play upload key (kept outside this public repo).
+      - name: Publish AAB to the builds branch
+        if: github.ref == 'refs/heads/main'
+        run: |
+          mkdir -p "$RUNNER_TEMP/out"
+          cp app/build/outputs/bundle/release/app-release.aab "$RUNNER_TEMP/out/ArticleOne-release-unsigned.aab"
+          echo "${{ github.sha }}" > "$RUNNER_TEMP/out/BUILD.txt"
+          cd "$RUNNER_TEMP/out"
+          git init -q -b builds
+          git config user.name ci; git config user.email ci@users.noreply.github.com
+          git add -A; git commit -qm "build ${{ github.sha }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" builds
+
       - name: Read version name
         id: version
         run: |
